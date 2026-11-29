@@ -76,7 +76,7 @@ rule macOS_ClickFix_AppleScript_Dropper {
         )
 }
 
-rule macOS_ClickFix_AppleScript_Dropper_mark-II {
+rule macOS_ClickFix_AppleScript_Dropper_mark_II {
     meta:
         description    = "Detects macOS ClickFix ChaCha20/AppleScript dropper and payload loader"
         date           = "2026-08-31"
