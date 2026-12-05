@@ -16,10 +16,10 @@ rule macOS_ClickFix_AppleScript_Dropper {
         $macho_64_le   = { CF FA ED FE }
 
         // S-Box / Key Table (256-byte static table header)
-        $sbox = {
-            BE 85 31 24 C3 7D 0C 55 74 5D BE 72 FE B1 DE 80
-            A7 06 DC 9B 74 F1 9B C1 C1 69 9B E4 86 47 BE EF
-        }
+        // $sbox = {
+        //     BE 85 31 24 C3 7D 0C 55 74 5D BE 72 FE B1 DE 80
+        //     A7 06 DC 9B 74 F1 9B C1 C1 69 9B E4 86 47 BE EF
+        // }
 
         // PBKDF2 / Key Derivation Salt (32 bytes)
         $pbkdf2_salt = {
