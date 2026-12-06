@@ -337,3 +337,68 @@ rule OSX_Backdoor_CloudSyncD_Stage2 {
         $url_delegate and
         1 of ($sobf_keytab, $sobf_arm64_reveal, $chacha20_arm64_qr)
 }
+
+rule OSX_Stealer_PamStealer_2026 {
+    meta:
+        description = "Detects PamStealer (2026) Rust "
+        author = "Chandra Kant..."
+        date = "2026-12-06"
+        sample_sha256 = "06fdd1d97df1105c542ddb881d751b659d555b5522c266f6364dae9f350fcfd0"
+        code_identifier = "avenger_agent-bacc7f3ef1dfcbdb"
+
+    strings:
+        // Stage-2 ad-hoc code-signing identifier prefix
+        $code_id = "avenger_agent-" ascii
+
+        // PAM authentication prompt & validation loop
+        $pam_dylib = "/usr/lib/libpam.2.dylib" ascii
+        $pam_start = "_pam_start" ascii
+        $pam_auth = "_pam_authenticate" ascii
+        $ui_secure = "NSSecureTextField" ascii
+        $ui_resp = "makeFirstResponder:" ascii
+
+        // Embedded arm64 MH_EXECUTE Mach-O headers & dropped helper symbols
+        $mh_arm64_exec = { CF FA ED FE 0C 00 00 01 00 00 00 00 02 00 00 00 }
+        $ls_insert = "_LSSharedFileListInsertItemURL" ascii
+        $kc_copy = "_SecItemCopyMatching" ascii
+        $kc_genpw = "_kSecClassGenericPassword" ascii
+
+        // Anti-analysis (PT_DENY_ATTACH direct syscall, exception ports, SIP)
+        $svc_ptrace = { F0 03 13 AA E0 03 08 AA 01 00 80 D2 02 00 80 D2 03 00 80 D2 01 10 00 D4 }
+        $anti_exc = "_task_get_exception_ports" ascii
+        $anti_sip = "_csr_get_active_config" ascii
+
+        // Persistence, pasteboard clipper, SQLite, tar packaging & XChaCha20 crypto
+        $sm_reg = "registerAndReturnError:" ascii
+        $pb_clear = "clearContents" ascii
+        $pb_set = "setString:forType:" ascii
+        $sqlite_open = "_sqlite3_open_v2" ascii
+        $xchacha_const = "expand 32-byte k" ascii
+        $tar_longlink = "././@LongLink" ascii
+
+    condition:
+        (
+            uint32(0) == 0xfeedfacf or
+            uint32(0) == 0xcffaedfe or
+            uint32(0) == 0xcafebabe or
+            uint32(0) == 0xbebafeca
+        ) and
+        filesize > 200KB and
+        filesize < 20MB and
+        (
+            (
+                $code_id and
+                $pam_dylib and
+                $pam_auth and
+                3 of ($ls_insert, $kc_copy, $sm_reg, $anti_sip, $xchacha_const)
+            )
+            or
+            (
+                // Renamed / future build behavioral + embedded helper cluster
+                all of ($pam_dylib, $pam_start, $pam_auth, $ui_secure, $ui_resp) and
+                #mh_arm64_exec >= 3 and
+                all of ($ls_insert, $kc_copy, $kc_genpw) and
+                4 of ($svc_ptrace, $anti_exc, $anti_sip, $sm_reg, $pb_clear, $pb_set, $sqlite_open, $xchacha_const, $tar_longlink)
+            )
+        )
+}
