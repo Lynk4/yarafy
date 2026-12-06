@@ -1170,6 +1170,7 @@
 
     // Load data from window.YARAFY_DATA or fetch live JSON
     async function loadTelemetryData() {
+      try { localStorage.removeItem('yarafy_github_pat'); } catch (e) {}
       if (window.YARAFY_DATA) {
         globalStats = window.YARAFY_DATA.stats || {};
         globalHits = window.YARAFY_DATA.hits || [];
@@ -1710,13 +1711,13 @@
     }
 
     function renderPatPromptHtml(inputId) {
-      if (isLocalDashboard() || localStorage.getItem('yarafy_github_pat')) return '';
+      if (isLocalDashboard()) return '';
       return `
         <div style="margin-top: 10px; padding: 10px 12px; background: #070a12; border: 1px solid var(--card-border); border-radius: 6px;">
           <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">
-            GitHub Pages requires a Personal Access Token (<code>workflow</code> / <code>repo</code> scope) once to trigger the rule workflow:
+            Enter your GitHub Token for this action only (needs <code>repo</code> scope or Fine-grained <code>Contents: Read &amp; Write</code>; <strong>never saved</strong>):
           </div>
-          <input type="password" id="${inputId}" class="search-input" style="width: 100%; padding: 6px 10px; font-size: 12px;" placeholder="ghp_xxxxxxxxxxxx">
+          <input type="password" id="${inputId}" autocomplete="off" class="search-input" style="width: 100%; padding: 6px 10px; font-size: 12px;" placeholder="ghp_xxxxxxxxxxxx or github_pat_xxxxxxxxxxxx">
         </div>
       `;
     }
@@ -1806,11 +1807,9 @@
     }
 
     function resolveToken(patInputId) {
-      let token = localStorage.getItem('yarafy_github_pat') || '';
-      if (!token && patInputId) {
-        token = (document.getElementById(patInputId)?.value || '').trim();
-        if (token) localStorage.setItem('yarafy_github_pat', token);
-      }
+      const el = patInputId ? document.getElementById(patInputId) : null;
+      const token = (el?.value || '').trim();
+      if (el) el.value = '';
       return token;
     }
 
@@ -1898,46 +1897,264 @@
       const token = resolveToken(patInputId);
       if (!token) {
         restoreBtn();
-        showToast('Enter a GitHub PAT (with workflow scope) or use the GitHub Web Editor link.', 'error');
+        showToast('Please enter your GitHub Token to continue (never saved).', 'error');
         return;
       }
 
-      const startTime = Date.now();
       try {
-        const res = await fetch('https://api.github.com/repos/Lynk4/yarafy/actions/workflows/manage_rules.yml/dispatches', {
-          method: 'POST',
-          headers: {
-            'Accept': 'application/vnd.github+json',
-            'Authorization': `Bearer ${token}`
-          },
-          body: JSON.stringify({
-            ref: 'main',
-            inputs: {
-              action,
-              file_path,
-              rule_name,
-              rule_code,
-              purge_hits
-            }
-          })
-        });
-
-        if (res.status !== 204) {
-          restoreBtn();
-          const err = await res.json().catch(() => ({}));
-          showToast(`GitHub dispatch failed (${res.status}): ${err.message || 'Check token permissions'}`, 'error');
-          if (res.status === 401 || res.status === 403) localStorage.removeItem('yarafy_github_pat');
-          return;
-        }
-
-        if (onSuccess) onSuccess();
+        await executeRuleChangeViaGitHubApi({ action, file_path, rule_name, rule_code, purge_hits, token });
         restoreBtn();
-        showToast(`Rule ${action} workflow running on GitHub Actions (~25s)...`, 'info');
-        pollRuleWorkflowAndSync(token, startTime, action);
+        if (onSuccess) onSuccess();
+        showToast(`Rule ${action} committed to GitHub! Pages will finish publishing in ~30s.`, 'success');
       } catch (err) {
         restoreBtn();
-        showToast(`Request failed: ${err.message}`, 'error');
+        showToast(`GitHub rule ${action} failed: ${err.message}`, 'error');
       }
+    }
+
+    function iterYaraRuleBlocks(text) {
+      const stripLine = (line) => line
+        .replace(/"(?:\\.|[^"\\])*"/g, '""')
+        .replace(/\/(?:\\.|[^\/\\])+\//g, '//')
+        .replace(/\/\/.*$/, '');
+      const startRe = /^\s*(?:(?:global|private)\s+)?rule\s+([A-Za-z0-9_]+)/;
+      const blocks = [];
+      let currentRule = null;
+      let startIdx = 0;
+      let offset = 0;
+      let depth = 0;
+      let sawOpen = false;
+      const lines = text.match(/[^\n]*\n|[^\n]+$/g) || [];
+
+      for (const line of lines) {
+        const lineEnd = offset + line.length;
+        if (!currentRule) {
+          const m = line.match(startRe);
+          if (m) {
+            currentRule = m[1];
+            startIdx = offset;
+            const c = stripLine(line);
+            depth = (c.match(/\{/g) || []).length - (c.match(/\}/g) || []).length;
+            sawOpen = c.includes('{');
+            if (sawOpen && depth <= 0) {
+              blocks.push({ rule_name: currentRule, start: startIdx, end: lineEnd, code: text.slice(startIdx, lineEnd).trim() });
+              currentRule = null;
+            }
+          }
+          offset = lineEnd;
+          continue;
+        }
+        const c = stripLine(line);
+        if (c.includes('{')) sawOpen = true;
+        depth += (c.match(/\{/g) || []).length - (c.match(/\}/g) || []).length;
+        if (sawOpen && depth <= 0) {
+          blocks.push({ rule_name: currentRule, start: startIdx, end: lineEnd, code: text.slice(startIdx, lineEnd).trim() });
+          currentRule = null;
+          depth = 0;
+          sawOpen = false;
+        }
+        offset = lineEnd;
+      }
+      return blocks;
+    }
+
+    function parseYaraRuleMeta(fullCode, filePath, hits) {
+      const blocks = iterYaraRuleBlocks(fullCode);
+      const ruleName = blocks[0]?.rule_name || 'Unknown';
+      const meta = {};
+      const metaBlock = fullCode.match(/meta:\s*([\s\S]*?)(?:strings:|condition:|\})/);
+      if (metaBlock) {
+        for (const mline of metaBlock[1].split('\n')) {
+          const kv = mline.match(/^\s*([a-zA-Z0-9_]+)\s*=\s*(?:"([^"]*)"|(\d+)|([^\s\n]+))/);
+          if (kv) meta[kv[1]] = kv[2] !== undefined ? kv[2] : (kv[3] !== undefined ? parseInt(kv[3], 10) : kv[4]);
+        }
+      }
+      const stringsBlock = fullCode.match(/strings:\s*([\s\S]*?)condition:/);
+      const stringsCount = stringsBlock ? (stringsBlock[1].match(/^\s*\$[a-zA-Z0-9_]*\s*=/gm) || []).length : 0;
+      const plat = filePath.split('/')[1] || 'macos';
+      const hitCount = hits.filter(h => h.rule_name === ruleName).length;
+      return {
+        rule_name: ruleName,
+        platform: plat,
+        file_path: filePath,
+        description: meta.description || 'No description provided',
+        malware_family: meta.malware_family || meta.family || 'Generic',
+        author: meta.author || 'Unknown',
+        date: String(meta.date || 'N/A'),
+        severity: String(meta.severity || 'Medium'),
+        tags: [],
+        strings_count: stringsCount,
+        total_hits: hitCount,
+        source_code: fullCode.trim(),
+      };
+    }
+
+    async function ghApiJson(url, token, options = {}) {
+      const res = await fetch(url, {
+        cache: 'no-store',
+        ...options,
+        headers: {
+          'Accept': 'application/vnd.github+json',
+          'Authorization': `Bearer ${token}`,
+          ...(options.headers || {})
+        }
+      });
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(`${res.status}: ${err.message || res.statusText}`);
+      }
+      return res.json();
+    }
+
+    async function ghFetchRawBlob(sha, token) {
+      const res = await fetch(`https://api.github.com/repos/Lynk4/yarafy/git/blobs/${sha}`, {
+        cache: 'no-store',
+        headers: {
+          'Accept': 'application/vnd.github.raw+json',
+          'Authorization': `Bearer ${token}`
+        }
+      });
+      if (!res.ok) throw new Error(`Failed reading repository file (${res.status})`);
+      return res.text();
+    }
+
+    async function executeRuleChangeViaGitHubApi({ action, file_path, rule_name, rule_code, purge_hits, token }) {
+      const relPath = (file_path || '').trim().replace(/^\/+/, '');
+      if (!/^yara-rules\/(macos|windows|linux|non-pe)\/.+\.yara?$/.test(relPath) || relPath.includes('..')) {
+        throw new Error('File path must be inside yara-rules/<platform>/... and end with .yar');
+      }
+
+      const refData = await ghApiJson('https://api.github.com/repos/Lynk4/yarafy/git/ref/heads/main', token);
+      const baseCommitSha = refData.object.sha;
+      const commitData = await ghApiJson(`https://api.github.com/repos/Lynk4/yarafy/git/commits/${baseCommitSha}`, token);
+      const baseTreeSha = commitData.tree.sha;
+      const treeData = await ghApiJson(`https://api.github.com/repos/Lynk4/yarafy/git/trees/${baseTreeSha}?recursive=1`, token);
+
+      const pathSha = {};
+      for (const item of treeData.tree || []) {
+        if (item.type === 'blob') pathSha[item.path] = item.sha;
+      }
+
+      const existingYarText = pathSha[relPath] ? await ghFetchRawBlob(pathSha[relPath], token) : '';
+      let newYarText = existingYarText;
+      let targetRuleName = rule_name;
+
+      if (action === 'add' || action === 'edit') {
+        const codeClean = (rule_code || '').trim();
+        const codeBlocks = iterYaraRuleBlocks(codeClean);
+        if (codeBlocks.length === 0 || !/\bcondition\s*:/.test(codeClean)) {
+          throw new Error('Invalid YARA rule syntax: missing rule block, balanced braces, or condition: section.');
+        }
+        if (action === 'add') {
+          targetRuleName = codeBlocks[0].rule_name;
+          const existingNames = new Set(iterYaraRuleBlocks(existingYarText).map(b => b.rule_name));
+          if (existingNames.has(targetRuleName)) {
+            throw new Error(`Rule '${targetRuleName}' already exists in ${relPath}.`);
+          }
+          newYarText = existingYarText.trim()
+            ? `${existingYarText.replace(/\s+$/, '')}\n\n${codeClean}\n`
+            : `${codeClean}\n`;
+        } else {
+          if (!pathSha[relPath]) throw new Error(`Rule file not found on GitHub: ${relPath}`);
+          const match = iterYaraRuleBlocks(existingYarText).find(b => b.rule_name === rule_name);
+          if (!match) throw new Error(`Rule '${rule_name}' not found in ${relPath}`);
+          const suffix = existingYarText.slice(match.end);
+          newYarText = existingYarText.slice(0, match.start) + codeClean + (suffix.startsWith('\n') ? '' : '\n') + suffix;
+        }
+      } else if (action === 'delete') {
+        if (!pathSha[relPath]) throw new Error(`Rule file not found on GitHub: ${relPath}`);
+        const match = iterYaraRuleBlocks(existingYarText).find(b => b.rule_name === rule_name);
+        if (!match) throw new Error(`Rule '${rule_name}' not found in ${relPath}`);
+        const remaining = (existingYarText.slice(0, match.start).replace(/\s+$/, '') + '\n\n' + existingYarText.slice(match.end).replace(/^\s+/, '')).trim();
+        newYarText = iterYaraRuleBlocks(remaining).length === 0 ? null : `${remaining}\n`;
+      }
+
+      let hits = pathSha['telemetry/hits.json'] ? JSON.parse(await ghFetchRawBlob(pathSha['telemetry/hits.json'], token)) : globalHits.slice();
+      let stats = pathSha['telemetry/stats.json'] ? JSON.parse(await ghFetchRawBlob(pathSha['telemetry/stats.json'], token)) : { ...globalStats };
+      let rules = globalRules.slice();
+
+      if (pathSha['dashboard/data.js']) {
+        const dataJsRaw = await ghFetchRawBlob(pathSha['dashboard/data.js'], token);
+        const m = dataJsRaw.match(/window\.YARAFY_DATA\s*=\s*(\{[\s\S]*\});?\s*$/);
+        if (m && m[1]) {
+          const parsed = JSON.parse(m[1]);
+          if (Array.isArray(parsed.rules)) rules = parsed.rules;
+        }
+      }
+
+      if (action === 'delete' && purge_hits) {
+        hits = hits.filter(h => h.rule_name !== rule_name);
+        stats.total_hits = hits.length;
+        stats.hits_by_rule = {};
+        stats.hits_by_source = {};
+        stats.hits_by_platform = { macos: 0, windows: 0, linux: 0, 'non-pe': 0 };
+        for (const h of hits) {
+          const rn = h.rule_name || 'unknown';
+          stats.hits_by_rule[rn] = (stats.hits_by_rule[rn] || 0) + 1;
+          const src = h.source_feed || 'MalwareBazaar';
+          stats.hits_by_source[src] = (stats.hits_by_source[src] || 0) + 1;
+          const pl = h.platform || h.meta?.os || h.namespace?.split('_')[0] || 'unknown';
+          stats.hits_by_platform[pl] = (stats.hits_by_platform[pl] || 0) + 1;
+        }
+      }
+
+      if (action === 'add') {
+        rules.push(parseYaraRuleMeta(rule_code, relPath, hits));
+      } else if (action === 'edit') {
+        const updatedMeta = parseYaraRuleMeta(rule_code, relPath, hits);
+        const idx = rules.findIndex(r => r.rule_name === rule_name && r.file_path === relPath);
+        if (idx >= 0) rules[idx] = updatedMeta;
+        else rules.push(updatedMeta);
+      } else if (action === 'delete') {
+        rules = rules.filter(r => !(r.rule_name === rule_name && r.file_path === relPath));
+      }
+
+      for (const r of rules) {
+        r.total_hits = (stats.hits_by_rule && stats.hits_by_rule[r.rule_name]) || 0;
+      }
+      stats.total_rules = rules.length;
+
+      const updatedDataJs = `window.YARAFY_DATA = ${JSON.stringify({ stats, hits, rules }, null, 2)};\n`;
+      const fileChanges = [
+        { path: relPath, content: newYarText },
+        { path: 'dashboard/data.js', content: updatedDataJs }
+      ];
+      if (action === 'delete' && purge_hits) {
+        fileChanges.push({ path: 'telemetry/hits.json', content: JSON.stringify(hits, null, 2) + '\n' });
+        fileChanges.push({ path: 'telemetry/stats.json', content: JSON.stringify(stats, null, 2) + '\n' });
+      }
+
+      const treeEntries = [];
+      for (const fc of fileChanges) {
+        if (fc.content === null) {
+          treeEntries.push({ path: fc.path, mode: '100644', type: 'blob', sha: null });
+        } else {
+          const blob = await ghApiJson('https://api.github.com/repos/Lynk4/yarafy/git/blobs', token, {
+            method: 'POST',
+            body: JSON.stringify({ content: fc.content, encoding: 'utf-8' })
+          });
+          treeEntries.push({ path: fc.path, mode: '100644', type: 'blob', sha: blob.sha });
+        }
+      }
+
+      const newTree = await ghApiJson('https://api.github.com/repos/Lynk4/yarafy/git/trees', token, {
+        method: 'POST',
+        body: JSON.stringify({ base_tree: baseTreeSha, tree: treeEntries })
+      });
+      const newCommit = await ghApiJson('https://api.github.com/repos/Lynk4/yarafy/git/commits', token, {
+        method: 'POST',
+        body: JSON.stringify({
+          message: `chore(rules): ${action} ${targetRuleName || relPath} via dashboard`,
+          tree: newTree.sha,
+          parents: [baseCommitSha]
+        })
+      });
+      await ghApiJson('https://api.github.com/repos/Lynk4/yarafy/git/refs/heads/main', token, {
+        method: 'PATCH',
+        body: JSON.stringify({ sha: newCommit.sha })
+      });
+
+      applyFreshDataJsText(updatedDataJs);
     }
 
     async function reloadLocalDataJs() {
@@ -1962,49 +2179,6 @@
       applyFilters();
       applyRuleFilters();
       return true;
-    }
-
-    function pollRuleWorkflowAndSync(token, startTime, action) {
-      let attempts = 0;
-      const interval = setInterval(async () => {
-        attempts++;
-        if (attempts > 36) {
-          clearInterval(interval);
-          showToast('Workflow taking longer than expected. Check GitHub Actions.', 'info');
-          return;
-        }
-        try {
-          const runRes = await fetch('https://api.github.com/repos/Lynk4/yarafy/actions/workflows/manage_rules.yml/runs?per_page=1', {
-            headers: {
-              'Accept': 'application/vnd.github+json',
-              'Authorization': `Bearer ${token}`
-            }
-          });
-          if (!runRes.ok) return;
-          const latestRun = (await runRes.json()).workflow_runs?.[0];
-          if (!latestRun) return;
-          if (new Date(latestRun.created_at).getTime() >= startTime - 15000 && latestRun.status === 'completed') {
-            clearInterval(interval);
-            if (latestRun.conclusion === 'success') {
-              const fileRes = await fetch('https://api.github.com/repos/Lynk4/yarafy/contents/dashboard/data.js', {
-                headers: {
-                  'Accept': 'application/vnd.github.raw+json',
-                  'Authorization': `Bearer ${token}`
-                }
-              });
-              if (fileRes.ok && applyFreshDataJsText(await fileRes.text())) {
-                showToast(`Rule ${action} complete & catalog synced!`, 'success');
-              } else {
-                showToast(`Rule ${action} committed. Refresh page in a moment.`, 'info');
-              }
-            } else {
-              showToast(`Rule ${action} failed (YARA syntax/validation error). Check GitHub Actions logs.`, 'error');
-            }
-          }
-        } catch (e) {
-          // Retry on transient error
-        }
-      }, 3500);
     }
 
     function escapeHtml(str) {
@@ -2537,11 +2711,6 @@ Source: ${hit.source_feed || 'N/A'}
       const isLocalServer = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
 
       if (!isLocalServer) {
-        const savedToken = localStorage.getItem('yarafy_github_pat');
-        if (savedToken) {
-          dispatchGitHubActionForSample(sha256, savedToken, btn);
-          return;
-        }
         openStaticReanalyzeModal(sha256);
         return;
       }
@@ -2617,9 +2786,6 @@ Source: ${hit.source_feed || 'N/A'}
           if (activeBtn) activeBtn.classList.remove('spinning');
           const err = await res.json().catch(() => ({}));
           showToast(`GitHub dispatch failed (${res.status}): ${err.message || 'Check your token permissions'}`, 'error');
-          if (res.status === 401 || res.status === 403) {
-            localStorage.removeItem('yarafy_github_pat');
-          }
         }
       } catch (e) {
         if (activeBtn) activeBtn.classList.remove('spinning');
@@ -2720,11 +2886,11 @@ Source: ${hit.source_feed || 'N/A'}
     function savePatAndDispatch(sha256) {
       const input = document.getElementById('pat-input');
       const token = (input?.value || '').trim();
+      if (input) input.value = '';
       if (!token) {
         showToast('Please enter a GitHub Personal Access Token.', 'error');
         return;
       }
-      localStorage.setItem('yarafy_github_pat', token);
       dispatchGitHubActionForSample(sha256, token, null);
     }
 
@@ -2741,7 +2907,6 @@ Source: ${hit.source_feed || 'N/A'}
       if (!modal || !body) return;
 
       const vtUrl = `https://www.virustotal.com/gui/file/${sha256}`;
-      const savedToken = localStorage.getItem('yarafy_github_pat') || '';
 
       body.innerHTML = `
         <div style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">
@@ -2750,15 +2915,14 @@ Source: ${hit.source_feed || 'N/A'}
 
         <div style="display: flex; flex-direction: column; gap: 12px;">
           <div style="background: #0b0f19; border: 1px solid var(--card-border); padding: 16px; border-radius: 6px;">
-            <div style="font-weight: 600; color: #fff; margin-bottom: 4px;">1-Click In-Browser Refresh (via GitHub Token)</div>
+            <div style="font-weight: 600; color: #fff; margin-bottom: 4px;">In-Browser Refresh (One-Time GitHub Token)</div>
             <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 12px; line-height: 1.5;">
-              Enter your GitHub Personal Access Token once (needs <code>workflow</code> or <code>repo</code> scope). Clicking refresh will trigger the GitHub Actions workflow in the background, poll for completion, and automatically update this table row.
+              Enter your GitHub Personal Access Token (needs <code>workflow</code> scope; <strong>never saved</strong> in browser storage). Clicking refresh triggers the workflow and updates this row.
             </div>
             <div style="display: flex; gap: 8px;">
-              <input type="password" id="pat-input" class="search-input" style="flex: 1;" placeholder="ghp_xxxxxxxxxxxx" value="${savedToken}">
-              <button class="btn btn-primary" onclick="savePatAndDispatch('${sha256}')">Save & Refresh Row</button>
+              <input type="password" id="pat-input" autocomplete="off" class="search-input" style="flex: 1;" placeholder="ghp_xxxxxxxxxxxx">
+              <button class="btn btn-primary" onclick="savePatAndDispatch('${sha256}')">Refresh Row</button>
             </div>
-            ${savedToken ? `<div style="font-size: 11px; color: #10b981; margin-top: 8px;">Token saved in browser storage. <a href="javascript:void(0)" onclick="localStorage.removeItem('yarafy_github_pat'); openStaticReanalyzeModal('${sha256}');" style="color: #fb7185; text-decoration: underline; margin-left: 6px;">Clear token</a></div>` : ''}
           </div>
 
           <div style="background: #0b0f19; border: 1px solid var(--card-border); padding: 16px; border-radius: 6px;">
