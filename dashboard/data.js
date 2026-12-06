@@ -35,7 +35,7 @@ window.YARAFY_DATA = {
     },
     "new_hits_this_run": 0,
     "refreshed_hits_this_run": 233,
-    "total_rules": 21
+    "total_rules": 22
   },
   "hits": [
     {
@@ -129059,6 +129059,20 @@ window.YARAFY_DATA = {
       "strings_count": 4,
       "total_hits": 0,
       "source_code": "rule OSX_Dropper_ContagiousInterview_PKG_Postinstall_2026 {\n    meta:\n        description = \"Contagious \"\n        author = \"Chandra Kant Bauri\"\n        date = \"2026-11-29\"\n        hash_pkg = \"3a7fedfeb42f13b2c368c195ec83b8e8c952df7fd506133210868f3eeb06b51d\"\n        hash_script = \"167133d3bfacc56d1e55220bb38edf95d4fff78ba3d30360a94174246f108da5\"\n        malware_family = \"Contagious Interview (BeaverTail / OtterCookie)\"\n\n    strings:\n        $uid_check = \"[ \\\"$(id -u)\\\" -eq 0 ] && [ -n \\\"$consoleuser\\\" ]\" ascii\n        $xattr_quar = \"xattr -d com.apple.quarantine\" ascii\n        $extra_pre = \"TheUnarchiverExtra/preinstall\" ascii\n        $nohup_bg = \"nohup \" ascii\n\n    condition:\n        // Shebang header ('#!') in small POSIX shell script\n        uint16(0) == 0x2123\n        and filesize < 64KB\n        and (\n            ($uid_check and $xattr_quar and $nohup_bg) or\n            ($extra_pre and ($xattr_quar or $nohup_bg))\n        )\n}\n\nrule OSX_Downloader_ContagiousInterview_Preinstall_2026 {\n    meta:\n        description = \"Detects 2026 Contagious Interview preinstall shell stagers pivoting to consoleuser and piping tokenized HTTP payloads into sh\"\n        author = \"Chandra Kant Bauri\"\n        date = \"2026-11-29\"\n        hash_pkg = \"3a7fedfeb42f13b2c368c195ec83b8e8c952df7fd506133210868f3eeb06b51d\"\n        hash_script = \"6b58e2ebb2d7a97872e851620d4e71ecb322ad4e7b61417c725a9f9042fd0157\"\n        malware_family = \"Contagious Interview (BeaverTail / OtterCookie)\"\n\n    strings:\n        $uid_check = \"[ \\\"$(id -u)\\\" -eq 0 ] && [ -n \\\"$consoleuser\\\" ]\" ascii\n        $sudo_sh = \"sudo -u \\\"$consoleuser\\\" sh -c\" ascii\n        $c2_ip = \"162.0.239.85:3000/task/mac\" ascii\n        $curl_sh = /curl\\s+-[a-zA-Z]*L[a-zA-Z]*\\s+['\"]https?:\\/\\/[^'\"]+\\/task\\/mac\\?token=[^'\"]+['\"]\\s*\\|\\s*sh/ ascii\n\n    condition:\n        // Shebang header ('#!') in small POSIX shell script\n        uint16(0) == 0x2123\n        and filesize < 64KB\n        and (\n            ($c2_ip and $curl_sh) or\n            ($uid_check and $sudo_sh and $c2_ip)\n        )\n}"
+    },
+    {
+      "rule_name": "OSX_Stealer_Banshee",
+      "platform": "macos",
+      "file_path": "yara-rules/macos/stealers/Generic_stealers.yar",
+      "description": "Banshee Stealer ",
+      "malware_family": "Banshee Stealer",
+      "author": "Chandra Kant Bauri",
+      "date": "2026-11-29",
+      "severity": "Medium",
+      "tags": [],
+      "strings_count": 10,
+      "total_hits": 0,
+      "source_code": "rule OSX_Stealer_Banshee {\n    meta:\n        description = \"Banshee Stealer \"\n        author = \"Chandra Kant Bauri\"\n        date = \"2026-11-29\"\n        hash_fat = \"ce371a92e905d12cb16b5c273429ae91d6ff5485dda04bfedf002d2006856038\"\n        hash_arm64 = \"6d93358ae755823bd3a7b3193e6d8f9012e4e55d4e661d1ea1e7371b88e6ea8a\"\n        malware_family = \"Banshee Stealer\"\n\n    strings:\n        // ARM64 64-bit rolling XOR string decryption loop (and/lsr/ldrb/eor/strb/add, 0x10000163c..0x100001650)\n        $arm64_xprotect_xor_loop = { 0B 09 7D 92 2B 25 CB 9A 4C 01 40 39 8B 01 0B 4A 4B 15 00 38 08 21 00 91 }\n\n        // ARM64 repeating-key ZIP XOR encryption loop (sdiv/msub/ldrb/eor/strb/add, 0x100001b74..0x100001b8c)\n        $arm64_zip_xor_loop = { 0A 0D C0 1A 4A A1 00 1B CA 4A 6A 38 8B 6A 68 38 6A 01 0A 4A 8A 6A 28 38 08 05 00 91 }\n\n        // Encrypted __TEXT,__const heads shared across x86_64 and arm64 slices\n        $enc_extensions_head = { E5 53 F6 91 2A 7A 1A A8 F7 58 F5 89 27 74 1F B9 EF 52 F6 96 2A 74 16 AD }\n        $enc_c2_ip = { D3 4F B5 79 B7 26 86 51 8A 15 F3 38 BB 27 98 5D 88 15 F5 30 A2 68 D9 0C }\n        $enc_wallet_list = { 36 3D 12 A3 C4 C0 9A 8C 0B 2A 19 B2 C2 9D C2 88 1F 29 18 B3 9E 88 D0 85 }\n        $enc_safari_script = { 86 25 27 A4 0E 92 B4 89 E0 71 26 B5 50 F7 D1 CD FC 32 27 B4 45 EF 9D CF }\n\n        // Build key / campaign token and ad-hoc signing identifier\n        $build_token = \"7hsaHicTxe25WLb38j6RTPZfJDmkIB\" ascii\n        $sign_id = \"Setup-555549444f8555f7288932f781212ec8908284f8\" ascii\n\n        // Imported POSIX symbols required for profile regex & shell dispatch\n        $imp_regcomp = \"_regcomp\" ascii\n        $imp_popen = \"_popen\" ascii\n\n    condition:\n        // Mach-O headers (FAT Universal or thin 64-bit)\n        (\n            uint32(0) == 0xfeedfacf or\n            uint32(0) == 0xcffaedfe or\n            uint32(0) == 0xcafebabe or\n            uint32(0) == 0xbebafeca\n        )\n        and filesize > 50KB and filesize < 2MB\n        and (\n            ($arm64_xprotect_xor_loop and $arm64_zip_xor_loop and $imp_regcomp and $imp_popen) or\n            (3 of ($enc_extensions_head, $enc_c2_ip, $enc_wallet_list, $enc_safari_script) and ($arm64_xprotect_xor_loop or $build_token)) or\n            ($build_token and $sign_id)\n        )\n}"
     }
   ]
 };
