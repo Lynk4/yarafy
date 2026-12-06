@@ -67,7 +67,6 @@ rule macOS_ClickFix_AppleScript_Dropper {
         ($macho_fat_be at 0 or $macho_fat_le at 0 or $macho_64_be at 0 or $macho_64_le at 0) and
         filesize < 2MB and
         (
-            $sbox or
             $setup_id or
             $chunk_lengths or
             ($pbkdf2_salt and ($payload_hash1 or $payload_hash2)) or
