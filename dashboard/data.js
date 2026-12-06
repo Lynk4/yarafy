@@ -35,7 +35,7 @@ window.YARAFY_DATA = {
     },
     "new_hits_this_run": 0,
     "refreshed_hits_this_run": 233,
-    "total_rules": 20
+    "total_rules": 21
   },
   "hits": [
     {
@@ -129045,6 +129045,20 @@ window.YARAFY_DATA = {
       "strings_count": 10,
       "total_hits": 0,
       "source_code": "rule OSX_Stealer_MacSync_2026 {\n    meta:\n        description = \"signed 2026 MacSync (DevUpdateSuite) signed Stage-1 Swift loader binaries\"\n        author = \"Chandra Kant Bauri\"\n        date = \"2026-11-27\"\n        hash_fat = \"173ff5ede7c28163ceaa9440de8a02cef26295f8be06b6b0f90b0a4284471bc2\"\n        hash_arm64 = \"73d6c7030430ba95cd6bdc7632411f864d51ffdf9517333722effe689e838ff7\"\n        malware_family = \"MacSync / Mac.c\"\n\n    strings:\n        // Developer ID code signing metadata\n        $id = \"net.devupdatesuite.helper\" ascii\n        $team = \"FXLRBULWJ6\" ascii\n\n        // Network and staging behavioral cluster\n        $c2 = \"obsidiangate.space/curl/\" ascii\n        $ua = \"DevUpdateSuite/1.0 (macOS)\" ascii\n        $base = \"/Library/Application Support/DevUpdateSuite\" ascii\n        $log = \"/Library/Logs/DevUpdateSuite.log\" ascii\n        $tmp = \"/tmp/devupdatesuite\" ascii\n        $quar = \"com.apple.quarantine\" ascii\n\n        // ARM64 shebang ('!') check followed by inline \"/bin/zsh\" construction (0x1000062bc..0x1000062d0)\n        // cmp w25, #0x21; b.ne ...; mov x0, #0x622f; movk x0, #0x6e69, lsl #16; movk x0, #0x7a2f, lsl #32; movk x0, #0x6873, lsl #48\n        $arm64_shebang_zsh = { 3F 87 00 71 ?? ?? ?? 54 E0 45 8C D2 20 CD AD F2 E0 45 CF F2 60 0E ED F2 }\n\n        // ARM64 inline \"FXLRBULWJ6\" Team ID register construction (0x10000340c..0x10000341c)\n        $arm64_team_imm = { C8 08 8B D2 88 49 AA F2 48 A8 CA F2 88 E9 EA F2 49 C9 86 D2 }\n\n    condition:\n        // Mach-O headers (FAT Universal or thin 64-bit)\n        (\n            uint32(0) == 0xfeedfacf or\n            uint32(0) == 0xcffaedfe or\n            uint32(0) == 0xcafebabe or\n            uint32(0) == 0xbebafeca\n        )\n        and filesize > 50KB and filesize < 10MB\n        and (\n            ($c2 and $quar) or\n            ($id and $team and $quar) or\n            (3 of ($ua, $c2, $base, $log, $tmp) and $quar) or\n            ($arm64_shebang_zsh and $quar and 2 of ($ua, $c2, $base, $log, $tmp)) or\n            $arm64_team_imm\n        )\n}"
+    },
+    {
+      "rule_name": "OSX_Dropper_ContagiousInterview_PKG_Postinstall_2026",
+      "platform": "macos",
+      "file_path": "yara-rules/macos/stealers/Generic_stealers.yar",
+      "description": "Contagious ",
+      "malware_family": "Contagious Interview (BeaverTail / OtterCookie)",
+      "author": "Chandra Kant Bauri",
+      "date": "2026-11-29",
+      "severity": "Medium",
+      "tags": [],
+      "strings_count": 4,
+      "total_hits": 0,
+      "source_code": "rule OSX_Dropper_ContagiousInterview_PKG_Postinstall_2026 {\n    meta:\n        description = \"Contagious \"\n        author = \"Chandra Kant Bauri\"\n        date = \"2026-11-29\"\n        hash_pkg = \"3a7fedfeb42f13b2c368c195ec83b8e8c952df7fd506133210868f3eeb06b51d\"\n        hash_script = \"167133d3bfacc56d1e55220bb38edf95d4fff78ba3d30360a94174246f108da5\"\n        malware_family = \"Contagious Interview (BeaverTail / OtterCookie)\"\n\n    strings:\n        $uid_check = \"[ \\\"$(id -u)\\\" -eq 0 ] && [ -n \\\"$consoleuser\\\" ]\" ascii\n        $xattr_quar = \"xattr -d com.apple.quarantine\" ascii\n        $extra_pre = \"TheUnarchiverExtra/preinstall\" ascii\n        $nohup_bg = \"nohup \" ascii\n\n    condition:\n        // Shebang header ('#!') in small POSIX shell script\n        uint16(0) == 0x2123\n        and filesize < 64KB\n        and (\n            ($uid_check and $xattr_quar and $nohup_bg) or\n            ($extra_pre and ($xattr_quar or $nohup_bg))\n        )\n}\n\nrule OSX_Downloader_ContagiousInterview_Preinstall_2026 {\n    meta:\n        description = \"Detects 2026 Contagious Interview preinstall shell stagers pivoting to consoleuser and piping tokenized HTTP payloads into sh\"\n        author = \"Chandra Kant Bauri\"\n        date = \"2026-11-29\"\n        hash_pkg = \"3a7fedfeb42f13b2c368c195ec83b8e8c952df7fd506133210868f3eeb06b51d\"\n        hash_script = \"6b58e2ebb2d7a97872e851620d4e71ecb322ad4e7b61417c725a9f9042fd0157\"\n        malware_family = \"Contagious Interview (BeaverTail / OtterCookie)\"\n\n    strings:\n        $uid_check = \"[ \\\"$(id -u)\\\" -eq 0 ] && [ -n \\\"$consoleuser\\\" ]\" ascii\n        $sudo_sh = \"sudo -u \\\"$consoleuser\\\" sh -c\" ascii\n        $c2_ip = \"162.0.239.85:3000/task/mac\" ascii\n        $curl_sh = /curl\\s+-[a-zA-Z]*L[a-zA-Z]*\\s+['\"]https?:\\/\\/[^'\"]+\\/task\\/mac\\?token=[^'\"]+['\"]\\s*\\|\\s*sh/ ascii\n\n    condition:\n        // Shebang header ('#!') in small POSIX shell script\n        uint16(0) == 0x2123\n        and filesize < 64KB\n        and (\n            ($c2_ip and $curl_sh) or\n            ($uid_check and $sudo_sh and $c2_ip)\n        )\n}"
     }
   ]
 };

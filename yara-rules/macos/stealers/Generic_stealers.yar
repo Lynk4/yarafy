@@ -167,3 +167,53 @@ rule OSX_Stealer_MacSync_2026 {
             $arm64_team_imm
         )
 }
+
+rule OSX_Dropper_ContagiousInterview_PKG_Postinstall_2026 {
+    meta:
+        description = "Contagious "
+        author = "Chandra Kant Bauri"
+        date = "2026-11-29"
+        hash_pkg = "3a7fedfeb42f13b2c368c195ec83b8e8c952df7fd506133210868f3eeb06b51d"
+        hash_script = "167133d3bfacc56d1e55220bb38edf95d4fff78ba3d30360a94174246f108da5"
+        malware_family = "Contagious Interview (BeaverTail / OtterCookie)"
+
+    strings:
+        $uid_check = "[ \"$(id -u)\" -eq 0 ] && [ -n \"$consoleuser\" ]" ascii
+        $xattr_quar = "xattr -d com.apple.quarantine" ascii
+        $extra_pre = "TheUnarchiverExtra/preinstall" ascii
+        $nohup_bg = "nohup " ascii
+
+    condition:
+        // Shebang header ('#!') in small POSIX shell script
+        uint16(0) == 0x2123
+        and filesize < 64KB
+        and (
+            ($uid_check and $xattr_quar and $nohup_bg) or
+            ($extra_pre and ($xattr_quar or $nohup_bg))
+        )
+}
+
+rule OSX_Downloader_ContagiousInterview_Preinstall_2026 {
+    meta:
+        description = "Detects 2026 Contagious Interview preinstall shell stagers pivoting to consoleuser and piping tokenized HTTP payloads into sh"
+        author = "Chandra Kant Bauri"
+        date = "2026-11-29"
+        hash_pkg = "3a7fedfeb42f13b2c368c195ec83b8e8c952df7fd506133210868f3eeb06b51d"
+        hash_script = "6b58e2ebb2d7a97872e851620d4e71ecb322ad4e7b61417c725a9f9042fd0157"
+        malware_family = "Contagious Interview (BeaverTail / OtterCookie)"
+
+    strings:
+        $uid_check = "[ \"$(id -u)\" -eq 0 ] && [ -n \"$consoleuser\" ]" ascii
+        $sudo_sh = "sudo -u \"$consoleuser\" sh -c" ascii
+        $c2_ip = "162.0.239.85:3000/task/mac" ascii
+        $curl_sh = /curl\s+-[a-zA-Z]*L[a-zA-Z]*\s+['"]https?:\/\/[^'"]+\/task\/mac\?token=[^'"]+['"]\s*\|\s*sh/ ascii
+
+    condition:
+        // Shebang header ('#!') in small POSIX shell script
+        uint16(0) == 0x2123
+        and filesize < 64KB
+        and (
+            ($c2_ip and $curl_sh) or
+            ($uid_check and $sudo_sh and $c2_ip)
+        )
+}
