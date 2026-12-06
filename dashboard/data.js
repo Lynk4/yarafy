@@ -35,7 +35,7 @@ window.YARAFY_DATA = {
     },
     "new_hits_this_run": 0,
     "refreshed_hits_this_run": 233,
-    "total_rules": 25
+    "total_rules": 26
   },
   "hits": [
     {
@@ -129115,6 +129115,20 @@ window.YARAFY_DATA = {
       "strings_count": 10,
       "total_hits": 0,
       "source_code": "rule OSX_Stealer_CrashStealer_2026 {\n    meta:\n        description = \"CrashStealer s \"\n        author = \"Chandra...\"\n        date = \"2026-12-02\"\n        sample_sha256_arm64 = \"a1966a6d6f54a025f30d55571d21d6537977ca73ffa734c13494b9c806cd7007\"\n\n    strings:\n        // Custom Objective-C phishing dialog class inside __TEXT,__objc_classname\n        $objc_perm = \"_PermDialogHelper\" ascii\n\n        // Unobfuscated C/C++ telemetry & staging strings inside __TEXT,__cstring\n        $str_browser = \"collectBrowserData: entry outputDir=%s skipSafari=%d\" ascii\n        $str_software = \"collectSoftwareTargets: entry outputDir=%s skipTCCProtected=%d\" ascii\n        $str_filesearch = \"runFileSearcher: entry outputDir=%s skipTCCProtected=%d\" ascii\n        $str_collect_ext = \"collectFirefoxExtensions: entry outputDir=%s\" ascii\n        $str_salt = \"panel_salt_v1\" ascii\n        $str_fallback_salt = \"set CONFIG_CRYPTO_SALT for production\" ascii\n        $str_encrypt_msg = \"Collected %d files in %.1fs, encrypting...\" ascii\n        $str_wait_fda = \"Waiting for Full Disk Access...\" ascii\n\n        // ARM64 PBKDF2-HMAC-SHA256 (10,000 iterations) call setup in sub_10020f910\n        $pbkdf2_arm64 = { 40 00 80 52 E1 03 13 AA E2 03 16 AA }\n\n    condition:\n        (\n            uint32(0) == 0xfeedfacf or\n            uint32(0) == 0xcffaedfe or\n            uint32(0) == 0xcafebabe or\n            uint32(0) == 0xbebafeca\n        ) and\n        filesize > 500KB and\n        filesize < 15MB and\n        $objc_perm and\n        4 of ($str_browser, $str_software, $str_filesearch, $str_collect_ext, $str_salt, $str_fallback_salt, $str_encrypt_msg, $str_wait_fda) and\n        (\n            $str_salt or\n            $pbkdf2_arm64 or\n            $str_fallback_salt\n        )\n}"
+    },
+    {
+      "rule_name": "OSX_Stealer_ICMacOS_Icarus_2026",
+      "platform": "macos",
+      "file_path": "yara-rules/macos/rat/Generic_rat.yar",
+      "description": "ICMacOS (Icarus macOS / GlowComa) Go stealer ",
+      "malware_family": "Generic",
+      "author": "Chandra.....",
+      "date": "2026-12-04",
+      "severity": "Medium",
+      "tags": [],
+      "strings_count": 14,
+      "total_hits": 0,
+      "source_code": "rule OSX_Stealer_ICMacOS_Icarus_2026 {\n    meta:\n        description = \"ICMacOS (Icarus macOS / GlowComa) Go stealer \"\n        author = \"Chandra.....\"\n        date = \"2026-12-04\"\n        sample_sha256 = \"d9df05a3fb68d302ecf134a1214b609c6ec0a3fb9122907214afac3908b587f4\"\n        c2_domain = \"escapeai.live\"\n\n    strings:\n        // Go module and dependency identifiers (present in __go_buildinfo and __gopclntab)\n        $mod_icmacos = \"github.com/ultra-supara/ICMacOs\" ascii\n        $mod_keychainbreaker = \"github.com/moond4rk/keychainbreaker\" ascii\n\n        // Staging and LaunchAgent persistence paths\n        $stage_dir = \"/tmp/.systemd-private-helper\" ascii\n        $persist_dir = \".systemd-helper\" ascii\n        $persist_plist = \"com.apple.systemupdater.plist\" ascii\n\n        // WebSocket RAT command/status strings and ARM64 \"restuck:started\" immediate builder\n        $rat_restuck_err = \"restuck:invalid_password\" ascii\n        $rat_shell_res = \"shell_result:%s\" ascii\n        $rat_ws_restuck = { 41 AE 8C D2 61 8E AE F2 A1 6E CC F2 61 4D E7 F2 01 00 00 F9 41 67 8E D2 81 2E AC F2 41 8E CE F2 A1 8C EC F2 01 70 00 F8 }\n\n        // CIS geofencing upload gate log (\"CIS country detected — upload SKIPPED\")\n        $cis_skip = { 43 49 53 20 63 6F 75 6E 74 72 79 20 64 65 74 65 63 74 65 64 20 E2 80 94 20 75 70 6C 6F 61 64 20 53 4B 49 50 50 45 44 }\n\n        // Safari TCC probe & Keychain harvesting markers\n        $safari_tcc = \"SAFARI_TCC_BLOCKED=true\" ascii\n        $kc_meta = \"Keychain metadata dumped (0 prompts): %d bytes\" ascii\n        $kc_v2 = { 4B 65 79 63 68 61 69 6E 20 76 32 20 28 53 65 63 75 72 65 20 45 6E 63 6C 61 76 65 29 20 E2 80 94 20 6F 66 66 6C 69 6E 65 20 75 6E 6C 6F 63 6B 20 6E 6F 74 20 70 6F 73 73 69 62 6C 65 }\n\n        // C2 endpoints\n        $c2_ws = \"wss://escapeai.live/ws\" ascii\n        $c2_upload = \"https://escapeai.live/upload\" ascii\n\n    condition:\n        (\n            uint32(0) == 0xfeedfacf or\n            uint32(0) == 0xcffaedfe or\n            uint32(0) == 0xcafebabe or\n            uint32(0) == 0xbebafeca\n        ) and\n        filesize > 2MB and\n        filesize < 40MB and\n        (\n            (\n                $mod_icmacos and\n                4 of ($stage_dir, $persist_dir, $persist_plist, $rat_restuck_err, $rat_shell_res, $cis_skip, $safari_tcc, $kc_meta, $kc_v2, $c2_ws, $c2_upload)\n            )\n            or\n            (\n                2 of ($stage_dir, $persist_dir, $persist_plist) and\n                2 of ($rat_restuck_err, $rat_shell_res, $rat_ws_restuck, $cis_skip) and\n                2 of ($safari_tcc, $kc_meta, $kc_v2, $mod_keychainbreaker, $c2_ws, $c2_upload)\n            )\n        )\n}"
     }
   ]
 };
