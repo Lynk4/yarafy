@@ -1,15 +1,15 @@
 {
-  "total_scanned": 27209,
-  "total_hits": 378,
-  "last_run": "2026-11-29T14:14:24.479837+00:00",
+  "total_scanned": 27908,
+  "total_hits": 440,
+  "last_run": "2026-12-06T03:07:18.412505+00:00",
   "hits_by_platform": {
-    "macos": 378,
+    "macos": 440,
     "windows": 0,
     "linux": 0,
     "non-pe": 0
   },
   "hits_by_rule": {
-    "OSX_Stealer_AMOS_Generic": 43,
+    "OSX_Stealer_AMOS_Generic": 66,
     "MALW_macOS_MacSync_Stealer_Universal": 7,
     "OSX_Foxveil_AMOS_Stage4_Generic": 19,
     "APT_macOS_RustBucket_Behavioral_Indicators": 3,
@@ -21,18 +21,21 @@
     "Macho_hVNCRat_campaign": 1,
     "Macho_hVNCRat_shelldropper": 1,
     "macOS_Backdoor_C5_Implant": 1,
-    "OSX_Malware_EvilQuest_ThiefQuest": 266,
+    "OSX_Malware_EvilQuest_ThiefQuest": 271,
     "Macho_Jockey_Implant": 2,
     "OSX_Avenger_Stealer": 14,
     "OSX_Avenger_Stealer_Keychain_Helper": 1,
-    "osx_stealer_icmacos": 8
+    "osx_stealer_icmacos": 8,
+    "OSX_Stealer_AMOS_Generic_2026": 31,
+    "OSX_Stealer_Banshee": 1,
+    "OSX_Stealer_ICMacOS_Icarus_2026": 2
   },
   "hits_by_source": {
-    "MalwareBazaar": 61,
+    "MalwareBazaar": 123,
     "VirusTotal Enterprise": 19,
     "Local File": 298
   },
-  "new_hits_this_run": 0,
-  "refreshed_hits_this_run": 233,
+  "new_hits_this_run": 62,
+  "refreshed_hits_this_run": 16,
   "total_rules": 18
 }
