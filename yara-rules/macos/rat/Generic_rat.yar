@@ -55,3 +55,64 @@ rule OSX_Stealer_ICMacOS_Icarus_2026 {
             )
         )
 }
+
+rule OSX_Dropper_Overlord_DotNet_2026 {
+    meta:
+        description = "Overlord RAT campaign Stage-1 .NET 10 single-file Mach-O dropper"
+        author = "Chandra kant"
+        date = "2026-12-06"
+        sample_sha256 = "7a2318127cabf28552a8aeed14a8445c8f36fbda5e57d8b122cf6f1c6b51a522"
+        embedded_dll_sha256 = "b5f1a21dcd315676a4a9217a40ef830c159121528114c6436e671c2fa5455681"
+        c2_domain = "cdn.zoom.com.kg"
+
+    strings:
+        // .NET Single-File Bundle runtime signature (apphost __DATA,__data)
+        $dotnet_bundle_sig = { 8B 12 02 B9 6A 61 20 38 72 7B 93 02 14 D7 A0 32 13 F5 B9 E6 EF AE 33 18 EE 3B 2D CE 24 B3 6A AE }
+
+        // __ObfRuntime_7D2A91 symbol & raw CIL byte-wise XOR 0x94 decoder (dup; ldind.u1; ldc.i4 0x94; xor; conv.u1; stind.i1)
+        $obf_rt = "__ObfRuntime_7D2A91" ascii
+        $il_xor94 = { 25 47 20 94 00 00 00 61 D2 52 }
+
+        // XOR 0x94 + Base64 encrypted URL & command blobs stored in #US (UTF-16LE)
+        $b64_macarm = "/ODg5Oeuu7v38Pq67vv7+br3+/m6//O79v36u+77+/nZ9ffV5vk=" wide
+        $b64_macx64 = "/ODg5Oeuu7v38Pq67vv7+br3+/m6//O79v36u+77+/nZ9ffMoqA=" wide
+        $b64_winx64 = "/ODg5Oeuu7v38Pq67vv7+br3+/m6//O79v36u+77+/nMoqA=" wide
+        $b64_zoompkg = "/ODg5Oeuu7vu+/v5uuHnu/f4/fH64LujuqW6pLqsp6SioLvu+/v54efd+ufg9fj48ebS4fj4uuT/86v15vf8wO3k8an15vmioA==" wide
+        $b64_bash = "u/b9+rv29ef8" wide
+
+        // Unobfuscated staging/execution literals stored in #US (UTF-16LE)
+        $us_nohup = "-c \"nohup '" wide
+        $us_devnull = "' > /dev/null 2>&1 &\"" wide
+        $us_chmod = "chmod" wide
+        $us_mp_local = "Add-MpPreference -ExclusionPath \"$env:LOCALAPPDATA\\" wide
+        $us_ps_bypass = "-NoProfile -ExecutionPolicy Bypass -Command \"" wide
+        $us_pkg = "_1.pkg" wide
+        $us_exe = "_1.exe" wide
+
+        // Fallback plaintext C2 markers if obfuscator is removed in a variant
+        $url_plain_arm = "cdn.zoom.com.kg/bin/zoomMacArm" ascii wide
+        $url_plain_x64 = "cdn.zoom.com.kg/bin/zoomMacX64" ascii wide
+        $url_plain_win = "cdn.zoom.com.kg/bin/zoomX64" ascii wide
+
+    condition:
+        (
+            uint32(0) == 0xfeedfacf or
+            uint32(0) == 0xcffaedfe or
+            uint32(0) == 0xcafebabe or
+            uint32(0) == 0xbebafeca
+        ) and
+        filesize > 5MB and
+        filesize < 40MB and
+        $dotnet_bundle_sig and
+        (
+            (
+                1 of ($obf_rt, $il_xor94, $b64_macarm, $b64_macx64, $b64_winx64) and
+                3 of ($b64_zoompkg, $b64_bash, $us_nohup, $us_devnull, $us_chmod, $us_mp_local, $us_ps_bypass, $us_pkg, $us_exe)
+            )
+            or
+            (
+                1 of ($url_plain_arm, $url_plain_x64, $url_plain_win) and
+                2 of ($us_nohup, $us_devnull, $us_chmod, $us_mp_local, $us_ps_bypass, $us_pkg, $us_exe)
+            )
+        )
+}
