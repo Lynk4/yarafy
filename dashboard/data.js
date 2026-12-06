@@ -35,7 +35,7 @@ window.YARAFY_DATA = {
     },
     "new_hits_this_run": 0,
     "refreshed_hits_this_run": 233,
-    "total_rules": 24
+    "total_rules": 25
   },
   "hits": [
     {
@@ -129101,6 +129101,20 @@ window.YARAFY_DATA = {
       "strings_count": 9,
       "total_hits": 0,
       "source_code": "rule OSX_Stealer_Amnesia_2026 {\n    meta:\n        description = \" AmnesiaStealer (2026) Rust Mach-O\"\n        author = \"Chandra kant\"\n        date = \"2026-12-01\"\n        sample_sha256_fat = \"de5748aac4a4d4cb48cf050652679e6bc49eda33d9ffaa0d280b578122fab55a\"\n        sample_sha256_x86_64 = \"a7d783045ff26c77295cc8bb02cacd10c594bdff8aa2d5f76d7291c0a382cc02\"\n        sample_sha256_arm64 = \"dc34bacca414ed7ce80a6651accd8e30029c2f820566e1bec9de416651accd8e\"\n\n    strings:\n        // Fixed 4,064-byte builder configuration markers in __TEXT,__const\n        $cfg_begin = \"__AMCFG_BEGIN__\" ascii\n        $cfg_end = \"__AMCFG__END__\" ascii\n\n        // macOS 26+ TCC.db SQLite Full Disk Access injection and APFS snapshot mount path\n        $tcc_sql = \"INSERT OR REPLACE INTO access (service, client, client_type, auth_value, auth_reason, auth_version, indirect_object_identifier, flags, last_modified) VALUES ('kTCCServiceSystemPolicyAllFiles'\" ascii\n        $tcc_snap = \"/tmp/.snap_tcc\" ascii\n\n        // Destructive Safe Storage Keychain provision fallback for macOS 26+\n        $provision_dbg = \"no keys recovered, attempting provision fallback (destructive)\" ascii\n        $partition_acl = \"apple-tool:,apple:,teamid:EQHXZ8M8AV\" ascii\n\n        // Persistent BOT_URL stream_module staging and diagnostic prefix\n        $stream_ep = \"/otherassets/stream_module\" ascii\n        $stream_dir = \"/.local/share/.stream\" ascii\n        $dbg_tag = \"[HYBRID_DEBUG]\" ascii\n\n    condition:\n        (\n            uint32(0) == 0xfeedfacf or\n            uint32(0) == 0xcffaedfe or\n            uint32(0) == 0xcafebabe or\n            uint32(0) == 0xbebafeca\n        ) and\n        filesize > 500KB and\n        filesize < 15MB and\n        $cfg_begin and\n        $cfg_end and\n        3 of ($tcc_sql, $tcc_snap, $provision_dbg, $partition_acl, $stream_ep, $stream_dir, $dbg_tag)\n}"
+    },
+    {
+      "rule_name": "OSX_Stealer_CrashStealer_2026",
+      "platform": "macos",
+      "file_path": "yara-rules/macos/info_stelers/Generic_infostealers.yar",
+      "description": "CrashStealer s ",
+      "malware_family": "Generic",
+      "author": "Chandra...",
+      "date": "2026-12-02",
+      "severity": "Medium",
+      "tags": [],
+      "strings_count": 10,
+      "total_hits": 0,
+      "source_code": "rule OSX_Stealer_CrashStealer_2026 {\n    meta:\n        description = \"CrashStealer s \"\n        author = \"Chandra...\"\n        date = \"2026-12-02\"\n        sample_sha256_arm64 = \"a1966a6d6f54a025f30d55571d21d6537977ca73ffa734c13494b9c806cd7007\"\n\n    strings:\n        // Custom Objective-C phishing dialog class inside __TEXT,__objc_classname\n        $objc_perm = \"_PermDialogHelper\" ascii\n\n        // Unobfuscated C/C++ telemetry & staging strings inside __TEXT,__cstring\n        $str_browser = \"collectBrowserData: entry outputDir=%s skipSafari=%d\" ascii\n        $str_software = \"collectSoftwareTargets: entry outputDir=%s skipTCCProtected=%d\" ascii\n        $str_filesearch = \"runFileSearcher: entry outputDir=%s skipTCCProtected=%d\" ascii\n        $str_collect_ext = \"collectFirefoxExtensions: entry outputDir=%s\" ascii\n        $str_salt = \"panel_salt_v1\" ascii\n        $str_fallback_salt = \"set CONFIG_CRYPTO_SALT for production\" ascii\n        $str_encrypt_msg = \"Collected %d files in %.1fs, encrypting...\" ascii\n        $str_wait_fda = \"Waiting for Full Disk Access...\" ascii\n\n        // ARM64 PBKDF2-HMAC-SHA256 (10,000 iterations) call setup in sub_10020f910\n        $pbkdf2_arm64 = { 40 00 80 52 E1 03 13 AA E2 03 16 AA }\n\n    condition:\n        (\n            uint32(0) == 0xfeedfacf or\n            uint32(0) == 0xcffaedfe or\n            uint32(0) == 0xcafebabe or\n            uint32(0) == 0xbebafeca\n        ) and\n        filesize > 500KB and\n        filesize < 15MB and\n        $objc_perm and\n        4 of ($str_browser, $str_software, $str_filesearch, $str_collect_ext, $str_salt, $str_fallback_salt, $str_encrypt_msg, $str_wait_fda) and\n        (\n            $str_salt or\n            $pbkdf2_arm64 or\n            $str_fallback_salt\n        )\n}"
     }
   ]
 };
