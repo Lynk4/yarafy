@@ -1,5 +1,6 @@
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 from typing import List
@@ -275,33 +276,29 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
     os.chdir(PROJECT_ROOT)
 
     class DashboardHandler(http.server.SimpleHTTPRequestHandler):
+        def _send_json(self, code: int, payload: dict):
+            self.send_response(code)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            self.wfile.write(json.dumps(payload).encode("utf-8"))
+
         def do_POST(self):
+            content_len = int(self.headers.get("Content-Length", 0))
+            body = self.rfile.read(content_len)
+            try:
+                data = json.loads(body.decode("utf-8")) if body else {}
+            except Exception:
+                data = {}
+
             if self.path == "/api/refresh-sample-vt":
-                content_len = int(self.headers.get("Content-Length", 0))
-                body = self.rfile.read(content_len)
-                try:
-                    data = json.loads(body.decode("utf-8"))
-                    sha256 = data.get("sha256", "").strip()
-                except Exception:
-                    sha256 = ""
-
+                sha256 = (data.get("sha256") or "").strip()
                 if not sha256:
-                    self.send_response(400)
-                    self.send_header("Content-Type", "application/json")
-                    self.send_header("Access-Control-Allow-Origin", "*")
-                    self.end_headers()
-                    self.wfile.write(json.dumps({"error": "Missing sha256 parameter"}).encode("utf-8"))
-                    return
-
+                    return self._send_json(400, {"error": "Missing sha256 parameter"})
                 if not settings.virustotal_api_key:
-                    self.send_response(400)
-                    self.send_header("Content-Type", "application/json")
-                    self.send_header("Access-Control-Allow-Origin", "*")
-                    self.end_headers()
-                    self.wfile.write(json.dumps({
+                    return self._send_json(400, {
                         "error": "VT_API_KEY is not configured in .env. Please set VT_API_KEY in .env to enable live reanalysis."
-                    }).encode("utf-8"))
-                    return
+                    })
 
                 console.print(f"[cyan]Dashboard: Reanalyzing VirusTotal score for {sha256[:12]}...[/cyan]")
                 enricher = VirusTotalEnricher(
@@ -327,29 +324,35 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
                         reporter.generate_markdown_report(current_stats, current_hits, [])
 
                     console.print(f"[bold green]Updated score: {vt_data.get('detection_ratio')} | Label: {vt_data.get('suggested_threat_label')}[/bold green]")
-                    self.send_response(200)
-                    self.send_header("Content-Type", "application/json")
-                    self.send_header("Access-Control-Allow-Origin", "*")
-                    self.end_headers()
-                    self.wfile.write(json.dumps({
+                    return self._send_json(200, {
                         "status": "success",
                         "detection_ratio": vt_data.get("detection_ratio"),
                         "suggested_threat_label": vt_data.get("suggested_threat_label"),
                         "vt_enrichment": vt_data,
-                    }).encode("utf-8"))
-                else:
-                    console.print(f"[bold red]VT lookup returned: {vt_data.get('vt_status')} - {vt_data.get('reason')}[/bold red]")
-                    self.send_response(200)
-                    self.send_header("Content-Type", "application/json")
-                    self.send_header("Access-Control-Allow-Origin", "*")
-                    self.end_headers()
-                    self.wfile.write(json.dumps({
-                        "status": vt_data.get("vt_status"),
-                        "error": vt_data.get("reason", "VirusTotal lookup failed"),
-                        "vt_enrichment": vt_data,
-                    }).encode("utf-8"))
-            else:
-                super().do_POST()
+                    })
+
+                console.print(f"[bold red]VT lookup returned: {vt_data.get('vt_status')} - {vt_data.get('reason')}[/bold red]")
+                return self._send_json(200, {
+                    "status": vt_data.get("vt_status"),
+                    "error": vt_data.get("reason", "VirusTotal lookup failed"),
+                    "vt_enrichment": vt_data,
+                })
+
+            if self.path == "/api/manage-rule":
+                try:
+                    result = reporter.manage_rule(
+                        action=(data.get("action") or "").strip(),
+                        file_path=(data.get("file_path") or "").strip(),
+                        rule_name=(data.get("rule_name") or "").strip(),
+                        rule_code=data.get("rule_code") or "",
+                        purge_hits=bool(data.get("purge_hits", False)),
+                        active_platforms=settings.active_platforms,
+                    )
+                    return self._send_json(200, result)
+                except Exception as e:
+                    return self._send_json(400, {"status": "error", "error": str(e)})
+
+            super().do_POST()
 
         def do_OPTIONS(self):
             self.send_response(200)
@@ -507,6 +510,37 @@ def cmd_stats(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_rule(args: argparse.Namespace) -> int:
+    """Add, edit, or delete a YARA rule via CLI or workflow environment inputs."""
+    reporter = TelemetryReporter(
+        hits_file=settings.hits_file,
+        stats_file=settings.stats_file,
+        report_file=settings.report_file,
+    )
+    action = (getattr(args, "action", None) or os.getenv("RULE_ACTION", "")).strip()
+    file_path = (getattr(args, "file_path", None) or os.getenv("RULE_FILE_PATH", "")).strip()
+    rule_name = (getattr(args, "rule_name", None) or os.getenv("RULE_NAME", "")).strip()
+    rule_code = getattr(args, "rule_code", None)
+    if rule_code is None:
+        rule_code = os.getenv("RULE_CODE", "")
+    purge_hits = bool(getattr(args, "purge_hits", False) or os.getenv("PURGE_HITS", "").lower() == "true")
+
+    try:
+        res = reporter.manage_rule(
+            action=action,
+            file_path=file_path,
+            rule_name=rule_name,
+            rule_code=rule_code,
+            purge_hits=purge_hits,
+            active_platforms=settings.active_platforms,
+        )
+        console.print(f"[bold green]Rule {res['action']} succeeded:[/bold green] {res}")
+        return 0
+    except Exception as e:
+        console.print(f"[bold red]Rule operation failed:[/bold red] {e}")
+        return 1
+
+
 def main():
     parser = argparse.ArgumentParser(
         prog="yarafy",
@@ -544,6 +578,14 @@ def main():
     # Stats
     subparsers.add_parser("stats", help="Display telemetry statistics")
 
+    # Rule management (add / edit / delete)
+    rule_parser = subparsers.add_parser("rule", help="Add, edit, or delete a YARA rule and sync dashboard data")
+    rule_parser.add_argument("--action", type=str, choices=["add", "edit", "delete"], default=None)
+    rule_parser.add_argument("--file-path", type=str, default=None)
+    rule_parser.add_argument("--rule-name", type=str, default=None)
+    rule_parser.add_argument("--rule-code", type=str, default=None)
+    rule_parser.add_argument("--purge-hits", action="store_true")
+
     args = parser.parse_args()
     if not args.command:
         parser.print_help()
@@ -561,6 +603,8 @@ def main():
         sys.exit(cmd_scan_local(args))
     elif args.command == "stats":
         sys.exit(cmd_stats(args))
+    elif args.command == "rule":
+        sys.exit(cmd_rule(args))
 
 
 if __name__ == "__main__":

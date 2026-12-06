@@ -397,6 +397,50 @@ class TelemetryReporter:
         except Exception as e:
             print(f"[!] Warning: Failed to generate dashboard_preview.svg: {e}")
 
+    @staticmethod
+    def _iter_rule_blocks(text: str):
+        """Yield (rule_name, start_idx, end_idx, full_code) for each rule in a YARA file."""
+        import re
+
+        def strip_line_for_braces(line: str) -> str:
+            line = re.sub(r'"(?:\\.|[^"\\])*"', '""', line)
+            line = re.sub(r'/(?:\\.|[^/\\])+/', '//', line)
+            return re.sub(r'//.*$', '', line)
+
+        rule_start_re = re.compile(r'^\s*(?:(?:global|private)\s+)?rule\s+([A-Za-z0-9_]+)')
+        current_rule = None
+        start_idx = 0
+        offset = 0
+        depth = 0
+        saw_open = False
+
+        for line in text.splitlines(keepends=True):
+            line_end = offset + len(line)
+            if not current_rule:
+                m = rule_start_re.match(line)
+                if m:
+                    current_rule = m.group(1)
+                    start_idx = offset
+                    c = strip_line_for_braces(line)
+                    depth = c.count("{") - c.count("}")
+                    saw_open = "{" in c
+                    if saw_open and depth <= 0:
+                        yield (current_rule, start_idx, line_end, text[start_idx:line_end].strip())
+                        current_rule = None
+                offset = line_end
+                continue
+
+            c = strip_line_for_braces(line)
+            if "{" in c:
+                saw_open = True
+            depth += c.count("{") - c.count("}")
+            if saw_open and depth <= 0:
+                yield (current_rule, start_idx, line_end, text[start_idx:line_end].strip())
+                current_rule = None
+                depth = 0
+                saw_open = False
+            offset = line_end
+
     def extract_all_rules(self, all_hits: Optional[List[Dict[str, Any]]] = None) -> List[Dict[str, Any]]:
         """Parses all YARA rules from yara-rules/ and extracts metadata, source code, and hit counts."""
         import re
@@ -417,13 +461,6 @@ class TelemetryReporter:
                 if rname:
                     hits_count_by_rule[rname] = hits_count_by_rule.get(rname, 0) + 1
 
-        def strip_line_for_braces(line: str) -> str:
-            line = re.sub(r'"(?:\\.|[^"\\])*"', '""', line)
-            line = re.sub(r'/(?:\\.|[^/\\])+/', '//', line)
-            line = re.sub(r'//.*$', '', line)
-            return line
-
-        rule_start_re = re.compile(r'^\s*(?:(?:global|private)\s+)?rule\s+([A-Za-z0-9_]+)')
         extracted = []
 
         for yar_path in sorted(rules_root.rglob("*.yar")):
@@ -447,35 +484,7 @@ class TelemetryReporter:
                     except Exception:
                         pass
 
-                rules_code = {}
-                current_rule = None
-                cur_lines = []
-                depth = 0
-
-                for line in text.splitlines(keepends=True):
-                    if not current_rule:
-                        m = rule_start_re.match(line)
-                        if m:
-                            current_rule = m.group(1)
-                            cur_lines = [line]
-                            c = strip_line_for_braces(line)
-                            depth = c.count("{") - c.count("}")
-                            if depth == 0 and "{" in c:
-                                rules_code[current_rule] = "".join(cur_lines).strip()
-                                current_rule = None
-                                cur_lines = []
-                        continue
-
-                    cur_lines.append(line)
-                    c = strip_line_for_braces(line)
-                    depth += c.count("{") - c.count("}")
-                    if depth <= 0:
-                        rules_code[current_rule] = "".join(cur_lines).strip()
-                        current_rule = None
-                        cur_lines = []
-                        depth = 0
-
-                for rule_name, full_code in rules_code.items():
+                for rule_name, _s, _e, full_code in self._iter_rule_blocks(text):
                     compiled_info = meta_by_name.get(rule_name, {})
                     meta = dict(compiled_info.get("meta", {}))
 
@@ -510,6 +519,104 @@ class TelemetryReporter:
                 print(f"[!] Warning: Failed parsing rule file {yar_path}: {e}")
 
         return extracted
+
+    def manage_rule(
+        self,
+        action: str,
+        file_path: str,
+        rule_name: str = "",
+        rule_code: str = "",
+        purge_hits: bool = False,
+        active_platforms: Optional[List[str]] = None,
+    ) -> Dict[str, Any]:
+        """Add, edit, or delete a YARA rule safely, validate compilation, and sync telemetry."""
+        import yara
+
+        if action not in {"add", "edit", "delete"}:
+            raise ValueError(f"Unsupported action: {action}")
+
+        root_dir = self.hits_file.parent.parent.resolve()
+        rules_root = (root_dir / "yara-rules").resolve()
+        rel_clean = (file_path or "").strip().lstrip("/")
+        if not rel_clean or not rel_clean.endswith((".yar", ".yara")):
+            raise ValueError("file_path must point to a .yar or .yara file inside yara-rules/")
+
+        target = (root_dir / rel_clean).resolve()
+        try:
+            target.relative_to(rules_root)
+        except ValueError:
+            raise ValueError("file_path must stay strictly inside yara-rules/")
+
+        platforms = active_platforms or ["macos", "windows", "linux", "non-pe"]
+        code_clean = (rule_code or "").strip()
+
+        if action == "add":
+            if not code_clean:
+                raise ValueError("rule_code is required for add")
+            existing_text = target.read_text(encoding="utf-8") if target.exists() else ""
+            new_text = (existing_text.rstrip() + "\n\n" + code_clean + "\n") if existing_text.strip() else (code_clean + "\n")
+            compiled = yara.compile(source=new_text)
+            added_names = [r.identifier for r in yara.compile(source=code_clean)]
+            if not added_names:
+                raise ValueError("No valid YARA rule block found in rule_code")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(new_text, encoding="utf-8")
+            self.generate_dashboard_data(self.load_stats(), self.load_hits())
+            return {"status": "success", "action": "add", "file_path": str(target.relative_to(root_dir)), "rule_name": added_names[0], "total_in_file": len(list(compiled))}
+
+        if not target.exists():
+            raise ValueError(f"Rule file not found: {rel_clean}")
+        if not rule_name:
+            raise ValueError(f"rule_name is required for {action}")
+
+        text = target.read_text(encoding="utf-8")
+        blocks = list(self._iter_rule_blocks(text))
+        match = next((b for b in blocks if b[0] == rule_name), None)
+        if not match:
+            raise ValueError(f"Rule '{rule_name}' not found in {rel_clean}")
+
+        _name, start_idx, end_idx, _old_code = match
+
+        if action == "edit":
+            if not code_clean:
+                raise ValueError("rule_code is required for edit")
+            new_text = text[:start_idx] + code_clean + ("\n" if not text[end_idx:].startswith("\n") else "") + text[end_idx:]
+            yara.compile(source=new_text)
+            target.write_text(new_text, encoding="utf-8")
+            self.generate_dashboard_data(self.load_stats(), self.load_hits())
+            return {"status": "success", "action": "edit", "file_path": rel_clean, "rule_name": rule_name}
+
+        # action == "delete"
+        remaining = (text[:start_idx].rstrip() + "\n\n" + text[end_idx:].lstrip()).strip()
+        remaining_blocks = list(self._iter_rule_blocks(remaining)) if remaining else []
+        file_deleted = False
+        if not remaining_blocks:
+            target.unlink()
+            file_deleted = True
+        else:
+            final_text = remaining + "\n"
+            yara.compile(source=final_text)
+            target.write_text(final_text, encoding="utf-8")
+
+        removed_hits = 0
+        if purge_hits:
+            hits = self.load_hits()
+            kept_hits = [h for h in hits if h.get("rule_name") != rule_name]
+            removed_hits = len(hits) - len(kept_hits)
+            with open(self.hits_file, "w", encoding="utf-8") as f:
+                json.dump(kept_hits, f, indent=2)
+            self.record_run(0, [], platforms)
+        else:
+            self.generate_dashboard_data(self.load_stats(), self.load_hits())
+
+        return {
+            "status": "success",
+            "action": "delete",
+            "file_path": rel_clean,
+            "rule_name": rule_name,
+            "file_deleted": file_deleted,
+            "removed_hits": removed_hits,
+        }
 
     def generate_dashboard_data(self, stats: Dict[str, Any], all_hits: List[Dict[str, Any]]) -> None:
         """Outputs data.js for zero-CORS browser dashboard viewing."""

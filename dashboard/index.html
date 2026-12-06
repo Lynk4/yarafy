@@ -723,6 +723,45 @@
       font-size: 10px;
       opacity: 0.8;
     }
+
+    .code-editor {
+      width: 100%;
+      min-height: 280px;
+      background: #070a12;
+      border: 1px solid var(--accent-blue);
+      border-radius: 6px;
+      padding: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #e2e8f0;
+      resize: vertical;
+      outline: none;
+    }
+
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.15);
+      color: #fca5a5;
+      border-color: rgba(239, 68, 68, 0.35);
+    }
+
+    .btn-danger:hover {
+      background: rgba(239, 68, 68, 0.28);
+      color: #fff;
+      border-color: #ef4444;
+    }
+
+    .rule-action-box {
+      background: #0b0f19;
+      border: 1px solid var(--card-border);
+      border-radius: 6px;
+      padding: 14px;
+      margin-top: 12px;
+    }
+
+    #add-rule-modal {
+      z-index: 1200;
+    }
   </style>
 </head>
 <body>
@@ -980,6 +1019,8 @@
               <option value="all">All</option>
             </select>
           </div>
+
+          <button class="btn btn-primary" onclick="openAddRuleModal()" style="padding: 6px 12px; font-size: 12px;">+ Add Rule</button>
         </div>
       </section>
 
@@ -1047,6 +1088,17 @@
         <button class="modal-close" onclick="closeRuleModalDirect()">&times;</button>
       </div>
       <div id="rule-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Add Rule Modal -->
+  <div class="modal-overlay" id="add-rule-modal" onclick="closeAddRuleModal(event)">
+    <div class="modal-content" style="max-width: 820px;" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3>Add New YARA Rule</h3>
+        <button class="modal-close" onclick="closeAddRuleModalDirect()">&times;</button>
+      </div>
+      <div id="add-rule-modal-body"></div>
     </div>
   </div>
 
@@ -1584,39 +1636,375 @@
       const plat = (rule.platform || 'unknown').toLowerCase();
       const platBadge = `<span class="badge badge-${plat}">${plat.toUpperCase()}</span>`;
       const ghUrl = `https://github.com/Lynk4/yarafy/blob/main/${rule.file_path}`;
+      const ghEditUrl = `https://github.com/Lynk4/yarafy/edit/main/${rule.file_path}`;
+      const ghDeleteUrl = `https://github.com/Lynk4/yarafy/delete/main/${rule.file_path}`;
+      const hitsCount = rule.total_hits || 0;
 
       body.innerHTML = `
         <div class="rule-meta-grid">
           <div class="rule-meta-pill"><strong>Platform:</strong> ${platBadge}</div>
-          <div class="rule-meta-pill"><strong>Family:</strong> ${rule.malware_family}</div>
-          <div class="rule-meta-pill"><strong>Severity:</strong> ${rule.severity}</div>
-          <div class="rule-meta-pill"><strong>Author:</strong> ${rule.author}</div>
-          <div class="rule-meta-pill"><strong>Date:</strong> ${rule.date}</div>
-          <div class="rule-meta-pill"><strong>Lifetime Hits:</strong> ${rule.total_hits || 0}</div>
-          <div class="rule-meta-pill"><strong>File:</strong> <code>${rule.file_path}</code></div>
+          <div class="rule-meta-pill"><strong>Family:</strong> ${escapeHtml(rule.malware_family)}</div>
+          <div class="rule-meta-pill"><strong>Severity:</strong> ${escapeHtml(rule.severity)}</div>
+          <div class="rule-meta-pill"><strong>Author:</strong> ${escapeHtml(rule.author)}</div>
+          <div class="rule-meta-pill"><strong>Date:</strong> ${escapeHtml(rule.date)}</div>
+          <div class="rule-meta-pill"><strong>Lifetime Hits:</strong> ${hitsCount}</div>
+          <div class="rule-meta-pill"><strong>File:</strong> <code>${escapeHtml(rule.file_path)}</code></div>
         </div>
 
         <div class="detail-section">
           <h4>Description</h4>
           <div style="color: var(--text-main); font-size: 13px; margin-bottom: 16px; background: #0b0f19; padding: 10px 14px; border-radius: 6px; border: 1px solid var(--card-border);">
-            ${rule.description}
+            ${escapeHtml(rule.description)}
           </div>
         </div>
 
         <div class="detail-section">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 8px;">
             <h4 style="margin: 0;">YARA Rule Source Code</h4>
-            <div style="display: flex; gap: 8px;">
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
               <button class="btn btn-primary" id="copy-rule-btn" onclick="copyCurrentRuleCode()">Copy Rule</button>
               <a href="${ghUrl}" target="_blank" class="btn" style="text-decoration: none;">View on GitHub</a>
-              ${(rule.total_hits > 0) ? `<button class="btn" style="background: rgba(244, 63, 94, 0.15); color: #fb7185; border-color: rgba(244, 63, 94, 0.3);" onclick="closeRuleModalDirect(); openRuleHitsModal('${rule.rule_name}');">View ${rule.total_hits} Hits &rarr;</button>` : ''}
+              <a href="${ghEditUrl}" target="_blank" class="btn" style="text-decoration: none;">Edit on GitHub</a>
+              <a href="${ghDeleteUrl}" target="_blank" class="btn btn-danger" style="text-decoration: none;">Delete on GitHub</a>
+              <button class="btn" onclick="toggleRuleEditMode(true)">Edit in GUI</button>
+              <button class="btn btn-danger" onclick="toggleRuleDeleteConfirm(true)">Delete in GUI</button>
+              ${(hitsCount > 0) ? `<button class="btn" style="background: rgba(244, 63, 94, 0.15); color: #fb7185; border-color: rgba(244, 63, 94, 0.3);" onclick="closeRuleModalDirect(); openRuleHitsModal('${rule.rule_name}');">View ${hitsCount} Hits &rarr;</button>` : ''}
             </div>
           </div>
-          <div class="code-viewer">${escapeHtml(rule.source_code || '')}</div>
+
+          <div id="rule-code-readonly" class="code-viewer">${escapeHtml(rule.source_code || '')}</div>
+
+          <div id="rule-edit-container" class="rule-action-box" style="display: none;">
+            <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 8px;">Editing rule <code>${escapeHtml(rule.rule_name)}</code> in <code>${escapeHtml(rule.file_path)}</code> (validated with YARA compiler before saving):</div>
+            <textarea id="rule-edit-textarea" class="code-editor">${escapeHtml(rule.source_code || '')}</textarea>
+            ${renderPatPromptHtml('rule-edit-pat')}
+            <div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px;">
+              <button class="btn" onclick="toggleRuleEditMode(false)">Cancel</button>
+              <button class="btn btn-primary" id="save-rule-edit-btn" onclick="submitRuleEdit()">Save Changes</button>
+            </div>
+          </div>
+
+          <div id="rule-delete-container" class="rule-action-box" style="display: none; border-color: rgba(239, 68, 68, 0.4);">
+            <div style="font-weight: 600; color: #fca5a5; margin-bottom: 6px;">Delete Rule: ${escapeHtml(rule.rule_name)}</div>
+            <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 10px;">
+              Removes this rule from <code>${escapeHtml(rule.file_path)}</code> (and deletes the file if no other rules remain inside it).
+            </div>
+            <label style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-main); margin-bottom: 10px; cursor: pointer;">
+              <input type="checkbox" id="purge-hits-checkbox" checked>
+              <span>Also purge historical detection hits (${hitsCount} hit${hitsCount === 1 ? '' : 's'}) from telemetry &amp; recalculate stats</span>
+            </label>
+            ${renderPatPromptHtml('rule-delete-pat')}
+            <div style="display: flex; justify-content: flex-end; gap: 8px;">
+              <button class="btn" onclick="toggleRuleDeleteConfirm(false)">Cancel</button>
+              <button class="btn btn-danger" id="confirm-rule-delete-btn" onclick="submitRuleDelete()">Confirm Delete</button>
+            </div>
+          </div>
         </div>
       `;
 
       document.getElementById('rule-code-modal').classList.add('active');
+    }
+
+    function isLocalDashboard() {
+      return (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+    }
+
+    function renderPatPromptHtml(inputId) {
+      if (isLocalDashboard() || localStorage.getItem('yarafy_github_pat')) return '';
+      return `
+        <div style="margin-top: 10px; padding: 10px 12px; background: #070a12; border: 1px solid var(--card-border); border-radius: 6px;">
+          <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">
+            GitHub Pages requires a Personal Access Token (<code>workflow</code> / <code>repo</code> scope) once to trigger the rule workflow:
+          </div>
+          <input type="password" id="${inputId}" class="search-input" style="width: 100%; padding: 6px 10px; font-size: 12px;" placeholder="ghp_xxxxxxxxxxxx">
+        </div>
+      `;
+    }
+
+    function toggleRuleEditMode(editing) {
+      const ro = document.getElementById('rule-code-readonly');
+      const ed = document.getElementById('rule-edit-container');
+      const del = document.getElementById('rule-delete-container');
+      if (ro) ro.style.display = editing ? 'none' : 'block';
+      if (ed) ed.style.display = editing ? 'block' : 'none';
+      if (del && editing) del.style.display = 'none';
+    }
+
+    function toggleRuleDeleteConfirm(confirming) {
+      const del = document.getElementById('rule-delete-container');
+      const ed = document.getElementById('rule-edit-container');
+      if (del) del.style.display = confirming ? 'block' : 'none';
+      if (ed && confirming) ed.style.display = 'none';
+    }
+
+    function openAddRuleModal() {
+      const modal = document.getElementById('add-rule-modal');
+      const body = document.getElementById('add-rule-modal-body');
+      if (!modal || !body) return;
+
+      const existingPaths = Array.from(new Set(globalRules.map(r => r.file_path).filter(Boolean))).sort();
+      const today = new Date().toISOString().slice(0, 10);
+      const defaultTemplate = `rule macOS_Custom_Detection {\n    meta:\n        description = "Detects custom macOS threat behavior"\n        author = "Chandra Kant Bauri"\n        date = "${today}"\n        malware_family = "Custom"\n        severity = "High"\n\n    strings:\n        $s1 = "suspicious_indicator" ascii\n\n    condition:\n        (uint32(0) == 0xfeedfacf or uint32(0) == 0xcafebabe) and filesize < 10MB and $s1\n}`;
+
+      body.innerHTML = `
+        <div style="display: grid; grid-template-columns: 160px 1fr; gap: 12px; margin-bottom: 12px;">
+          <div>
+            <label style="display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; text-transform: uppercase;">Platform</label>
+            <select id="add-rule-platform" class="filter-select" style="width: 100%;" onchange="updateNewRulePathSuggestion()">
+              <option value="macos" selected>macOS</option>
+              <option value="windows">Windows</option>
+              <option value="linux">Linux</option>
+              <option value="non-pe">Non-PE</option>
+            </select>
+          </div>
+          <div>
+            <label style="display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; text-transform: uppercase;">Target File Path (.yar)</label>
+            <input type="text" id="add-rule-path" list="existing-rule-paths" class="search-input" style="width: 100%;" value="yara-rules/macos/stealers/custom_rule.yar" placeholder="yara-rules/macos/backdoors/my_rule.yar">
+            <datalist id="existing-rule-paths">
+              ${existingPaths.map(p => `<option value="${escapeHtml(p)}">`).join('')}
+            </datalist>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 10px;">
+          <label style="display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; text-transform: uppercase;">YARA Rule Source Code</label>
+          <textarea id="add-rule-code" class="code-editor">${escapeHtml(defaultTemplate)}</textarea>
+        </div>
+
+        ${renderPatPromptHtml('rule-add-pat')}
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; flex-wrap: wrap; gap: 10px;">
+          <a id="gh-new-rule-link" href="https://github.com/Lynk4/yarafy/new/main/yara-rules/macos" target="_blank" class="btn" style="text-decoration: none;">New Rule on GitHub Web Editor &rarr;</a>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn" onclick="closeAddRuleModalDirect()">Cancel</button>
+            <button class="btn btn-primary" id="submit-add-rule-btn" onclick="submitAddRule()">Create Rule</button>
+          </div>
+        </div>
+      `;
+
+      modal.classList.add('active');
+    }
+
+    function updateNewRulePathSuggestion() {
+      const plat = document.getElementById('add-rule-platform')?.value || 'macos';
+      const pathInput = document.getElementById('add-rule-path');
+      const ghLink = document.getElementById('gh-new-rule-link');
+      if (pathInput && pathInput.value.startsWith('yara-rules/')) {
+        const parts = pathInput.value.split('/');
+        parts[1] = plat;
+        pathInput.value = parts.join('/');
+      }
+      if (ghLink) ghLink.href = `https://github.com/Lynk4/yarafy/new/main/yara-rules/${plat}`;
+    }
+
+    function closeAddRuleModalDirect() {
+      document.getElementById('add-rule-modal')?.classList.remove('active');
+    }
+
+    function closeAddRuleModal(e) {
+      if (e.target.id === 'add-rule-modal') closeAddRuleModalDirect();
+    }
+
+    function resolveToken(patInputId) {
+      let token = localStorage.getItem('yarafy_github_pat') || '';
+      if (!token && patInputId) {
+        token = (document.getElementById(patInputId)?.value || '').trim();
+        if (token) localStorage.setItem('yarafy_github_pat', token);
+      }
+      return token;
+    }
+
+    async function submitAddRule() {
+      const filePath = (document.getElementById('add-rule-path')?.value || '').trim();
+      const ruleCode = document.getElementById('add-rule-code')?.value || '';
+      if (!filePath || !ruleCode.trim()) {
+        showToast('File path and YARA rule code are required.', 'error');
+        return;
+      }
+      await executeRuleChange({
+        action: 'add',
+        file_path: filePath,
+        rule_code: ruleCode,
+        patInputId: 'rule-add-pat',
+        btnId: 'submit-add-rule-btn',
+        onSuccess: () => closeAddRuleModalDirect()
+      });
+    }
+
+    async function submitRuleEdit() {
+      if (!currentInspectedRule) return;
+      const ruleCode = document.getElementById('rule-edit-textarea')?.value || '';
+      if (!ruleCode.trim()) {
+        showToast('YARA rule code cannot be empty.', 'error');
+        return;
+      }
+      await executeRuleChange({
+        action: 'edit',
+        file_path: currentInspectedRule.file_path,
+        rule_name: currentInspectedRule.rule_name,
+        rule_code: ruleCode,
+        patInputId: 'rule-edit-pat',
+        btnId: 'save-rule-edit-btn',
+        onSuccess: () => closeRuleModalDirect()
+      });
+    }
+
+    async function submitRuleDelete() {
+      if (!currentInspectedRule) return;
+      const purgeHits = Boolean(document.getElementById('purge-hits-checkbox')?.checked);
+      await executeRuleChange({
+        action: 'delete',
+        file_path: currentInspectedRule.file_path,
+        rule_name: currentInspectedRule.rule_name,
+        purge_hits: purgeHits,
+        patInputId: 'rule-delete-pat',
+        btnId: 'confirm-rule-delete-btn',
+        onSuccess: () => closeRuleModalDirect()
+      });
+    }
+
+    async function executeRuleChange({ action, file_path, rule_name = '', rule_code = '', purge_hits = false, patInputId, btnId, onSuccess }) {
+      const btn = document.getElementById(btnId);
+      const originalText = btn ? btn.textContent : '';
+      if (btn) { btn.disabled = true; btn.textContent = 'Working...'; }
+
+      const restoreBtn = () => {
+        if (btn) { btn.disabled = false; btn.textContent = originalText; }
+      };
+
+      if (isLocalDashboard()) {
+        try {
+          const res = await fetch('/api/manage-rule', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ action, file_path, rule_name, rule_code, purge_hits })
+          });
+          const data = await res.json();
+          restoreBtn();
+          if (!res.ok || data.status !== 'success') {
+            showToast(`Rule ${action} failed: ${data.error || 'Unknown error'}`, 'error');
+            return;
+          }
+          await reloadLocalDataJs();
+          if (onSuccess) onSuccess();
+          showToast(`Rule ${action} succeeded (${data.rule_name || file_path}).`, 'success');
+        } catch (err) {
+          restoreBtn();
+          showToast(`Request failed: ${err.message}`, 'error');
+        }
+        return;
+      }
+
+      const token = resolveToken(patInputId);
+      if (!token) {
+        restoreBtn();
+        showToast('Enter a GitHub PAT (with workflow scope) or use the GitHub Web Editor link.', 'error');
+        return;
+      }
+
+      const startTime = Date.now();
+      try {
+        const res = await fetch('https://api.github.com/repos/Lynk4/yarafy/actions/workflows/manage_rules.yml/dispatches', {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': `Bearer ${token}`
+          },
+          body: JSON.stringify({
+            ref: 'main',
+            inputs: {
+              action,
+              file_path,
+              rule_name,
+              rule_code,
+              purge_hits
+            }
+          })
+        });
+
+        if (res.status !== 204) {
+          restoreBtn();
+          const err = await res.json().catch(() => ({}));
+          showToast(`GitHub dispatch failed (${res.status}): ${err.message || 'Check token permissions'}`, 'error');
+          if (res.status === 401 || res.status === 403) localStorage.removeItem('yarafy_github_pat');
+          return;
+        }
+
+        if (onSuccess) onSuccess();
+        restoreBtn();
+        showToast(`Rule ${action} workflow running on GitHub Actions (~25s)...`, 'info');
+        pollRuleWorkflowAndSync(token, startTime, action);
+      } catch (err) {
+        restoreBtn();
+        showToast(`Request failed: ${err.message}`, 'error');
+      }
+    }
+
+    async function reloadLocalDataJs() {
+      const res = await fetch('data.js?t=' + Date.now());
+      if (res.ok) {
+        applyFreshDataJsText(await res.text());
+      }
+    }
+
+    function applyFreshDataJsText(code) {
+      const match = code.match(/window\.YARAFY_DATA\s*=\s*(\{[\s\S]*\});?\s*$/);
+      if (!match || !match[1]) return false;
+      const freshData = JSON.parse(match[1]);
+      window.YARAFY_DATA = freshData;
+      globalHits = freshData.hits || [];
+      globalStats = freshData.stats || {};
+      globalRules = freshData.rules || [];
+      updateKPIs();
+      updateRulesKPIs();
+      populateFamilyDropdown();
+      renderCharts();
+      applyFilters();
+      applyRuleFilters();
+      return true;
+    }
+
+    function pollRuleWorkflowAndSync(token, startTime, action) {
+      let attempts = 0;
+      const interval = setInterval(async () => {
+        attempts++;
+        if (attempts > 36) {
+          clearInterval(interval);
+          showToast('Workflow taking longer than expected. Check GitHub Actions.', 'info');
+          return;
+        }
+        try {
+          const runRes = await fetch('https://api.github.com/repos/Lynk4/yarafy/actions/workflows/manage_rules.yml/runs?per_page=1', {
+            headers: {
+              'Accept': 'application/vnd.github+json',
+              'Authorization': `Bearer ${token}`
+            }
+          });
+          if (!runRes.ok) return;
+          const latestRun = (await runRes.json()).workflow_runs?.[0];
+          if (!latestRun) return;
+          if (new Date(latestRun.created_at).getTime() >= startTime - 15000 && latestRun.status === 'completed') {
+            clearInterval(interval);
+            if (latestRun.conclusion === 'success') {
+              const fileRes = await fetch('https://api.github.com/repos/Lynk4/yarafy/contents/dashboard/data.js', {
+                headers: {
+                  'Accept': 'application/vnd.github.raw+json',
+                  'Authorization': `Bearer ${token}`
+                }
+              });
+              if (fileRes.ok && applyFreshDataJsText(await fileRes.text())) {
+                showToast(`Rule ${action} complete & catalog synced!`, 'success');
+              } else {
+                showToast(`Rule ${action} committed. Refresh page in a moment.`, 'info');
+              }
+            } else {
+              showToast(`Rule ${action} failed (YARA syntax/validation error). Check GitHub Actions logs.`, 'error');
+            }
+          }
+        } catch (e) {
+          // Retry on transient error
+        }
+      }, 3500);
     }
 
     function escapeHtml(str) {
@@ -2403,6 +2791,8 @@ Source: ${hit.source_feed || 'N/A'}
       if (e.key === 'Escape') {
         if (document.getElementById('static-reanalyze-modal')?.classList.contains('active')) {
           closeStaticReanalyzeModalDirect();
+        } else if (document.getElementById('add-rule-modal')?.classList.contains('active')) {
+          closeAddRuleModalDirect();
         } else if (document.getElementById('detail-modal')?.classList.contains('active')) {
           closeModalDirect();
         } else if (document.getElementById('rule-hits-modal')?.classList.contains('active')) {
