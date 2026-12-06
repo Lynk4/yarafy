@@ -120,3 +120,50 @@ rule OSX_Stealer_AMOS_Generic_2026 {
             (3 of ($cmd_*) and 2 of ($persist_*))
         )
 }
+
+rule OSX_Stealer_MacSync_2026 {
+    meta:
+        description = "signed 2026 MacSync (DevUpdateSuite) signed Stage-1 Swift loader binaries"
+        author = "Chandra Kant Bauri"
+        date = "2026-11-27"
+        hash_fat = "173ff5ede7c28163ceaa9440de8a02cef26295f8be06b6b0f90b0a4284471bc2"
+        hash_arm64 = "73d6c7030430ba95cd6bdc7632411f864d51ffdf9517333722effe689e838ff7"
+        malware_family = "MacSync / Mac.c"
+
+    strings:
+        // Developer ID code signing metadata
+        $id = "net.devupdatesuite.helper" ascii
+        $team = "FXLRBULWJ6" ascii
+
+        // Network and staging behavioral cluster
+        $c2 = "obsidiangate.space/curl/" ascii
+        $ua = "DevUpdateSuite/1.0 (macOS)" ascii
+        $base = "/Library/Application Support/DevUpdateSuite" ascii
+        $log = "/Library/Logs/DevUpdateSuite.log" ascii
+        $tmp = "/tmp/devupdatesuite" ascii
+        $quar = "com.apple.quarantine" ascii
+
+        // ARM64 shebang ('!') check followed by inline "/bin/zsh" construction (0x1000062bc..0x1000062d0)
+        // cmp w25, #0x21; b.ne ...; mov x0, #0x622f; movk x0, #0x6e69, lsl #16; movk x0, #0x7a2f, lsl #32; movk x0, #0x6873, lsl #48
+        $arm64_shebang_zsh = { 3F 87 00 71 ?? ?? ?? 54 E0 45 8C D2 20 CD AD F2 E0 45 CF F2 60 0E ED F2 }
+
+        // ARM64 inline "FXLRBULWJ6" Team ID register construction (0x10000340c..0x10000341c)
+        $arm64_team_imm = { C8 08 8B D2 88 49 AA F2 48 A8 CA F2 88 E9 EA F2 49 C9 86 D2 }
+
+    condition:
+        // Mach-O headers (FAT Universal or thin 64-bit)
+        (
+            uint32(0) == 0xfeedfacf or
+            uint32(0) == 0xcffaedfe or
+            uint32(0) == 0xcafebabe or
+            uint32(0) == 0xbebafeca
+        )
+        and filesize > 50KB and filesize < 10MB
+        and (
+            ($c2 and $quar) or
+            ($id and $team and $quar) or
+            (3 of ($ua, $c2, $base, $log, $tmp) and $quar) or
+            ($arm64_shebang_zsh and $quar and 2 of ($ua, $c2, $base, $log, $tmp)) or
+            $arm64_team_imm
+        )
+}
