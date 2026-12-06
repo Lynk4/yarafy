@@ -263,3 +263,77 @@ rule OSX_Stealer_Banshee {
             ($build_token and $sign_id)
         )
 }
+
+rule OSX_Dropper_CloudSyncD_2026 {
+    meta:
+        description = "Detects CloudSyncD 2026 macOS Stage-1,Stage-2 Mach-O"
+        author = "Chandra "
+        date = "2026-11-30"
+        sample_sha256_fat = "524a7bcc8edcadc6f4381459f79769e1ec534aa78f66e5c38a6678bd55cf2572"
+        sample_sha256_arm64 = "f4c69df185344fdb08c0d1c342f92a688727e3715e0c630fb6b26d515c35183d"
+
+    strings:
+        // Zero-width Unicode UTF-8 pair in __TEXT,__cstring: U+200C \0 U+200B \0
+        $zwc_utf8_pair = { E2 80 8C 00 E2 80 8B 00 }
+
+        // ARM64 zwc::encode_byte bit-tester: sxtb w8, w0 ... mov w2, #3 ... tst w20, #0x40 ... tst w20, #0x20
+        $zwc_arm64_encoder = { 08 1C 00 13 7F 7E 00 A9 7F 0A 00 F9 [28-40] 62 00 80 52 [4] 9F 02 1A 72 [16] 9F 02 1B 72 }
+
+        // Compile-time string obfuscator sobf::K 32-byte key table
+        $sobf_keytab = { D7 19 BF 57 E6 5B A0 9D E1 BA CD B1 82 C9 91 18 ED AF D5 18 FD 3A 4A 97 97 BC AD 22 1A DB 81 51 }
+
+        // ARM64 sobf::reveal rolling XOR loop: mov w9, #0x83; mul x9, x22, x9; and x11, x22, #0x1f ... eor x3
+        $sobf_arm64_reveal = { 69 10 80 52 C9 7E 09 9B CB 12 40 92 [20-32] 8C 01 09 4A 8C 01 0B 4A 8C 01 0D 4A }
+
+        // Decoy Cocoa UI class & URL delegate identifiers shared across x86_64/arm64
+        $ui_modern_status = "ModernStatusWindow" ascii
+        $ui_alert_handler = "AlertButtonHandler" ascii
+        $url_delegate = "CSURLInsecureDelegate" ascii
+
+        // Embedded universal Mach-O header header inside __TEXT,__const (x86_64 + arm64)
+        $emb_fat_header = { CA FE BA BE 00 00 00 02 01 00 00 07 00 00 00 03 }
+        $sigma = "expand 32-byte k" ascii
+
+    condition:
+        (
+            uint32(0) == 0xfeedfacf or
+            uint32(0) == 0xcffaedfe or
+            uint32(0) == 0xcafebabe or
+            uint32(0) == 0xbebafeca
+        ) and
+        filesize > 200KB and
+        filesize < 5MB and
+        $zwc_utf8_pair and
+        1 of ($sobf_keytab, $sobf_arm64_reveal, $zwc_arm64_encoder) and
+        2 of ($ui_modern_status, $ui_alert_handler, $url_delegate, $emb_fat_header, $sigma)
+}
+
+rule OSX_Backdoor_CloudSyncD_Stage2 {
+    meta:
+        description = "Stage-2 Mach-O ChaCha20-Poly1305"
+        author = "Chandra "
+        date = "2026-11-30"
+        sample_sha256_stage2_fat = "071d58f590d155b8ef991a9fe6f9c0a85ccc190d5266c770b5296e4550e084a5"
+        sample_sha256_stage2_arm64 = "74fea25aba11fef0572ecef3dda0c819e6841150f3154bee2e26ec71c06c85ed"
+
+    strings:
+        $sigma = "expand 32-byte k" ascii
+        $url_delegate = "CSURLInsecureDelegate" ascii
+        $sobf_keytab = { D7 19 BF 57 E6 5B A0 9D E1 BA CD B1 82 C9 91 18 ED AF D5 18 FD 3A 4A 97 97 BC AD 22 1A DB 81 51 }
+        $sobf_arm64_reveal = { 69 10 80 52 C9 7E 09 9B CB 12 40 92 [20-32] 8C 01 09 4A 8C 01 0B 4A 8C 01 0D 4A }
+        // ARM64 chacha20_block core: mov w10, #10; ldp w4, w8, [x1, #56]; add/eor/ror #16; add; eor/ror #20; add/eor/ror #24
+        $chacha20_arm64_qr = { 4A 01 80 52 24 20 47 29 8C 01 13 0B 31 02 0C 4A 31 42 91 13 [4] B3 00 13 4A 73 52 93 13 6C 02 0C 0B 91 01 11 4A 31 62 91 13 }
+
+    condition:
+        (
+            uint32(0) == 0xfeedfacf or
+            uint32(0) == 0xcffaedfe or
+            uint32(0) == 0xcafebabe or
+            uint32(0) == 0xbebafeca
+        ) and
+        filesize > 100KB and
+        filesize < 2MB and
+        $sigma and
+        $url_delegate and
+        1 of ($sobf_keytab, $sobf_arm64_reveal, $chacha20_arm64_qr)
+}
