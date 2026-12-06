@@ -35,7 +35,7 @@ window.YARAFY_DATA = {
     },
     "new_hits_this_run": 0,
     "refreshed_hits_this_run": 233,
-    "total_rules": 18
+    "total_rules": 19
   },
   "hits": [
     {
@@ -129017,6 +129017,20 @@ window.YARAFY_DATA = {
       "strings_count": 3,
       "total_hits": 1,
       "source_code": "rule OSX_Avenger_Stealer_Keychain_Helper {\n    meta:\n        description = \"carved or standalone keychain dumper helper dropped by Avenger / PAM Stealer\"\n        author = \"Chandra Kant Bauri\"\n        date = \"2026-11-09\"\n        malware_family = \"AvengerStealer\"\n        platform = \"macOS\"\n\n    strings:\n        // Keychain Dumper Helper (kh): Unique ad-hoc code-signing identifier & API\n        $kh_id  = \"kh-57aebaab0e5de898\" ascii\n        $sec1   = \"SecItemCopyMatching\" ascii\n        $sec2   = \"kSecClassGenericPassword\" ascii\n\n    condition:\n        uint32(0) == 0xfeedfacf and\n        (uint32(4) == 0x0100000c or uint32(4) == 0x01000007) and\n        filesize < 200KB and\n        $kh_id and\n        all of ($sec*)\n}"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "file_path": "yara-rules/macos/stealers/Generic_stealers.yar",
+      "description": "Atomic macOS Stealer (AMOS)",
+      "malware_family": "Atomic Stealer / AMOS",
+      "author": "Unknown",
+      "date": "2026-08-20",
+      "severity": "Medium",
+      "tags": [],
+      "strings_count": 19,
+      "total_hits": 0,
+      "source_code": "rule OSX_Stealer_AMOS_Generic_2026 {\n    meta:\n        Author = \"Chandra Kant Bauri\"\n        description = \"Atomic macOS Stealer (AMOS)\"\n        date = \"2026-08-20\"\n        sample = \"5277bb0dd553d54d81dbd8a12d4634f9\"\n        malware_family = \"Atomic Stealer / AMOS\"\n        os = \"macos\"\n\n    strings:\n        // Layer 1: C++ Symbols for serialized build config\n        $sym_1 = \"build_info_t\" ascii\n        $sym_2 = \"serialized_build_info_t\" ascii\n        $sym_3 = \"_g_serialized_build_info\" ascii\n\n        // Layer 2: AMOS Persistence & Artifact Names\n        $persist_1 = \"com.hlpr.agent\" ascii\n        $persist_2 = \".hlpr\" ascii\n        $persist_3 = \".agnt\" ascii\n\n        // Layer 3: AMOS C2 Endpoints and Upload Form Fields\n        $c2_api_1 = \"/api/reports/upload\" ascii\n        $c2_api_2 = \"/api/download/app-bundle\" ascii\n        $c2_api_3 = \"/api/agent/download\" ascii\n        $c2_field_1 = \"report_file=@\" ascii\n        $c2_field_2 = \"build_tag=\" ascii\n\n        // Layer 4: Characteristic AMOS Command Lines & TTP Sequences\n        $cmd_1 = \"SPSoftwareDataType SPHardwareDataType SPDisplaysDataType\" ascii\n        $cmd_2 = \"ditto -c -k --sequesterRsrc\" ascii\n        $cmd_3 = \"security find-generic-password\" ascii\n        $cmd_4 = \"dscl . -authonly\" ascii\n        $cmd_5 = \"com.apple.notificationcenterui doNotDisturb\" ascii\n\n        // Layer 5: Bytecode Signatures (ARM64)\n        // Rolling-ROR Decryption Loop: bfxil, ldrb, add, ldrb, eor, strb, ror x9, x9, #1\n        $op_arm64_dec = { 4b 09 40 b3 6b 01 40 39 [2-6] 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93 }\n\n        // Stack-string 32-byte XOR key loader sequences:\n        // mov wX, #0x5b22 ; movk wX, #0xf39f, lsl #16 (0xf39f5b22)\n        $op_key_load_1 = { 4? 64 8b 52 e? 73 be 72 }\n        // mov wX, #0x60cd ; movk wX, #0x5929, lsl #16 (0x592960cd)\n        $op_key_load_2 = { a? 19 8c 52 2? 25 ab 72 }\n\n    condition:\n        // Mach-O 64-bit, 32-bit, or Universal/FAT binary headers\n        (uint32(0) == 0xfeedfacf or uint32(0) == 0xfeedface or \n         uint32(0) == 0xbebafeca or uint32(0) == 0xcafebabe) and (\n            // Symbol indicators + at least one behavioral artifact\n            (2 of ($sym_*) and (1 of ($c2_*) or 1 of ($cmd_*) or 1 of ($persist_*) or $op_arm64_dec or 1 of ($op_key_load_*))) or\n            \n            // C2 endpoints + Recon / Persistence commands / Form fields\n            (1 of ($c2_api_*) and (1 of ($cmd_*) or 1 of ($persist_*) or 1 of ($c2_field_*))) or\n            \n            // Decryption loop + any AMOS artifact / symbol / key loader\n            ($op_arm64_dec and (1 of ($sym_*) or 1 of ($c2_*) or 1 of ($cmd_*) or 1 of ($persist_*) or 1 of ($op_key_load_*))) or\n            \n            // High density of stack string key loader opcodes (for stripped/packed variants)\n            (#op_key_load_1 > 3 and #op_key_load_2 > 3) or\n            \n            // High density of characteristic TTP commands\n            (3 of ($cmd_*) and 2 of ($persist_*))\n        )\n}"
     }
   ]
 };
