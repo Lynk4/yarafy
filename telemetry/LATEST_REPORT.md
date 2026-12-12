@@ -1,19 +1,19 @@
 # Yarafy Telemetry & Threat Hunting Report
 
-**Last Run:** `2026-12-11T08:12:58.832622+00:00`
-**Total Samples Scanned:** `28814` | **Total Rule Hits:** `556`
+**Last Run:** `2026-12-12T20:15:53.095217+00:00`
+**Total Samples Scanned:** `28957` | **Total Rule Hits:** `557`
 
 ## Hits Breakdown by Source Feed
 | Source Feed | Total Hits |
 | :--- | :--- |
-| **MalwareBazaar** | `239` |
+| **MalwareBazaar** | `240` |
 | **VirusTotal Enterprise** | `19` |
 | **Local File** | `298` |
 
 ## Hits Breakdown by Platform
 | Platform | Total Hits |
 | :--- | :--- |
-| **MACOS** | `556` |
+| **MACOS** | `557` |
 | **WINDOWS** | `0` |
 | **LINUX** | `0` |
 | **NON-PE** | `0` |
@@ -26,7 +26,7 @@
 | [`OSX_Stealer_AMOS_Generic_2026`](../yara-rules/) | `78` |
 | [`OSX_Foxveil_AMOS_Stage4_Generic`](../yara-rules/) | `21` |
 | [`OSX_Avenger_Stealer`](../yara-rules/) | `19` |
-| [`MALW_macOS_MacSync_Stealer_Universal`](../yara-rules/) | `10` |
+| [`MALW_macOS_MacSync_Stealer_Universal`](../yara-rules/) | `11` |
 | [`Macho_Trojan_CloudSync_Generic`](../yara-rules/) | `9` |
 | [`Macho_Trojan_CloudSync_1006YR`](../yara-rules/) | `8` |
 | [`osx_stealer_icmacos`](../yara-rules/) | `8` |
@@ -47,10 +47,11 @@
 ## Recent Positive Detections
 | Timestamp | Source Feed | Rule | Platform | SHA256 | VT Detection | VT Threat Label |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 20:15:53 | **MalwareBazaar** | `MALW_macOS_MacSync_Stealer_Universal` | macos_stealers_macsync_yar | [`2d6a46aa4e...`](https://www.virustotal.com/gui/file/2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7) | `8/54` | `trojan.ih9kx5` |
 | 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic` | macos | [`0c0d5120b2...`](https://www.virustotal.com/gui/file/0c0d5120b29bb7a35a96c1d6064b09d7d260b91249d8649a240ee96f768e77c2) | `36/64` | `trojan.stealer/amos` |
 | 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic_2026` | macos | [`0c0d5120b2...`](https://www.virustotal.com/gui/file/0c0d5120b29bb7a35a96c1d6064b09d7d260b91249d8649a240ee96f768e77c2) | `36/64` | `trojan.stealer/amos` |
-| 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic` | macos | [`77afbc54df...`](https://www.virustotal.com/gui/file/77afbc54df498ec2529e652f601a11ea711857990ed91f234a7e30b6b4c46c95) | `32/59` | `trojan.stealer/amos` |
-| 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic_2026` | macos | [`77afbc54df...`](https://www.virustotal.com/gui/file/77afbc54df498ec2529e652f601a11ea711857990ed91f234a7e30b6b4c46c95) | `32/59` | `trojan.stealer/amos` |
+| 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic` | macos | [`77afbc54df...`](https://www.virustotal.com/gui/file/77afbc54df498ec2529e652f601a11ea711857990ed91f234a7e30b6b4c46c95) | `34/61` | `trojan.stealer/amos` |
+| 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic_2026` | macos | [`77afbc54df...`](https://www.virustotal.com/gui/file/77afbc54df498ec2529e652f601a11ea711857990ed91f234a7e30b6b4c46c95) | `34/61` | `trojan.stealer/amos` |
 | 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic` | macos | [`ca2e5fbeef...`](https://www.virustotal.com/gui/file/ca2e5fbeef44ac5c40553d50d85ce65371fc082df75ea61e5adc29c720ca1fc9) | `34/63` | `trojan.stealer/amos` |
 | 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic_2026` | macos | [`ca2e5fbeef...`](https://www.virustotal.com/gui/file/ca2e5fbeef44ac5c40553d50d85ce65371fc082df75ea61e5adc29c720ca1fc9) | `34/63` | `trojan.stealer/amos` |
 | 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic` | macos | [`cf0358c53e...`](https://www.virustotal.com/gui/file/cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a) | `34/63` | `trojan.stealer/amos` |
@@ -96,4 +97,3 @@
 | 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic_2026` | macos | [`6d4048ca38...`](https://www.virustotal.com/gui/file/6d4048ca384080913195b32bddecdf36e2b5f8160510ae3abc84246dfc135618) | `37/63` | `trojan.stealer/amos` |
 | 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic` | macos | [`a29f3acaba...`](https://www.virustotal.com/gui/file/a29f3acaba38b98444cbbb0ef678764e8cabacff497267e1f7ed13dcfd923295) | `35/63` | `trojan.stealer/amos` |
 | 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Stealer_AMOS_Generic_2026` | macos | [`a29f3acaba...`](https://www.virustotal.com/gui/file/a29f3acaba38b98444cbbb0ef678764e8cabacff497267e1f7ed13dcfd923295) | `35/63` | `trojan.stealer/amos` |
-| 2026-12-11 08:12:58 | **MalwareBazaar** | `OSX_Avenger_Stealer` | macos_stealers_pam_stealer_yar | [`d6dc0ffc4f...`](https://www.virustotal.com/gui/file/d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647) | `28/57` | `trojan.cloudsyncd/cldsync` |
