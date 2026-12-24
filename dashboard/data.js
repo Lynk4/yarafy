@@ -1,10 +1,10 @@
 window.YARAFY_DATA = {
   "stats": {
-    "total_scanned": 28957,
-    "total_hits": 557,
-    "last_run": "2026-12-12T20:15:53.095217+00:00",
+    "total_scanned": 29718,
+    "total_hits": 558,
+    "last_run": "2026-12-24T15:05:25.498115+00:00",
     "hits_by_platform": {
-      "macos": 557,
+      "macos": 558,
       "windows": 0,
       "linux": 0,
       "non-pe": 0
@@ -24,7 +24,7 @@ window.YARAFY_DATA = {
       "macOS_Backdoor_C5_Implant": 1,
       "OSX_Malware_EvilQuest_ThiefQuest": 271,
       "Macho_Jockey_Implant": 2,
-      "OSX_Avenger_Stealer": 19,
+      "OSX_Avenger_Stealer": 20,
       "OSX_Avenger_Stealer_Keychain_Helper": 1,
       "osx_stealer_icmacos": 8,
       "OSX_Stealer_AMOS_Generic_2026": 78,
@@ -34,12 +34,12 @@ window.YARAFY_DATA = {
       "OSX_Dropper_CloudSyncD_2026": 2
     },
     "hits_by_source": {
-      "MalwareBazaar": 240,
+      "MalwareBazaar": 241,
       "VirusTotal Enterprise": 19,
       "Local File": 298
     },
     "new_hits_this_run": 1,
-    "refreshed_hits_this_run": 68,
+    "refreshed_hits_this_run": 185,
     "total_rules": 30
   },
   "hits": [
@@ -1178,9 +1178,9 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 37,
-        "total_engines": 63,
-        "detection_ratio": "37/63",
-        "suggested_threat_label": "trojan.stealer/infostl",
+        "total_engines": 61,
+        "detection_ratio": "37/61",
+        "suggested_threat_label": "trojan.stealer/atomic",
         "popular_threat_category": [
           {
             "value": "trojan",
@@ -1194,11 +1194,11 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
+          "arm",
           "multi-arch",
-          "self-signed",
           "macho",
-          "arm"
+          "64bits",
+          "self-signed"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -1212,7 +1212,7 @@ window.YARAFY_DATA = {
       },
       "detected_at": "2026-08-31T14:41:41.676801+00:00",
       "source_feed": "MalwareBazaar",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -1303,14 +1303,14 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 36,
-        "total_engines": 63,
-        "detection_ratio": "36/63",
-        "suggested_threat_label": "trojan.stealer/infostl",
+        "positives": 38,
+        "total_engines": 62,
+        "detection_ratio": "38/62",
+        "suggested_threat_label": "trojan.stealer/atomic",
         "popular_threat_category": [
           {
-            "count": 19,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 20
           }
         ],
         "names": [
@@ -1320,11 +1320,11 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "arm",
-          "multi-arch",
+          "self-signed",
           "64bits",
-          "self-signed"
+          "arm",
+          "macho",
+          "multi-arch"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -1338,7 +1338,7 @@ window.YARAFY_DATA = {
       },
       "detected_at": "2026-08-31T14:41:41.676801+00:00",
       "source_feed": "MalwareBazaar",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "MALW_macOS_MacSync_Stealer_Universal",
@@ -1427,12 +1427,12 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/infostl",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 19
+            "count": 19,
+            "value": "trojan"
           },
           {
-            "value": "downloader",
-            "count": 3
+            "count": 3,
+            "value": "downloader"
           }
         ],
         "names": [
@@ -1461,7 +1461,7 @@ window.YARAFY_DATA = {
       },
       "detected_at": "2026-08-31T14:41:41.676801+00:00",
       "source_feed": "MalwareBazaar",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -1521,14 +1521,14 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 37,
-        "total_engines": 58,
-        "detection_ratio": "37/58",
+        "positives": 38,
+        "total_engines": 62,
+        "detection_ratio": "38/62",
         "suggested_threat_label": "trojan.amos/stealer",
         "popular_threat_category": [
           {
-            "count": 21,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 21
           }
         ],
         "names": [
@@ -1540,28 +1540,30 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "multi-arch",
-          "arm",
-          "64bits",
-          "self-signed",
-          "checks-cpu-name",
           "password-dialog",
+          "os-credentials",
+          "64bits",
           "crypto-wallets",
+          "macho",
+          "checks-cpu-name",
+          "arm",
           "checks-vm",
-          "os-credentials"
+          "multi-arch",
+          "self-signed"
         ],
         "reputation": -160,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
-          "Sophos": "OSX/InfoStl-FX"
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/30f97ae88f8861eeadeb54854d47078724e52e2ef36dd847180663b7f5763168"
       },
       "detected_at": "2026-08-31T14:41:41.676801+00:00",
       "source_feed": "MalwareBazaar",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "MALW_macOS_MacSync_Stealer_Universal",
@@ -2786,31 +2788,32 @@ window.YARAFY_DATA = {
       "source_feed": "VirusTotal Enterprise",
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 36,
-        "total_engines": 62,
-        "detection_ratio": "36/62",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 21
+            "count": 22,
+            "value": "trojan"
           }
         ],
         "names": [
+          "dvwp2k.exe",
           "69070869AA9AA3093036C27BABC04052",
           "6cbcd5c5b3c1bdef8d23f019fce29221ffc0f6ea32c79e2d1a1b57f40571bca5.macho",
           "d1dxajouzpz3eomc"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-delete",
-          "checks-cpu-name",
-          "self-signed",
           "macho",
           "password-dialog",
-          "64bits",
+          "checks-cpu-name",
+          "self-delete",
           "arm",
-          "multi-arch"
+          "self-signed",
+          "multi-arch",
+          "64bits"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -2837,7 +2840,7 @@ window.YARAFY_DATA = {
           "stealer"
         ]
       },
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -3365,29 +3368,30 @@ window.YARAFY_DATA = {
       "source_feed": "VirusTotal Enterprise",
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 62,
-        "detection_ratio": "35/62",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 20,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 21
           }
         ],
         "names": [
+          "pmeh64w.exe",
           "e0stmozypv2fv7xs",
           "3ECEBEE5D28275A6E6DA939F6FA18B20",
           "c69dfd8e46ebea022ac512d9596fe5b1345bcd631815f0e759ea2e941d80df93.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "self-signed",
+          "arm",
           "64bits",
+          "multi-arch",
           "checks-cpu-name",
           "macho",
-          "arm"
+          "self-signed"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -3414,7 +3418,7 @@ window.YARAFY_DATA = {
           "stealer"
         ]
       },
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "MALW_macOS_MacSync_Stealer_Universal",
@@ -28256,18 +28260,18 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
+        "positives": 36,
+        "total_engines": 62,
+        "detection_ratio": "36/62",
         "suggested_threat_label": "trojan.stealer/coins",
         "popular_threat_category": [
           {
-            "count": 13,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 14
           },
           {
-            "count": 11,
-            "value": "downloader"
+            "value": "downloader",
+            "count": 11
           }
         ],
         "names": [
@@ -28279,8 +28283,8 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "64bits"
+          "64bits",
+          "macho"
         ],
         "reputation": -59,
         "key_engine_detections": {
@@ -28293,7 +28297,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/f80ff072316e2d62490df743cbd5363bfb6ec5459409cc162d0602f7a1c607bb"
       },
       "detected_at": "2026-10-08T06:28:54.784186+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "MALW_macOS_MacSync_Stealer_Universal",
@@ -28476,9 +28480,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 36,
+        "positives": 37,
         "total_engines": 63,
-        "detection_ratio": "36/63",
+        "detection_ratio": "37/63",
         "suggested_threat_label": "trojan.stealer/coins",
         "popular_threat_category": [
           {
@@ -28499,11 +28503,11 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "arm",
-          "self-signed",
+          "macho",
           "64bits",
-          "macho"
+          "self-signed",
+          "multi-arch",
+          "arm"
         ],
         "reputation": -59,
         "key_engine_detections": {
@@ -28516,7 +28520,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/f5471a00bb6cdaf01e44311c04de2e66c6f92ccc4b8e42bbb1bcb4e48f86ef3e"
       },
       "detected_at": "2026-10-08T06:28:54.784186+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -31243,7 +31247,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/8e9dd132e044d2d44ef09c4bcce1ab64f089100a7c6414c9b8d0c95c57cabcd0"
       },
       "detected_at": "2026-10-19T21:33:01.399119+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -123886,8 +123890,8 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "64bits"
+          "64bits",
+          "macho"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -123899,7 +123903,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/bc8d70f000e73c0c7a69a2676805190e7109cab59df3e34c5a74d2cb7f13a7e4"
       },
       "detected_at": "2026-11-15T01:38:36.980750+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "osx_stealer_icmacos",
@@ -124458,13 +124462,13 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 26,
-        "total_engines": 48,
-        "detection_ratio": "26/48",
-        "suggested_threat_label": "trojan.stealer/infostealer",
+        "positives": 32,
+        "total_engines": 60,
+        "detection_ratio": "32/60",
+        "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 16,
+            "count": 21,
             "value": "trojan"
           },
           {
@@ -124479,19 +124483,21 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
+          "macho",
           "service-scan",
-          "macho"
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/Icarus!AMTB",
-          "Sophos": "OSX/InfoStl-IV"
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.f",
+          "Sophos": "OSX/InfoStl-IV",
+          "ESET-NOD32": "OSX/PSW.Agent.KF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/a9b21ac0112855b835b5e5850ef167471eff7305d42b3a8104c1961b257a444d"
       },
       "detected_at": "2026-11-15T01:38:36.980750+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "osx_stealer_icmacos",
@@ -125415,18 +125421,18 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
+        "positives": 33,
+        "total_engines": 60,
+        "detection_ratio": "33/60",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 22
+            "count": 22,
+            "value": "trojan"
           },
           {
-            "value": "adware",
-            "count": 1
+            "count": 1,
+            "value": "adware"
           }
         ],
         "names": [
@@ -125437,8 +125443,8 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
-          "macho"
+          "macho",
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -125450,7 +125456,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/e52855d447d152bb698e565f361161cdc8946183ab09bf3cbea89765a2b5ff31"
       },
       "detected_at": "2026-11-15T01:38:36.980750+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "osx_stealer_icmacos",
@@ -126379,18 +126385,18 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
+        "positives": 34,
+        "total_engines": 62,
+        "detection_ratio": "34/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 22,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 21
           },
           {
-            "count": 1,
-            "value": "adware"
+            "value": "adware",
+            "count": 1
           }
         ],
         "names": [
@@ -126401,10 +126407,10 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
+          "self-signed",
           "arm",
           "macho",
-          "64bits",
-          "self-signed"
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -126416,7 +126422,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/d9df05a3fb68d302ecf134a1214b609c6ec0a3fb9122907214afac3908b587f4"
       },
       "detected_at": "2026-11-15T01:38:36.980750+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "osx_stealer_icmacos",
@@ -126975,18 +126981,18 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
+        "positives": 33,
+        "total_engines": 61,
+        "detection_ratio": "33/61",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 22,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 22
           },
           {
-            "count": 1,
-            "value": "adware"
+            "value": "adware",
+            "count": 1
           }
         ],
         "names": [
@@ -126996,10 +127002,10 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
+          "macho",
           "arm",
-          "self-signed",
           "64bits",
-          "macho"
+          "self-signed"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -127011,7 +127017,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/c8136413ad38a1028050f5d508e25267b518c5fdeac80b6442103d1009d8924c"
       },
       "detected_at": "2026-11-15T01:38:36.980750+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "osx_stealer_icmacos",
@@ -130404,31 +130410,32 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 36,
-        "total_engines": 62,
-        "detection_ratio": "36/62",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 21,
+            "count": 22,
             "value": "trojan"
           }
         ],
         "names": [
+          "dvwp2k.exe",
           "69070869AA9AA3093036C27BABC04052",
           "6cbcd5c5b3c1bdef8d23f019fce29221ffc0f6ea32c79e2d1a1b57f40571bca5.macho",
           "d1dxajouzpz3eomc"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-delete",
-          "checks-cpu-name",
-          "self-signed",
           "macho",
           "password-dialog",
-          "64bits",
+          "checks-cpu-name",
+          "self-delete",
           "arm",
-          "multi-arch"
+          "self-signed",
+          "multi-arch",
+          "64bits"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -130441,7 +130448,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/6cbcd5c5b3c1bdef8d23f019fce29221ffc0f6ea32c79e2d1a1b57f40571bca5"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -130984,29 +130991,30 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 62,
-        "detection_ratio": "35/62",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 20
+            "count": 21
           }
         ],
         "names": [
+          "pmeh64w.exe",
           "e0stmozypv2fv7xs",
           "3ECEBEE5D28275A6E6DA939F6FA18B20",
           "c69dfd8e46ebea022ac512d9596fe5b1345bcd631815f0e759ea2e941d80df93.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "self-signed",
+          "arm",
           "64bits",
+          "multi-arch",
           "checks-cpu-name",
           "macho",
-          "arm"
+          "self-signed"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -131019,7 +131027,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/c69dfd8e46ebea022ac512d9596fe5b1345bcd631815f0e759ea2e941d80df93"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -131562,9 +131570,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
+        "positives": 36,
         "total_engines": 63,
-        "detection_ratio": "35/63",
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -131573,18 +131581,19 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "sddep269r.exe",
           "D15241F5A0C2C3CF7A30D6C2C5E7A095",
           "eb858336090d83a97d9b9b9aa024b16b949c88487f839215031afedac063694c.macho",
           "npdobmmptp4f1a27"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "checks-cpu-name",
-          "self-signed",
-          "64bits",
           "multi-arch",
-          "arm"
+          "checks-cpu-name",
+          "64bits",
+          "arm",
+          "macho",
+          "self-signed"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -131597,7 +131606,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/eb858336090d83a97d9b9b9aa024b16b949c88487f839215031afedac063694c"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -132126,6 +132135,1741 @@ window.YARAFY_DATA = {
       "source_feed": "MalwareBazaar",
       "mb_metadata": {
         "first_seen": "2026-12-02 06:32:06",
+        "file_type": "macho",
+        "signature": "AMOS",
+        "tags": [
+          "AMOS",
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "MioLab",
+          "stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "sddep269r.exe",
+          "D15241F5A0C2C3CF7A30D6C2C5E7A095",
+          "eb858336090d83a97d9b9b9aa024b16b949c88487f839215031afedac063694c.macho",
+          "npdobmmptp4f1a27"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "multi-arch",
+          "checks-cpu-name",
+          "64bits",
+          "arm",
+          "macho",
+          "self-signed"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/eb858336090d83a97d9b9b9aa024b16b949c88487f839215031afedac063694c"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x54ffa",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55017",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5508f",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadec9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadee6",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadef9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5500c",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xadedb",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x55632",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xae44a",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x99418",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        },
+        {
+          "offset": "0x5b7ac",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9948c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99e80",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99f14",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99fa8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a034",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a0c8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a15c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a1e8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a27c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a310",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a39c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a430",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a4c4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a558",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a5ec",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a678",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a70c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a798",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a82c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a8b8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a94c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a9d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aa6c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab00",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab8c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ac20",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9acb4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ad40",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9add4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ae68",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aef4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9af88",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b01c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b0a8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b13c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b1d0",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b264",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b2f8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b38c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b420",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b4b4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b54c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b608",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x9b6d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x5b7b4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99494",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99e88",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99f1c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99fb0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a03c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a0d0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a164",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a1f0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a284",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a318",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a3a4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a438",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a4cc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a560",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a5f4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a680",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a714",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a7a0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a834",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a8c0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a954",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a9e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9aa74",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ab08",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ab94",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ac28",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9acbc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ad48",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9addc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ae70",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9aefc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9af90",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b024",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9b0b0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b144",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b1d8",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b26c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b300",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b394",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b428",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b4bc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b554",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b610",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        },
+        {
+          "offset": "0x9b6e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        }
+      ],
+      "sample_sha256": "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd",
+      "sample_md5": "d6a60b8e5ea1b863b9183e363d9f8a18",
+      "sample_name": "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd.macho",
+      "sample_size_bytes": 723072,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-02 06:31:59",
+        "file_type": "macho",
+        "signature": "AMOS",
+        "tags": [
+          "AMOS",
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "MioLab",
+          "stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 62,
+        "detection_ratio": "36/62",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "gfirnuju57umlktk",
+          "ok3dnfth.exe",
+          "D6A60B8E5EA1B863B9183E363D9F8A18",
+          "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd.macho"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "multi-arch",
+          "self-signed",
+          "macho",
+          "arm",
+          "64bits"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x54ffa",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55017",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5508f",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadec9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadee6",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadef9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5500c",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xadedb",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x55632",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xae44a",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x99418",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        },
+        {
+          "offset": "0x5b7ac",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9948c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99e80",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99f14",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99fa8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a034",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a0c8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a15c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a1e8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a27c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a310",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a39c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a430",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a4c4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a558",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a5ec",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a678",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a70c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a798",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a82c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a8b8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a94c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a9d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aa6c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab00",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab8c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ac20",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9acb4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ad40",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9add4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ae68",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aef4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9af88",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b01c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b0a8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b13c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b1d0",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b264",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b2f8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b38c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b420",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b4b4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b54c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b608",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x9b6d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x5b7b4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99494",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99e88",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99f1c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99fb0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a03c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a0d0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a164",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a1f0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a284",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a318",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a3a4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a438",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a4cc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a560",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a5f4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a680",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a714",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a7a0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a834",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a8c0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a954",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a9e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9aa74",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ab08",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ab94",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ac28",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9acbc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ad48",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9addc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ae70",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9aefc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9af90",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b024",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9b0b0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b144",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b1d8",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b26c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b300",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b394",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b428",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b4bc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b554",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b610",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        },
+        {
+          "offset": "0x9b6e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        }
+      ],
+      "sample_sha256": "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd",
+      "sample_md5": "d6a60b8e5ea1b863b9183e363d9f8a18",
+      "sample_name": "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd.macho",
+      "sample_size_bytes": 723072,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-02 06:31:59",
+        "file_type": "macho",
+        "signature": "AMOS",
+        "tags": [
+          "AMOS",
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "MioLab",
+          "stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 62,
+        "detection_ratio": "36/62",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "gfirnuju57umlktk",
+          "ok3dnfth.exe",
+          "D6A60B8E5EA1B863B9183E363D9F8A18",
+          "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd.macho"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "multi-arch",
+          "self-signed",
+          "macho",
+          "arm",
+          "64bits"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x54ffa",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55017",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5508f",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadec9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadee6",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadef9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5500c",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xadedb",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x55632",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xae44a",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x99418",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        },
+        {
+          "offset": "0x5b7ac",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9948c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99e80",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99f14",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99fa8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a034",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a0c8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a15c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a1e8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a27c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a310",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a39c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a430",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a4c4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a558",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a5ec",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a678",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a70c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a798",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a82c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a8b8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a94c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a9d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aa6c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab00",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab8c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ac20",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9acb4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ad40",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9add4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ae68",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aef4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9af88",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b01c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b0a8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b13c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b1d0",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b264",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b2f8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b38c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b420",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b4b4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b54c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b608",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x9b6d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x5b7b4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99494",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99e88",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99f1c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99fb0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a03c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a0d0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a164",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a1f0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a284",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a318",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a3a4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a438",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a4cc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a560",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a5f4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a680",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a714",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a7a0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a834",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a8c0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a954",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a9e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9aa74",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ab08",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ab94",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ac28",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9acbc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ad48",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9addc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ae70",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9aefc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9af90",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b024",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9b0b0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b144",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b1d8",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b26c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b300",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b394",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b428",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b4bc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b554",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b610",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        },
+        {
+          "offset": "0x9b6e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        }
+      ],
+      "sample_sha256": "cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9",
+      "sample_md5": "faa63b66e5c83863a7f8d39d81c669e2",
+      "sample_name": "cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9.macho",
+      "sample_size_bytes": 723072,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-02 06:31:51",
         "file_type": "macho",
         "signature": "AMOS",
         "tags": [
@@ -132151,1738 +133895,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
-          "D15241F5A0C2C3CF7A30D6C2C5E7A095",
-          "eb858336090d83a97d9b9b9aa024b16b949c88487f839215031afedac063694c.macho",
-          "npdobmmptp4f1a27"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "macho",
-          "checks-cpu-name",
-          "self-signed",
-          "64bits",
-          "multi-arch",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/eb858336090d83a97d9b9b9aa024b16b949c88487f839215031afedac063694c"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x54ffa",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55017",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5508f",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadec9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadee6",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadef9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5500c",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xadedb",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x55632",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xae44a",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x99418",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        },
-        {
-          "offset": "0x5b7ac",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9948c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99e80",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99f14",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99fa8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a034",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a0c8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a15c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a1e8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a27c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a310",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a39c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a430",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a4c4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a558",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a5ec",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a678",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a70c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a798",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a82c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a8b8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a94c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a9d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aa6c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab00",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab8c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ac20",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9acb4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ad40",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9add4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ae68",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aef4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9af88",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b01c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b0a8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b13c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b1d0",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b264",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b2f8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b38c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b420",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b4b4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b54c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b608",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x9b6d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x5b7b4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99494",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99e88",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99f1c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99fb0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a03c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a0d0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a164",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a1f0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a284",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a318",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a3a4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a438",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a4cc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a560",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a5f4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a680",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a714",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a7a0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a834",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a8c0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a954",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a9e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9aa74",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ab08",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ab94",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ac28",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9acbc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ad48",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9addc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ae70",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9aefc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9af90",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b024",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9b0b0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b144",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b1d8",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b26c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b300",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b394",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b428",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b4bc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b554",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b610",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        },
-        {
-          "offset": "0x9b6e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        }
-      ],
-      "sample_sha256": "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd",
-      "sample_md5": "d6a60b8e5ea1b863b9183e363d9f8a18",
-      "sample_name": "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd.macho",
-      "sample_size_bytes": 723072,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-02 06:31:59",
-        "file_type": "macho",
-        "signature": "AMOS",
-        "tags": [
-          "AMOS",
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "MioLab",
-          "stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 33,
-        "total_engines": 60,
-        "detection_ratio": "33/60",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 19
-          }
-        ],
-        "names": [
-          "D6A60B8E5EA1B863B9183E363D9F8A18",
-          "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd.macho",
-          "gfirnuju57umlktk"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "multi-arch",
-          "64bits",
-          "arm",
-          "self-signed",
-          "macho"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x54ffa",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55017",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5508f",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadec9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadee6",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadef9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5500c",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xadedb",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x55632",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xae44a",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x99418",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        },
-        {
-          "offset": "0x5b7ac",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9948c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99e80",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99f14",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99fa8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a034",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a0c8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a15c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a1e8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a27c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a310",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a39c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a430",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a4c4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a558",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a5ec",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a678",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a70c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a798",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a82c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a8b8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a94c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a9d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aa6c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab00",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab8c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ac20",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9acb4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ad40",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9add4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ae68",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aef4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9af88",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b01c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b0a8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b13c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b1d0",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b264",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b2f8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b38c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b420",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b4b4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b54c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b608",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x9b6d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x5b7b4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99494",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99e88",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99f1c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99fb0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a03c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a0d0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a164",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a1f0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a284",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a318",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a3a4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a438",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a4cc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a560",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a5f4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a680",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a714",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a7a0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a834",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a8c0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a954",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a9e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9aa74",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ab08",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ab94",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ac28",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9acbc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ad48",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9addc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ae70",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9aefc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9af90",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b024",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9b0b0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b144",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b1d8",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b26c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b300",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b394",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b428",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b4bc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b554",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b610",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        },
-        {
-          "offset": "0x9b6e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        }
-      ],
-      "sample_sha256": "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd",
-      "sample_md5": "d6a60b8e5ea1b863b9183e363d9f8a18",
-      "sample_name": "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd.macho",
-      "sample_size_bytes": 723072,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-02 06:31:59",
-        "file_type": "macho",
-        "signature": "AMOS",
-        "tags": [
-          "AMOS",
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "MioLab",
-          "stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 33,
-        "total_engines": 60,
-        "detection_ratio": "33/60",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 19,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "D6A60B8E5EA1B863B9183E363D9F8A18",
-          "35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd.macho",
-          "gfirnuju57umlktk"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "multi-arch",
-          "64bits",
-          "arm",
-          "self-signed",
-          "macho"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x54ffa",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55017",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5508f",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadec9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadee6",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadef9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5500c",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xadedb",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x55632",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xae44a",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x99418",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        },
-        {
-          "offset": "0x5b7ac",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9948c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99e80",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99f14",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99fa8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a034",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a0c8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a15c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a1e8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a27c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a310",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a39c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a430",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a4c4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a558",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a5ec",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a678",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a70c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a798",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a82c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a8b8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a94c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a9d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aa6c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab00",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab8c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ac20",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9acb4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ad40",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9add4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ae68",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aef4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9af88",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b01c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b0a8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b13c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b1d0",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b264",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b2f8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b38c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b420",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b4b4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b54c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b608",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x9b6d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x5b7b4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99494",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99e88",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99f1c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99fb0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a03c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a0d0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a164",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a1f0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a284",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a318",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a3a4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a438",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a4cc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a560",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a5f4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a680",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a714",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a7a0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a834",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a8c0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a954",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a9e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9aa74",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ab08",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ab94",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ac28",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9acbc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ad48",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9addc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ae70",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9aefc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9af90",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b024",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9b0b0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b144",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b1d8",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b26c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b300",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b394",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b428",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b4bc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b554",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b610",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        },
-        {
-          "offset": "0x9b6e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        }
-      ],
-      "sample_sha256": "cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9",
-      "sample_md5": "faa63b66e5c83863a7f8d39d81c669e2",
-      "sample_name": "cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9.macho",
-      "sample_size_bytes": 723072,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-02 06:31:51",
-        "file_type": "macho",
-        "signature": "AMOS",
-        "tags": [
-          "AMOS",
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "MioLab",
-          "stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 20
-          }
-        ],
-        "names": [
+          "uc7821s.exe",
           "FAA63B66E5C83863A7F8D39D81C669E2",
           "cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9.macho",
           "1j3jpnm5ra15zcj9"
@@ -133906,7 +133919,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -134460,6 +134473,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "uc7821s.exe",
           "FAA63B66E5C83863A7F8D39D81C669E2",
           "cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9.macho",
           "1j3jpnm5ra15zcj9"
@@ -134483,7 +134497,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -135026,28 +135040,30 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 62,
-        "detection_ratio": "34/62",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 19
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "awb30oi7mjqvo527",
+          "3lqwz.exe",
+          "juhvw.exe",
           "97EDA1D636C9799A9C8C30A80EC720AB",
-          "ee1c08c0e50d2216081766985e53937cae96783ffd12b40e69a80806d21b9f6b.macho",
-          "awb30oi7mjqvo527"
+          "ee1c08c0e50d2216081766985e53937cae96783ffd12b40e69a80806d21b9f6b.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
           "multi-arch",
-          "macho",
+          "64bits",
+          "arm",
           "self-signed",
-          "64bits"
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -135060,7 +135076,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/ee1c08c0e50d2216081766985e53937cae96783ffd12b40e69a80806d21b9f6b"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -135603,28 +135619,30 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 62,
-        "detection_ratio": "34/62",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 19
+            "count": 20
           }
         ],
         "names": [
+          "awb30oi7mjqvo527",
+          "3lqwz.exe",
+          "juhvw.exe",
           "97EDA1D636C9799A9C8C30A80EC720AB",
-          "ee1c08c0e50d2216081766985e53937cae96783ffd12b40e69a80806d21b9f6b.macho",
-          "awb30oi7mjqvo527"
+          "ee1c08c0e50d2216081766985e53937cae96783ffd12b40e69a80806d21b9f6b.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
           "multi-arch",
-          "macho",
+          "64bits",
+          "arm",
           "self-signed",
-          "64bits"
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -135637,7 +135655,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/ee1c08c0e50d2216081766985e53937cae96783ffd12b40e69a80806d21b9f6b"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -136180,27 +136198,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 62,
-        "detection_ratio": "34/62",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 19
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "p149p25ooz990yjg",
+          "x2k8g.exe",
           "B82019F57334B48BB8E81C13AAFAFA3E",
-          "78417845fbb169fbf77acd75b82412ddd8e4978bf844f460a50b70b1cc979773.macho",
-          "p149p25ooz990yjg"
+          "78417845fbb169fbf77acd75b82412ddd8e4978bf844f460a50b70b1cc979773.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
           "arm",
-          "macho",
           "self-signed",
+          "macho",
+          "multi-arch",
           "64bits"
         ],
         "reputation": -11,
@@ -136214,7 +136233,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/78417845fbb169fbf77acd75b82412ddd8e4978bf844f460a50b70b1cc979773"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -136757,27 +136776,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 62,
-        "detection_ratio": "34/62",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 19,
+            "count": 20,
             "value": "trojan"
           }
         ],
         "names": [
+          "p149p25ooz990yjg",
+          "x2k8g.exe",
           "B82019F57334B48BB8E81C13AAFAFA3E",
-          "78417845fbb169fbf77acd75b82412ddd8e4978bf844f460a50b70b1cc979773.macho",
-          "p149p25ooz990yjg"
+          "78417845fbb169fbf77acd75b82412ddd8e4978bf844f460a50b70b1cc979773.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
           "arm",
-          "macho",
           "self-signed",
+          "macho",
+          "multi-arch",
           "64bits"
         ],
         "reputation": -11,
@@ -136791,7 +136811,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/78417845fbb169fbf77acd75b82412ddd8e4978bf844f460a50b70b1cc979773"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -137334,40 +137354,42 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 28,
-        "total_engines": 51,
-        "detection_ratio": "28/51",
-        "suggested_threat_label": "trojan.stealer/amosstealer",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 14,
+            "count": 20,
             "value": "trojan"
           }
         ],
         "names": [
+          "ijuvs9nylphftchu",
+          "r3y7a.exe",
           "05FBA0E70119E6CB5067B407A5731612",
-          "734ecef35b23df96be5d21fb076e453bd2d3e1a31da62bfa3c74213da4da28ca.macho",
-          "ijuvs9nylphftchu"
+          "734ecef35b23df96be5d21fb076e453bd2d3e1a31da62bfa3c74213da4da28ca.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
-          "arm",
           "macho",
           "self-signed",
-          "multi-arch"
+          "arm",
+          "multi-arch",
+          "64bits"
         ],
         "reputation": -11,
         "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer!rfn",
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
           "Sophos": "OSX/InfoStl-GW",
           "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/734ecef35b23df96be5d21fb076e453bd2d3e1a31da62bfa3c74213da4da28ca"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -137910,40 +137932,42 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 28,
-        "total_engines": 51,
-        "detection_ratio": "28/51",
-        "suggested_threat_label": "trojan.stealer/amosstealer",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 14
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "ijuvs9nylphftchu",
+          "r3y7a.exe",
           "05FBA0E70119E6CB5067B407A5731612",
-          "734ecef35b23df96be5d21fb076e453bd2d3e1a31da62bfa3c74213da4da28ca.macho",
-          "ijuvs9nylphftchu"
+          "734ecef35b23df96be5d21fb076e453bd2d3e1a31da62bfa3c74213da4da28ca.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
-          "arm",
           "macho",
           "self-signed",
-          "multi-arch"
+          "arm",
+          "multi-arch",
+          "64bits"
         ],
         "reputation": -11,
         "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer!rfn",
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
           "Sophos": "OSX/InfoStl-GW",
           "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/734ecef35b23df96be5d21fb076e453bd2d3e1a31da62bfa3c74213da4da28ca"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -138497,6 +138521,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "6kgfl1.exe",
           "FC3B943835A930C89536788F6E65FE36",
           "32f78594c2647439e016e5e744df36d2033bd232a2cded7cd47d5a4b43b2f68a.macho",
           "tbk9qri4221jpkk2"
@@ -138522,7 +138547,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/32f78594c2647439e016e5e744df36d2033bd232a2cded7cd47d5a4b43b2f68a"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -139071,11 +139096,12 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 20
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "6kgfl1.exe",
           "FC3B943835A930C89536788F6E65FE36",
           "32f78594c2647439e016e5e744df36d2033bd232a2cded7cd47d5a4b43b2f68a.macho",
           "tbk9qri4221jpkk2"
@@ -139101,7 +139127,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/32f78594c2647439e016e5e744df36d2033bd232a2cded7cd47d5a4b43b2f68a"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -139195,8 +139221,278 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
+        "total_engines": 59,
+        "detection_ratio": "34/59",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "0ux47952e.exe",
+          "ysz8gv6.exe",
+          "03DE565B6E8905E229C478763862A3CC",
+          "e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59.macho",
+          "puzxu93mqryua0y5"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "browser-creds",
+          "checks-cpu-name",
+          "self-signed",
+          "64bits",
+          "self-delete",
+          "password-dialog",
+          "checks-vm",
+          "os-credentials",
+          "multi-arch",
+          "macho"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x5b5cf",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b5ec",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b664",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe49e",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe4bb",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe4ce",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b5e1",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xbe4b0",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x5bc2d",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xbea45",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xa746c",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59",
+      "sample_md5": "03de565b6e8905e229c478763862a3cc",
+      "sample_name": "e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59.macho",
+      "sample_size_bytes": 790128,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-02 06:31:10",
+        "file_type": "macho",
+        "signature": "AMOS",
+        "tags": [
+          "AMOS",
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "MioLab",
+          "stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 59,
+        "detection_ratio": "34/59",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "0ux47952e.exe",
+          "ysz8gv6.exe",
+          "03DE565B6E8905E229C478763862A3CC",
+          "e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59.macho",
+          "puzxu93mqryua0y5"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "browser-creds",
+          "checks-cpu-name",
+          "self-signed",
+          "64bits",
+          "self-delete",
+          "password-dialog",
+          "checks-vm",
+          "os-credentials",
+          "multi-arch",
+          "macho"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x5b5cf",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b5ec",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b664",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe49e",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe4bb",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe4ce",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b5e1",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xbe4b0",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x5bc2d",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xbea45",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xa746c",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d",
+      "sample_md5": "8694f107e72faa5272939b800884279d",
+      "sample_name": "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d.macho",
+      "sample_size_bytes": 790128,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-02 06:31:02",
+        "file_type": "macho",
+        "signature": "AMOS",
+        "tags": [
+          "AMOS",
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "MioLab",
+          "stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 33,
+        "total_engines": 61,
+        "detection_ratio": "33/61",
         "suggested_threat_label": "trojan.stealer/amosstealer",
         "popular_threat_category": [
           {
@@ -139205,36 +139501,37 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
-          "03DE565B6E8905E229C478763862A3CC",
-          "e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59.macho",
-          "puzxu93mqryua0y5"
+          "fp3mzjti1.exe",
+          "8694F107E72FAA5272939B800884279D",
+          "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d.macho",
+          "dwjuojdy0agrowq6"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "multi-arch",
-          "macho",
-          "os-credentials",
+          "password-dialog",
           "64bits",
-          "self-delete",
-          "browser-creds",
-          "checks-vm",
           "arm",
+          "macho",
+          "multi-arch",
+          "checks-vm",
+          "browser-creds",
+          "os-credentials",
           "checks-cpu-name",
-          "password-dialog"
+          "crypto-wallets",
+          "self-signed"
         ],
         "reputation": -11,
         "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "Microsoft": "Trojan:MacOS/AmosStealer!rfn",
           "SentinelOne": "Static AI - Suspicious Mach-O",
           "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
           "Sophos": "OSX/InfoStl-GW",
           "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
-        "vt_permalink": "https://www.virustotal.com/gui/file/e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59"
+        "vt_permalink": "https://www.virustotal.com/gui/file/2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -139306,13 +139603,597 @@ window.YARAFY_DATA = {
           "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
         }
       ],
-      "sample_sha256": "e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59",
-      "sample_md5": "03de565b6e8905e229c478763862a3cc",
-      "sample_name": "e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59.macho",
+      "sample_sha256": "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d",
+      "sample_md5": "8694f107e72faa5272939b800884279d",
+      "sample_name": "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d.macho",
       "sample_size_bytes": 790128,
       "source_feed": "MalwareBazaar",
       "mb_metadata": {
-        "first_seen": "2026-12-02 06:31:10",
+        "first_seen": "2026-12-02 06:31:02",
+        "file_type": "macho",
+        "signature": "AMOS",
+        "tags": [
+          "AMOS",
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "MioLab",
+          "stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 33,
+        "total_engines": 61,
+        "detection_ratio": "33/61",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 19
+          }
+        ],
+        "names": [
+          "fp3mzjti1.exe",
+          "8694F107E72FAA5272939B800884279D",
+          "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d.macho",
+          "dwjuojdy0agrowq6"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "password-dialog",
+          "64bits",
+          "arm",
+          "macho",
+          "multi-arch",
+          "checks-vm",
+          "browser-creds",
+          "os-credentials",
+          "checks-cpu-name",
+          "crypto-wallets",
+          "self-signed"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer!rfn",
+          "SentinelOne": "Static AI - Suspicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x54ffa",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55017",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5508f",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadec9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadee6",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadef9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5500c",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xadedb",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x55632",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xae44a",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x99418",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        },
+        {
+          "offset": "0x5b7ac",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9948c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99e80",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99f14",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99fa8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a034",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a0c8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a15c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a1e8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a27c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a310",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a39c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a430",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a4c4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a558",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a5ec",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a678",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a70c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a798",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a82c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a8b8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a94c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a9d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aa6c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab00",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab8c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ac20",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9acb4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ad40",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9add4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ae68",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aef4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9af88",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b01c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b0a8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b13c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b1d0",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b264",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b2f8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b38c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b420",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b4b4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b54c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b608",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x9b6d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x5b7b4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99494",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99e88",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99f1c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99fb0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a03c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a0d0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a164",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a1f0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a284",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a318",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a3a4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a438",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a4cc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a560",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a5f4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a680",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a714",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a7a0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a834",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a8c0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a954",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a9e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9aa74",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ab08",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ab94",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ac28",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9acbc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ad48",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9addc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ae70",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9aefc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9af90",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b024",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9b0b0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b144",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b1d8",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b26c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b300",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b394",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b428",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b4bc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b554",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b610",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        },
+        {
+          "offset": "0x9b6e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        }
+      ],
+      "sample_sha256": "24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594",
+      "sample_md5": "95334e8a1c6fd1e4572d0538432dc674",
+      "sample_name": "24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594.macho",
+      "sample_size_bytes": 723072,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-02 06:30:54",
         "file_type": "macho",
         "signature": "AMOS",
         "tags": [
@@ -139328,857 +140209,8 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
-        "suggested_threat_label": "trojan.stealer/amosstealer",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 19
-          }
-        ],
-        "names": [
-          "03DE565B6E8905E229C478763862A3CC",
-          "e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59.macho",
-          "puzxu93mqryua0y5"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "multi-arch",
-          "macho",
-          "os-credentials",
-          "64bits",
-          "self-delete",
-          "browser-creds",
-          "checks-vm",
-          "arm",
-          "checks-cpu-name",
-          "password-dialog"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x5b5cf",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b5ec",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b664",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe49e",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe4bb",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe4ce",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b5e1",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xbe4b0",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x5bc2d",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xbea45",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xa746c",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d",
-      "sample_md5": "8694f107e72faa5272939b800884279d",
-      "sample_name": "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d.macho",
-      "sample_size_bytes": 790128,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-02 06:31:02",
-        "file_type": "macho",
-        "signature": "AMOS",
-        "tags": [
-          "AMOS",
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "MioLab",
-          "stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 32,
-        "total_engines": 60,
-        "detection_ratio": "32/60",
-        "suggested_threat_label": "trojan.stealer/amosstealer",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 18
-          }
-        ],
-        "names": [
-          "8694F107E72FAA5272939B800884279D",
-          "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d.macho",
-          "dwjuojdy0agrowq6"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "crypto-wallets",
-          "browser-creds",
-          "multi-arch",
-          "macho",
-          "checks-vm",
-          "os-credentials",
-          "checks-cpu-name",
-          "self-signed",
-          "password-dialog",
-          "arm",
-          "64bits"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer!rfn",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x5b5cf",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b5ec",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b664",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe49e",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe4bb",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe4ce",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b5e1",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xbe4b0",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x5bc2d",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xbea45",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xa746c",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d",
-      "sample_md5": "8694f107e72faa5272939b800884279d",
-      "sample_name": "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d.macho",
-      "sample_size_bytes": 790128,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-02 06:31:02",
-        "file_type": "macho",
-        "signature": "AMOS",
-        "tags": [
-          "AMOS",
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "MioLab",
-          "stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 32,
-        "total_engines": 60,
-        "detection_ratio": "32/60",
-        "suggested_threat_label": "trojan.stealer/amosstealer",
-        "popular_threat_category": [
-          {
-            "count": 18,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "8694F107E72FAA5272939B800884279D",
-          "2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d.macho",
-          "dwjuojdy0agrowq6"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "crypto-wallets",
-          "browser-creds",
-          "multi-arch",
-          "macho",
-          "checks-vm",
-          "os-credentials",
-          "checks-cpu-name",
-          "self-signed",
-          "password-dialog",
-          "arm",
-          "64bits"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer!rfn",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x54ffa",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55017",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5508f",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadec9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadee6",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadef9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5500c",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xadedb",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x55632",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xae44a",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x99418",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        },
-        {
-          "offset": "0x5b7ac",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9948c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99e80",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99f14",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99fa8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a034",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a0c8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a15c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a1e8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a27c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a310",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a39c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a430",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a4c4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a558",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a5ec",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a678",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a70c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a798",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a82c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a8b8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a94c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a9d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aa6c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab00",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab8c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ac20",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9acb4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ad40",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9add4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ae68",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aef4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9af88",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b01c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b0a8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b13c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b1d0",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b264",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b2f8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b38c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b420",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b4b4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b54c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b608",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x9b6d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x5b7b4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99494",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99e88",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99f1c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99fb0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a03c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a0d0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a164",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a1f0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a284",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a318",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a3a4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a438",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a4cc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a560",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a5f4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a680",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a714",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a7a0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a834",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a8c0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a954",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a9e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9aa74",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ab08",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ab94",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ac28",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9acbc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ad48",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9addc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ae70",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9aefc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9af90",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b024",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9b0b0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b144",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b1d8",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b26c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b300",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b394",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b428",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b4bc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b554",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b610",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        },
-        {
-          "offset": "0x9b6e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        }
-      ],
-      "sample_sha256": "24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594",
-      "sample_md5": "95334e8a1c6fd1e4572d0538432dc674",
-      "sample_name": "24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594.macho",
-      "sample_size_bytes": 723072,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-02 06:30:54",
-        "file_type": "macho",
-        "signature": "AMOS",
-        "tags": [
-          "AMOS",
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "MioLab",
-          "stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
+        "total_engines": 61,
+        "detection_ratio": "34/61",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -140187,19 +140219,20 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "q2s3k.exe",
           "95334E8A1C6FD1E4572D0538432DC674",
           "24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594.macho",
           "pt9r45821agpefrp"
         ],
         "type_description": "Mach-O",
         "tags": [
+          "self-delete",
           "arm",
+          "checks-cpu-name",
+          "multi-arch",
+          "macho",
           "password-dialog",
           "self-signed",
-          "self-delete",
-          "macho",
-          "multi-arch",
-          "checks-cpu-name",
           "64bits"
         ],
         "reputation": -11,
@@ -140213,7 +140246,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -140756,30 +140789,31 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
+        "positives": 34,
+        "total_engines": 61,
+        "detection_ratio": "34/61",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 20,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 20
           }
         ],
         "names": [
+          "q2s3k.exe",
           "95334E8A1C6FD1E4572D0538432DC674",
           "24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594.macho",
           "pt9r45821agpefrp"
         ],
         "type_description": "Mach-O",
         "tags": [
+          "self-delete",
           "arm",
+          "checks-cpu-name",
+          "multi-arch",
+          "macho",
           "password-dialog",
           "self-signed",
-          "self-delete",
-          "macho",
-          "multi-arch",
-          "checks-cpu-name",
           "64bits"
         ],
         "reputation": -11,
@@ -140793,7 +140827,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -142617,9 +142651,9 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 37,
-        "total_engines": 63,
-        "detection_ratio": "37/63",
-        "suggested_threat_label": "trojan.stealer/infostl",
+        "total_engines": 61,
+        "detection_ratio": "37/61",
+        "suggested_threat_label": "trojan.stealer/atomic",
         "popular_threat_category": [
           {
             "count": 20,
@@ -142633,11 +142667,11 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
+          "arm",
           "multi-arch",
-          "self-signed",
           "macho",
-          "arm"
+          "64bits",
+          "self-signed"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -142650,7 +142684,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/f284297b7bf551617553a9c19f101b3aa55f94e3fb60cab2e596e4c287908281"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -142743,14 +142777,14 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 36,
-        "total_engines": 63,
-        "detection_ratio": "36/63",
-        "suggested_threat_label": "trojan.stealer/infostl",
+        "positives": 38,
+        "total_engines": 62,
+        "detection_ratio": "38/62",
+        "suggested_threat_label": "trojan.stealer/atomic",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 19
+            "count": 20
           }
         ],
         "names": [
@@ -142760,11 +142794,11 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "arm",
-          "multi-arch",
+          "self-signed",
           "64bits",
-          "self-signed"
+          "arm",
+          "macho",
+          "multi-arch"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -142777,7 +142811,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/a91d954fa5a9a1f167625e7ac8314a481e32a9dbee4635533b52be21be4e508b"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -142832,1418 +142866,840 @@ window.YARAFY_DATA = {
           "144-172-92-231",
           "AmosStealer",
           "machO"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 20,
-        "total_engines": 44,
-        "detection_ratio": "20/44",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 15,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "Hisefuhu",
-          "78E59679CFDBFC2832FEAF9B918EDB81",
-          "c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b.macho",
-          "_c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b",
-          "144.172.92.231_sample.bin"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "macho",
-          "64bits",
-          "arm",
-          "multi-arch",
-          "self-signed"
-        ],
-        "reputation": -12,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Sophos": "OSX/InfoStl-FX"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x810d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x814b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x471c0",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b",
-      "sample_md5": "78e59679cfdbfc2832feaf9b918edb81",
-      "sample_name": "c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b.macho",
-      "sample_size_bytes": 551072,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-03-02 10:35:09",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "144-172-92-231",
-          "AmosStealer",
-          "machO"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 20,
-        "total_engines": 44,
-        "detection_ratio": "20/44",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 15
-          }
-        ],
-        "names": [
-          "Hisefuhu",
-          "78E59679CFDBFC2832FEAF9B918EDB81",
-          "c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b.macho",
-          "_c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b",
-          "144.172.92.231_sample.bin"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "macho",
-          "64bits",
-          "arm",
-          "multi-arch",
-          "self-signed"
-        ],
-        "reputation": -12,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Sophos": "OSX/InfoStl-FX"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x4416d",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x4418a",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x4419d",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x8d0f1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x8d10e",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x8d121",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x4417f",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x8d103",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x445e4",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x8d516",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x799e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26",
-      "sample_md5": "d70ee5b62504550512f7a16369909350",
-      "sample_name": "ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26.macho",
-      "sample_size_bytes": 588096,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-21 15:24:17",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Apple",
-          "machO"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 39,
-        "total_engines": 63,
-        "detection_ratio": "39/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 22,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "D70EE5B62504550512F7A16369909350",
-          "rxnjigicvt.exe",
-          "ixfnhvdbrk.exe",
-          "myhtmibkgl.exe",
-          "ttvvrhrcqd.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "64bits",
-          "macho",
-          "arm",
-          "multi-arch"
-        ],
-        "reputation": -1,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GN",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x4416d",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x4418a",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x4419d",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x8d0f1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x8d10e",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x8d121",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x4417f",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x8d103",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x445e4",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x8d516",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x799e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26",
-      "sample_md5": "d70ee5b62504550512f7a16369909350",
-      "sample_name": "ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26.macho",
-      "sample_size_bytes": 588096,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-21 15:24:17",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Apple",
-          "machO"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 39,
-        "total_engines": 63,
-        "detection_ratio": "39/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 22
-          }
-        ],
-        "names": [
-          "D70EE5B62504550512F7A16369909350",
-          "rxnjigicvt.exe",
-          "ixfnhvdbrk.exe",
-          "myhtmibkgl.exe",
-          "ttvvrhrcqd.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "64bits",
-          "macho",
-          "arm",
-          "multi-arch"
-        ],
-        "reputation": -1,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GN",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e",
-      "sample_md5": "a8ad1697e8c8823ac7b77557bcb85a24",
-      "sample_name": "998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:06:53",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 40,
-        "total_engines": 63,
-        "detection_ratio": "40/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 23
-          }
-        ],
-        "names": [
-          "A8AD1697E8C8823AC7B77557BCB85A24",
-          "gy0nc3hjx.exe",
-          "wwxmibvmaa.exe",
-          "klarxhsmby.exe",
-          "upfzgsucyw.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "service-scan",
-          "macho",
-          "64bits",
-          "arm",
-          "multi-arch"
-        ],
-        "reputation": -72,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e",
-      "sample_md5": "a8ad1697e8c8823ac7b77557bcb85a24",
-      "sample_name": "998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:06:53",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 40,
-        "total_engines": 63,
-        "detection_ratio": "40/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 23
-          }
-        ],
-        "names": [
-          "A8AD1697E8C8823AC7B77557BCB85A24",
-          "gy0nc3hjx.exe",
-          "wwxmibvmaa.exe",
-          "klarxhsmby.exe",
-          "upfzgsucyw.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "service-scan",
-          "macho",
-          "64bits",
-          "arm",
-          "multi-arch"
-        ],
-        "reputation": -72,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d",
-      "sample_md5": "e76c0a4af307a846b81ca298682a7184",
-      "sample_name": "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:06:46",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 21
-          }
-        ],
-        "names": [
-          "E76C0A4AF307A846B81CA298682A7184",
-          "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d.o",
-          "fqzhebkksw.exe",
-          "zekqawqilq.exe",
-          "usgvcrunyq.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "64bits",
-          "multi-arch",
-          "macho",
-          "arm"
-        ],
-        "reputation": -70,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d",
-      "sample_md5": "e76c0a4af307a846b81ca298682a7184",
-      "sample_name": "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:06:46",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 21,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "E76C0A4AF307A846B81CA298682A7184",
-          "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d.o",
-          "fqzhebkksw.exe",
-          "zekqawqilq.exe",
-          "usgvcrunyq.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "64bits",
-          "multi-arch",
-          "macho",
-          "arm"
-        ],
-        "reputation": -70,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65",
-      "sample_md5": "0c76e33ddde228e9ce098edf3bf5f06a",
-      "sample_name": "0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:06:25",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 39,
-        "total_engines": 63,
-        "detection_ratio": "39/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 21
-          }
-        ],
-        "names": [
-          "0C76E33DDDE228E9CE098EDF3BF5F06A",
-          "ceghkapzin.exe",
-          "ufatbpemaa.exe",
-          "dckkjusosb.exe",
-          "ztlvwxatwp.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "macho",
-          "arm",
-          "multi-arch",
-          "64bits"
-        ],
-        "reputation": -122,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/Multiverze!rfn",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65",
-      "sample_md5": "0c76e33ddde228e9ce098edf3bf5f06a",
-      "sample_name": "0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:06:25",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 39,
-        "total_engines": 63,
-        "detection_ratio": "39/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 21
-          }
-        ],
-        "names": [
-          "0C76E33DDDE228E9CE098EDF3BF5F06A",
-          "ceghkapzin.exe",
-          "ufatbpemaa.exe",
-          "dckkjusosb.exe",
-          "ztlvwxatwp.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "macho",
-          "arm",
-          "multi-arch",
-          "64bits"
-        ],
-        "reputation": -122,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/Multiverze!rfn",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16",
-      "sample_md5": "a37f6403fbf28fa0b48863287f4c5a5d",
-      "sample_name": "f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:06:05",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 39,
-        "total_engines": 63,
-        "detection_ratio": "39/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 22,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "A37F6403FBF28FA0B48863287F4C5A5D",
-          "ffyahlorfy.exe",
-          "tlifsbvcpp.exe",
-          "dlbhzfvgzn.exe",
-          "tsvahxcnfc.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-delete",
-          "macho",
-          "password-dialog",
-          "64bits",
-          "self-signed",
-          "arm",
-          "checks-cpu-name",
-          "multi-arch"
-        ],
-        "reputation": -123,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16",
-      "sample_md5": "a37f6403fbf28fa0b48863287f4c5a5d",
-      "sample_name": "f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:06:05",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 39,
-        "total_engines": 63,
-        "detection_ratio": "39/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 22
-          }
-        ],
-        "names": [
-          "A37F6403FBF28FA0B48863287F4C5A5D",
-          "ffyahlorfy.exe",
-          "tlifsbvcpp.exe",
-          "dlbhzfvgzn.exe",
-          "tsvahxcnfc.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-delete",
-          "macho",
-          "password-dialog",
-          "64bits",
-          "self-signed",
-          "arm",
-          "checks-cpu-name",
-          "multi-arch"
-        ],
-        "reputation": -123,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703",
-      "sample_md5": "fcc6a879a800e96a901052c67d609fef",
-      "sample_name": "77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:05:06",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 21,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "FCC6A879A800E96A901052C67D609FEF",
-          "kxkwysywtv.exe",
-          "iemkfbbhar.exe",
-          "unyiovedai.exe",
-          "jxeisrhzfc.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "multi-arch",
-          "64bits",
-          "macho",
-          "self-signed"
-        ],
-        "reputation": -71,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703",
-      "sample_md5": "fcc6a879a800e96a901052c67d609fef",
-      "sample_name": "77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:05:06",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 21
-          }
-        ],
-        "names": [
-          "FCC6A879A800E96A901052C67D609FEF",
-          "kxkwysywtv.exe",
-          "iemkfbbhar.exe",
-          "unyiovedai.exe",
-          "jxeisrhzfc.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "multi-arch",
-          "64bits",
-          "macho",
-          "self-signed"
-        ],
-        "reputation": -71,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "ab267488d2c0a6300b61b5c9046cb86fe4a9ac3fe9a615acd374465b3a4b26c2",
-      "sample_md5": "1e4ea02d65dc77565f684694400af6ee",
-      "sample_name": "ab267488d2c0a6300b61b5c9046cb86fe4a9ac3fe9a615acd374465b3a4b26c2.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:04:59",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
         ]
       },
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 34,
-        "total_engines": 59,
-        "detection_ratio": "34/59",
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "Hisefuhu",
+          "78E59679CFDBFC2832FEAF9B918EDB81",
+          "c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b.macho",
+          "_c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b",
+          "144.172.92.231_sample.bin"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "multi-arch",
+          "64bits",
+          "self-signed",
+          "macho"
+        ],
+        "reputation": -12,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GN",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x810d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x814b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x471c0",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b",
+      "sample_md5": "78e59679cfdbfc2832feaf9b918edb81",
+      "sample_name": "c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b.macho",
+      "sample_size_bytes": 551072,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-03-02 10:35:09",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "144-172-92-231",
+          "AmosStealer",
+          "machO"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "Hisefuhu",
+          "78E59679CFDBFC2832FEAF9B918EDB81",
+          "c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b.macho",
+          "_c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b",
+          "144.172.92.231_sample.bin"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "multi-arch",
+          "64bits",
+          "self-signed",
+          "macho"
+        ],
+        "reputation": -12,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GN",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/c8613819cb4978591f4d98edd56bf3fdcc9f52245778416406d5b1e582a7024b"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x4416d",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x4418a",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x4419d",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x8d0f1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x8d10e",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x8d121",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x4417f",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x8d103",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x445e4",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x8d516",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x799e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26",
+      "sample_md5": "d70ee5b62504550512f7a16369909350",
+      "sample_name": "ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26.macho",
+      "sample_size_bytes": 588096,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-21 15:24:17",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Apple",
+          "machO"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 35,
+        "total_engines": 57,
+        "detection_ratio": "35/57",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 21,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "D70EE5B62504550512F7A16369909350",
+          "rxnjigicvt.exe",
+          "ixfnhvdbrk.exe",
+          "myhtmibkgl.exe",
+          "ttvvrhrcqd.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "multi-arch",
+          "self-signed",
+          "arm"
+        ],
+        "reputation": -1,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GN",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x4416d",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x4418a",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x4419d",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x8d0f1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x8d10e",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x8d121",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x4417f",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x8d103",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x445e4",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x8d516",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x799e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26",
+      "sample_md5": "d70ee5b62504550512f7a16369909350",
+      "sample_name": "ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26.macho",
+      "sample_size_bytes": 588096,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-21 15:24:17",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Apple",
+          "machO"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 35,
+        "total_engines": 57,
+        "detection_ratio": "35/57",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 21,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "D70EE5B62504550512F7A16369909350",
+          "rxnjigicvt.exe",
+          "ixfnhvdbrk.exe",
+          "myhtmibkgl.exe",
+          "ttvvrhrcqd.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "multi-arch",
+          "self-signed",
+          "arm"
+        ],
+        "reputation": -1,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GN",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/ec6ecebe9d9a6c7df63c6fda709b4bd01b86b2c0f7252c452567a39cf8ac8e26"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e",
+      "sample_md5": "a8ad1697e8c8823ac7b77557bcb85a24",
+      "sample_name": "998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:06:53",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 40,
+        "total_engines": 63,
+        "detection_ratio": "40/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 23
+          }
+        ],
+        "names": [
+          "A8AD1697E8C8823AC7B77557BCB85A24",
+          "gy0nc3hjx.exe",
+          "wwxmibvmaa.exe",
+          "klarxhsmby.exe",
+          "upfzgsucyw.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "arm",
+          "macho",
+          "self-signed",
+          "multi-arch",
+          "service-scan"
+        ],
+        "reputation": -72,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e",
+      "sample_md5": "a8ad1697e8c8823ac7b77557bcb85a24",
+      "sample_name": "998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:06:53",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 40,
+        "total_engines": 63,
+        "detection_ratio": "40/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 23
+          }
+        ],
+        "names": [
+          "A8AD1697E8C8823AC7B77557BCB85A24",
+          "gy0nc3hjx.exe",
+          "wwxmibvmaa.exe",
+          "klarxhsmby.exe",
+          "upfzgsucyw.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "arm",
+          "macho",
+          "self-signed",
+          "multi-arch",
+          "service-scan"
+        ],
+        "reputation": -72,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/998c38b430097479b015a68d9435dc5b98684119739572a4dff11e085881187e"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d",
+      "sample_md5": "e76c0a4af307a846b81ca298682a7184",
+      "sample_name": "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:06:46",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 21
+          }
+        ],
+        "names": [
+          "E76C0A4AF307A846B81CA298682A7184",
+          "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d.o",
+          "fqzhebkksw.exe",
+          "zekqawqilq.exe",
+          "usgvcrunyq.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "self-signed",
+          "macho",
+          "arm",
+          "multi-arch"
+        ],
+        "reputation": -70,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d",
+      "sample_md5": "e76c0a4af307a846b81ca298682a7184",
+      "sample_name": "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:06:46",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 21,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "E76C0A4AF307A846B81CA298682A7184",
+          "fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d.o",
+          "fqzhebkksw.exe",
+          "zekqawqilq.exe",
+          "usgvcrunyq.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "self-signed",
+          "macho",
+          "arm",
+          "multi-arch"
+        ],
+        "reputation": -70,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/fe3859f076f3b34efc4155b7d724b024d193dd20ad2e4638985ffbe15992f27d"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65",
+      "sample_md5": "0c76e33ddde228e9ce098edf3bf5f06a",
+      "sample_name": "0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:06:25",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -144252,6 +143708,588 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "0C76E33DDDE228E9CE098EDF3BF5F06A",
+          "ceghkapzin.exe",
+          "ufatbpemaa.exe",
+          "dckkjusosb.exe",
+          "ztlvwxatwp.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "self-signed",
+          "arm",
+          "multi-arch"
+        ],
+        "reputation": -122,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/Multiverze!rfn",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65",
+      "sample_md5": "0c76e33ddde228e9ce098edf3bf5f06a",
+      "sample_name": "0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:06:25",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "0C76E33DDDE228E9CE098EDF3BF5F06A",
+          "ceghkapzin.exe",
+          "ufatbpemaa.exe",
+          "dckkjusosb.exe",
+          "ztlvwxatwp.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "self-signed",
+          "arm",
+          "multi-arch"
+        ],
+        "reputation": -122,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/Multiverze!rfn",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/0e52566ccff4830e30ef45d2ad804eefba4ffe42062919398bf1334aab74dd65"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16",
+      "sample_md5": "a37f6403fbf28fa0b48863287f4c5a5d",
+      "sample_name": "f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:06:05",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 39,
+        "total_engines": 63,
+        "detection_ratio": "39/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 22
+          }
+        ],
+        "names": [
+          "A37F6403FBF28FA0B48863287F4C5A5D",
+          "ffyahlorfy.exe",
+          "tlifsbvcpp.exe",
+          "dlbhzfvgzn.exe",
+          "tsvahxcnfc.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "self-signed",
+          "checks-cpu-name",
+          "self-delete",
+          "macho",
+          "multi-arch",
+          "password-dialog",
+          "arm"
+        ],
+        "reputation": -123,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16",
+      "sample_md5": "a37f6403fbf28fa0b48863287f4c5a5d",
+      "sample_name": "f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:06:05",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 39,
+        "total_engines": 63,
+        "detection_ratio": "39/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 22
+          }
+        ],
+        "names": [
+          "A37F6403FBF28FA0B48863287F4C5A5D",
+          "ffyahlorfy.exe",
+          "tlifsbvcpp.exe",
+          "dlbhzfvgzn.exe",
+          "tsvahxcnfc.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "self-signed",
+          "checks-cpu-name",
+          "self-delete",
+          "macho",
+          "multi-arch",
+          "password-dialog",
+          "arm"
+        ],
+        "reputation": -123,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/f0a54f2b44e557854b0a5001c4e10185884af945814786f78b86539014f78a16"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703",
+      "sample_md5": "fcc6a879a800e96a901052c67d609fef",
+      "sample_name": "77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:05:06",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "FCC6A879A800E96A901052C67D609FEF",
+          "kxkwysywtv.exe",
+          "iemkfbbhar.exe",
+          "unyiovedai.exe",
+          "jxeisrhzfc.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "self-signed",
+          "arm",
+          "multi-arch",
+          "64bits",
+          "macho"
+        ],
+        "reputation": -71,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703",
+      "sample_md5": "fcc6a879a800e96a901052c67d609fef",
+      "sample_name": "77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:05:06",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "FCC6A879A800E96A901052C67D609FEF",
+          "kxkwysywtv.exe",
+          "iemkfbbhar.exe",
+          "unyiovedai.exe",
+          "jxeisrhzfc.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "self-signed",
+          "arm",
+          "multi-arch",
+          "64bits",
+          "macho"
+        ],
+        "reputation": -71,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/77d3ccb2ed3d0dd7cda49a0aed4da7c46278e70995d8e6768b2188fedcb78703"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "ab267488d2c0a6300b61b5c9046cb86fe4a9ac3fe9a615acd374465b3a4b26c2",
+      "sample_md5": "1e4ea02d65dc77565f684694400af6ee",
+      "sample_name": "ab267488d2c0a6300b61b5c9046cb86fe4a9ac3fe9a615acd374465b3a4b26c2.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:04:59",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 62,
+        "detection_ratio": "37/62",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 21
+          }
+        ],
+        "names": [
           "1E4EA02D65DC77565F684694400AF6EE",
           "nulmtklgbm.exe",
           "aleroyrwcl.exe",
@@ -144261,22 +144299,23 @@ window.YARAFY_DATA = {
         "type_description": "Mach-O",
         "tags": [
           "macho",
-          "multi-arch",
           "64bits",
           "self-signed",
-          "arm"
+          "arm",
+          "multi-arch"
         ],
         "reputation": -70,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
           "Sophos": "OSX/InfoStl-FX",
           "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/ab267488d2c0a6300b61b5c9046cb86fe4a9ac3fe9a615acd374465b3a4b26c2"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -144336,13 +144375,13 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 59,
-        "detection_ratio": "34/59",
+        "positives": 37,
+        "total_engines": 62,
+        "detection_ratio": "37/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 20,
+            "count": 21,
             "value": "trojan"
           }
         ],
@@ -144356,22 +144395,23 @@ window.YARAFY_DATA = {
         "type_description": "Mach-O",
         "tags": [
           "macho",
-          "multi-arch",
           "64bits",
           "self-signed",
-          "arm"
+          "arm",
+          "multi-arch"
         ],
         "reputation": -70,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
           "Sophos": "OSX/InfoStl-FX",
           "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/ab267488d2c0a6300b61b5c9046cb86fe4a9ac3fe9a615acd374465b3a4b26c2"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -144437,8 +144477,8 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 21
+            "count": 21,
+            "value": "trojan"
           }
         ],
         "names": [
@@ -144450,11 +144490,11 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "64bits",
           "macho",
+          "arm",
+          "64bits",
           "multi-arch",
-          "arm"
+          "self-signed"
         ],
         "reputation": -70,
         "key_engine_detections": {
@@ -144467,7 +144507,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/d3ad6c9325b71044134c77b1e0c97c392a1f8d27f0af041d48325815dc1516db"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -144546,11 +144586,11 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "64bits",
           "macho",
+          "arm",
+          "64bits",
           "multi-arch",
-          "arm"
+          "self-signed"
         ],
         "reputation": -70,
         "key_engine_detections": {
@@ -144563,7 +144603,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/d3ad6c9325b71044134c77b1e0c97c392a1f8d27f0af041d48325815dc1516db"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -144643,11 +144683,11 @@ window.YARAFY_DATA = {
         "type_description": "Mach-O",
         "tags": [
           "64bits",
-          "multi-arch",
           "service-scan",
-          "macho",
+          "multi-arch",
           "self-signed",
-          "arm"
+          "arm",
+          "macho"
         ],
         "reputation": -70,
         "key_engine_detections": {
@@ -144660,7 +144700,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/84a71a9dde6b087613f3036eefaf8ae53c575e0d067b3b5a8a68896438df3f6b"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -144726,8 +144766,8 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 20,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 20
           }
         ],
         "names": [
@@ -144740,11 +144780,11 @@ window.YARAFY_DATA = {
         "type_description": "Mach-O",
         "tags": [
           "64bits",
-          "multi-arch",
           "service-scan",
-          "macho",
+          "multi-arch",
           "self-signed",
-          "arm"
+          "arm",
+          "macho"
         ],
         "reputation": -70,
         "key_engine_detections": {
@@ -144757,7 +144797,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/84a71a9dde6b087613f3036eefaf8ae53c575e0d067b3b5a8a68896438df3f6b"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -144836,11 +144876,11 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
           "self-signed",
-          "macho",
+          "arm",
           "multi-arch",
-          "64bits"
+          "64bits",
+          "macho"
         ],
         "reputation": -70,
         "key_engine_detections": {
@@ -144853,7 +144893,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/57adcdc436988224fbbfb68463f0aaf911135885302550b7df76ef5bdac7dbdf"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -144902,6 +144942,102 @@ window.YARAFY_DATA = {
       "source_feed": "MalwareBazaar",
       "mb_metadata": {
         "first_seen": "2026-02-11 22:04:32",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 21,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "796478A86A5B8AAB173F07B2B3BAD59A",
+          "gclywnvyux.exe",
+          "rcengbwtmh.exe",
+          "nokwlbhzzc.exe",
+          "mxmtxmamjh.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "self-signed",
+          "arm",
+          "multi-arch",
+          "64bits",
+          "macho"
+        ],
+        "reputation": -70,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/57adcdc436988224fbbfb68463f0aaf911135885302550b7df76ef5bdac7dbdf"
+      },
+      "detected_at": "2026-12-06T03:07:18.412505+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "7f0582f2f33464e703c0c99bb425f5caaf796533bd4748d9e125791ccebb78d5",
+      "sample_md5": "28b0f89b41842ee0a0564ba330f468aa",
+      "sample_name": "7f0582f2f33464e703c0c99bb425f5caaf796533bd4748d9e125791ccebb78d5.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:04:26",
         "file_type": "macho",
         "signature": "AmosStealer",
         "tags": [
@@ -144924,18 +145060,19 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
-          "796478A86A5B8AAB173F07B2B3BAD59A",
-          "gclywnvyux.exe",
-          "rcengbwtmh.exe",
-          "nokwlbhzzc.exe",
-          "mxmtxmamjh.exe"
+          "28B0F89B41842EE0A0564BA330F468AA",
+          "kvpntchuve.exe",
+          "lnlgthzvmu.exe",
+          "xuzjpickkb.exe",
+          "hyjdisfgxg.exe"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
-          "self-signed",
           "macho",
           "multi-arch",
+          "self-signed",
+          "service-scan",
+          "arm",
           "64bits"
         ],
         "reputation": -70,
@@ -144946,107 +145083,10 @@ window.YARAFY_DATA = {
           "Sophos": "OSX/InfoStl-FX",
           "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
-        "vt_permalink": "https://www.virustotal.com/gui/file/57adcdc436988224fbbfb68463f0aaf911135885302550b7df76ef5bdac7dbdf"
-      },
-      "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "7f0582f2f33464e703c0c99bb425f5caaf796533bd4748d9e125791ccebb78d5",
-      "sample_md5": "28b0f89b41842ee0a0564ba330f468aa",
-      "sample_name": "7f0582f2f33464e703c0c99bb425f5caaf796533bd4748d9e125791ccebb78d5.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:04:26",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 37,
-        "total_engines": 62,
-        "detection_ratio": "37/62",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 21,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "28B0F89B41842EE0A0564BA330F468AA",
-          "kvpntchuve.exe",
-          "lnlgthzvmu.exe",
-          "xuzjpickkb.exe",
-          "hyjdisfgxg.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "service-scan",
-          "64bits",
-          "arm",
-          "macho",
-          "multi-arch"
-        ],
-        "reputation": -70,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
         "vt_permalink": "https://www.virustotal.com/gui/file/7f0582f2f33464e703c0c99bb425f5caaf796533bd4748d9e125791ccebb78d5"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -145106,9 +145146,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 37,
-        "total_engines": 62,
-        "detection_ratio": "37/62",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -145125,12 +145165,12 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
+          "macho",
+          "multi-arch",
           "self-signed",
           "service-scan",
-          "64bits",
           "arm",
-          "macho",
-          "multi-arch"
+          "64bits"
         ],
         "reputation": -70,
         "key_engine_detections": {
@@ -145143,7 +145183,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/7f0582f2f33464e703c0c99bb425f5caaf796533bd4748d9e125791ccebb78d5"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -145203,13 +145243,13 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 25,
-        "total_engines": 42,
-        "detection_ratio": "25/42",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 14,
+            "count": 21,
             "value": "trojan"
           }
         ],
@@ -145222,22 +145262,24 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
+          "64bits",
+          "multi-arch",
           "macho",
           "arm",
-          "self-signed",
-          "64bits",
-          "multi-arch"
+          "self-signed"
         ],
         "reputation": -70,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
-          "Sophos": "OSX/InfoStl-FX"
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/07f54b728016549d0931d6b8ea0ed43b856f1273c1d768e65b972968998e9f50"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -145297,14 +145339,14 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 25,
-        "total_engines": 42,
-        "detection_ratio": "25/42",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 14
+            "count": 21,
+            "value": "trojan"
           }
         ],
         "names": [
@@ -145316,22 +145358,24 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
+          "64bits",
+          "multi-arch",
           "macho",
           "arm",
-          "self-signed",
-          "64bits",
-          "multi-arch"
+          "self-signed"
         ],
         "reputation": -70,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
-          "Sophos": "OSX/InfoStl-FX"
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/07f54b728016549d0931d6b8ea0ed43b856f1273c1d768e65b972968998e9f50"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -145393,14 +145437,14 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 37,
-        "total_engines": 58,
-        "detection_ratio": "37/58",
+        "positives": 38,
+        "total_engines": 62,
+        "detection_ratio": "38/62",
         "suggested_threat_label": "trojan.amos/stealer",
         "popular_threat_category": [
           {
-            "count": 21,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 21
           }
         ],
         "names": [
@@ -145412,27 +145456,29 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "multi-arch",
-          "arm",
-          "64bits",
-          "self-signed",
-          "checks-cpu-name",
           "password-dialog",
+          "os-credentials",
+          "64bits",
           "crypto-wallets",
+          "macho",
+          "checks-cpu-name",
+          "arm",
           "checks-vm",
-          "os-credentials"
+          "multi-arch",
+          "self-signed"
         ],
         "reputation": -160,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
-          "Sophos": "OSX/InfoStl-FX"
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/30f97ae88f8861eeadeb54854d47078724e52e2ef36dd847180663b7f5763168"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_Banshee",
@@ -145855,6 +145901,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "jvl89w.exe",
           "f3309b78a408a62dd01ad23e2d8401c1117f335bb7e61e7442aeaf2c7b72a0ff.macho",
           "Chrome"
         ],
@@ -145877,7 +145924,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/f3309b78a408a62dd01ad23e2d8401c1117f335bb7e61e7442aeaf2c7b72a0ff"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_ICMacOS_Icarus_2026",
@@ -146745,18 +146792,18 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
+        "positives": 33,
+        "total_engines": 60,
+        "detection_ratio": "33/60",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 22
+            "count": 22,
+            "value": "trojan"
           },
           {
-            "value": "adware",
-            "count": 1
+            "count": 1,
+            "value": "adware"
           }
         ],
         "names": [
@@ -146767,8 +146814,8 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
-          "macho"
+          "macho",
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -146780,7 +146827,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/e52855d447d152bb698e565f361161cdc8946183ab09bf3cbea89765a2b5ff31"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_ICMacOS_Icarus_2026",
@@ -147663,18 +147710,18 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
+        "positives": 34,
+        "total_engines": 62,
+        "detection_ratio": "34/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 22
+            "count": 21,
+            "value": "trojan"
           },
           {
-            "value": "adware",
-            "count": 1
+            "count": 1,
+            "value": "adware"
           }
         ],
         "names": [
@@ -147685,10 +147732,10 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
+          "self-signed",
           "arm",
           "macho",
-          "64bits",
-          "self-signed"
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -147700,7 +147747,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/d9df05a3fb68d302ecf134a1214b609c6ec0a3fb9122907214afac3908b587f4"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Malware_EvilQuest_ThiefQuest",
@@ -147772,16 +147819,16 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "ransomware.evilquest/thiefquest",
         "popular_threat_category": [
           {
-            "count": 18,
-            "value": "ransomware"
+            "value": "ransomware",
+            "count": 18
           },
           {
-            "count": 15,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 15
           },
           {
-            "count": 3,
-            "value": "virus"
+            "value": "virus",
+            "count": 3
           }
         ],
         "names": [
@@ -147807,7 +147854,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/f409b059205d9a7700d45022dad179f889f18c58c7a284673975271f6af41794"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Malware_EvilQuest_ThiefQuest",
@@ -147922,7 +147969,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/d43291684d6412f537d7f2001c21ad58313643a3556b730c287aed2015624a31"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Malware_EvilQuest_ThiefQuest",
@@ -150837,7 +150884,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/1420302b6b023e7aa665bd421e6dc7808ed91f6c6689aeff35b80124fc04c10b"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Malware_EvilQuest_ThiefQuest",
@@ -153719,16 +153766,16 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "ransomware.evilquest/thiefquest",
         "popular_threat_category": [
           {
-            "value": "ransomware",
-            "count": 15
+            "count": 15,
+            "value": "ransomware"
           },
           {
-            "value": "trojan",
-            "count": 11
+            "count": 11,
+            "value": "trojan"
           },
           {
-            "value": "virus",
-            "count": 3
+            "count": 3,
+            "value": "virus"
           }
         ],
         "names": [
@@ -153755,7 +153802,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/6d8b9d052d6a324fced47690234291306cdc744613302a922c72390c4dedae42"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Malware_EvilQuest_ThiefQuest",
@@ -156674,7 +156721,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/3afb321a3e194a41da2ee825c922da21205cf64003e39b73ccc8b3a2fb80acbc"
       },
       "detected_at": "2026-12-06T03:07:18.412505+00:00",
-      "last_seen_at": "2026-12-11T08:12:58.832622+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -156688,104 +156735,6 @@ window.YARAFY_DATA = {
         "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
         "malware_family": "Atomic Stealer / AMOS",
         "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x35dd0",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x74d4c",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x361de",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x75108",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x3ee14",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a",
-      "sample_md5": "11c10ccbbc10713801f05f8a3371628a",
-      "sample_name": "0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a.macho",
-      "sample_size_bytes": 487728,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-09 10:42:11",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AMOS",
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "unpacked"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 17
-          },
-          {
-            "value": "pua",
-            "count": 1
-          }
-        ],
-        "names": [
-          "0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a.macho",
-          "WormGPT"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "multi-arch",
-          "64bits",
-          "arm",
-          "macho",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
       },
       "matched_strings": [
         {
@@ -156848,6 +156797,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "2886ky1.exe",
           "0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a.macho",
           "WormGPT"
         ],
@@ -156870,7 +156820,106 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x35dd0",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x74d4c",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x361de",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x75108",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x3ee14",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a",
+      "sample_md5": "11c10ccbbc10713801f05f8a3371628a",
+      "sample_name": "0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a.macho",
+      "sample_size_bytes": 487728,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-09 10:42:11",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AMOS",
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "unpacked"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 17
+          },
+          {
+            "value": "pua",
+            "count": 1
+          }
+        ],
+        "names": [
+          "2886ky1.exe",
+          "0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a.macho",
+          "WormGPT"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "multi-arch",
+          "64bits",
+          "arm",
+          "macho",
+          "self-signed"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/0e3d30b22181732c24f92e4fb2fee7997b55ec7a1304a7a3cf71043a2ad02e9a"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -156937,15 +156986,16 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 17
+            "count": 17,
+            "value": "trojan"
           },
           {
-            "value": "pua",
-            "count": 1
+            "count": 1,
+            "value": "pua"
           }
         ],
         "names": [
+          "kxa51r.exe",
           "7f898ad71c7cda29247ee2b00d94201f2fe12e67bd983af3f09f948b92b6056b.macho",
           "Voicemod"
         ],
@@ -156968,7 +157018,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/7f898ad71c7cda29247ee2b00d94201f2fe12e67bd983af3f09f948b92b6056b"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -157044,6 +157094,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "kxa51r.exe",
           "7f898ad71c7cda29247ee2b00d94201f2fe12e67bd983af3f09f948b92b6056b.macho",
           "Voicemod"
         ],
@@ -157066,7 +157117,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/7f898ad71c7cda29247ee2b00d94201f2fe12e67bd983af3f09f948b92b6056b"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -157133,21 +157184,22 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 20,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 20
           }
         ],
         "names": [
+          "z8kb4h.exe",
           "01f21af273614080ab4daa78eeb7a723edc5720703a893e2f7c512b3274464c4.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
-          "arm",
-          "multi-arch",
           "macho",
-          "self-signed"
+          "64bits",
+          "self-signed",
+          "arm",
+          "multi-arch"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -157160,7 +157212,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/01f21af273614080ab4daa78eeb7a723edc5720703a893e2f7c512b3274464c4"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -157232,16 +157284,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "z8kb4h.exe",
           "01f21af273614080ab4daa78eeb7a723edc5720703a893e2f7c512b3274464c4.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
-          "arm",
-          "multi-arch",
           "macho",
-          "self-signed"
+          "64bits",
+          "self-signed",
+          "arm",
+          "multi-arch"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -157254,7 +157307,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/01f21af273614080ab4daa78eeb7a723edc5720703a893e2f7c512b3274464c4"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Foxveil_AMOS_Stage4_Generic",
@@ -158163,17 +158216,18 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 32,
-        "total_engines": 63,
-        "detection_ratio": "32/63",
-        "suggested_threat_label": "trojan.stealer/amos",
+        "positives": 25,
+        "total_engines": 47,
+        "detection_ratio": "25/47",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 18
+            "count": 15
           }
         ],
         "names": [
+          "8xsuwzfw.exe",
           "localfile.arm64",
           "dac02091690c8a3388369804163dde2bb4bdad7f31c7b99effea82c526dac8a1.macho",
           "localfile~.arm64"
@@ -158181,22 +158235,20 @@ window.YARAFY_DATA = {
         "type_description": "Mach-O",
         "tags": [
           "arm",
-          "64bits",
           "macho",
-          "self-signed"
+          "self-signed",
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+          "Sophos": "OSX/InfoStl-GW"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/dac02091690c8a3388369804163dde2bb4bdad7f31c7b99effea82c526dac8a1"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -158712,17 +158764,18 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 32,
-        "total_engines": 63,
-        "detection_ratio": "32/63",
-        "suggested_threat_label": "trojan.stealer/amos",
+        "positives": 25,
+        "total_engines": 47,
+        "detection_ratio": "25/47",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
         "popular_threat_category": [
           {
-            "count": 18,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 15
           }
         ],
         "names": [
+          "8xsuwzfw.exe",
           "localfile.arm64",
           "dac02091690c8a3388369804163dde2bb4bdad7f31c7b99effea82c526dac8a1.macho",
           "localfile~.arm64"
@@ -158730,22 +158783,20 @@ window.YARAFY_DATA = {
         "type_description": "Mach-O",
         "tags": [
           "arm",
-          "64bits",
           "macho",
-          "self-signed"
+          "self-signed",
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+          "Sophos": "OSX/InfoStl-GW"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/dac02091690c8a3388369804163dde2bb4bdad7f31c7b99effea82c526dac8a1"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -159285,1416 +159336,1428 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 36,
-        "total_engines": 63,
-        "detection_ratio": "36/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 19
-          }
-        ],
-        "names": [
-          "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c.macho",
-          "ChatGPT"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-delete",
-          "os-credentials",
-          "arm",
-          "macho",
-          "64bits",
-          "browser-creds",
-          "password-dialog",
-          "multi-arch",
-          "self-signed",
-          "crypto-wallets",
-          "checks-vm",
-          "checks-cpu-name"
-        ],
-        "reputation": 0,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x54ffa",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55017",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5508f",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadec9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadee6",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadef9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5500c",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xadedb",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x55632",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xae44a",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x99418",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        },
-        {
-          "offset": "0x5b7ac",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9948c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99e80",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99f14",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99fa8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a034",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a0c8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a15c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a1e8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a27c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a310",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a39c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a430",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a4c4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a558",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a5ec",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a678",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a70c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a798",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a82c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a8b8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a94c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a9d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aa6c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab00",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab8c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ac20",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9acb4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ad40",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9add4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ae68",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aef4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9af88",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b01c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b0a8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b13c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b1d0",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b264",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b2f8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b38c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b420",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b4b4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b54c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b608",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x9b6d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x5b7b4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99494",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99e88",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99f1c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99fb0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a03c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a0d0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a164",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a1f0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a284",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a318",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a3a4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a438",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a4cc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a560",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a5f4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a680",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a714",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a7a0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a834",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a8c0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a954",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a9e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9aa74",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ab08",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ab94",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ac28",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9acbc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ad48",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9addc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ae70",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9aefc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9af90",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b024",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9b0b0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b144",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b1d8",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b26c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b300",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b394",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b428",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b4bc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b554",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b610",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        },
-        {
-          "offset": "0x9b6e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        }
-      ],
-      "sample_sha256": "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c",
-      "sample_md5": "b56b326d3c1b0c847d341baee999c49e",
-      "sample_name": "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c.macho",
-      "sample_size_bytes": 723072,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:33:39",
-        "file_type": "macho",
-        "signature": "OdysseyStealer",
-        "tags": [
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 36,
-        "total_engines": 63,
-        "detection_ratio": "36/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 19,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c.macho",
-          "ChatGPT"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-delete",
-          "os-credentials",
-          "arm",
-          "macho",
-          "64bits",
-          "browser-creds",
-          "password-dialog",
-          "multi-arch",
-          "self-signed",
-          "crypto-wallets",
-          "checks-vm",
-          "checks-cpu-name"
-        ],
-        "reputation": 0,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f",
-      "sample_md5": "8ba0e9b21aedb9d78102429ae4ab941d",
-      "sample_name": "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:33:32",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 20,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "64bits",
-          "macho",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f",
-      "sample_md5": "8ba0e9b21aedb9d78102429ae4ab941d",
-      "sample_name": "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:33:32",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 35,
-        "total_engines": 63,
-        "detection_ratio": "35/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 20,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "64bits",
-          "macho",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03",
-      "sample_md5": "5f24a9287156964f9178874a57f79aa0",
-      "sample_name": "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:33:17",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 18
-          }
-        ],
-        "names": [
-          "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "macho",
-          "arm",
-          "multi-arch",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03",
-      "sample_md5": "5f24a9287156964f9178874a57f79aa0",
-      "sample_name": "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:33:17",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 18,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "macho",
-          "arm",
-          "multi-arch",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847",
-      "sample_md5": "c9f6cee6aaace7379c703800f8be9d50",
-      "sample_name": "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:33:09",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 30,
-        "total_engines": 56,
-        "detection_ratio": "30/56",
-        "suggested_threat_label": "trojan.amos/stealer",
-        "popular_threat_category": [
-          {
-            "count": 18,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "localfile.arm64",
-          "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "64bits",
-          "macho",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847",
-      "sample_md5": "c9f6cee6aaace7379c703800f8be9d50",
-      "sample_name": "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:33:09",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 30,
-        "total_engines": 56,
-        "detection_ratio": "30/56",
-        "suggested_threat_label": "trojan.amos/stealer",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 18
-          }
-        ],
-        "names": [
-          "localfile.arm64",
-          "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "64bits",
-          "macho",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec",
-      "sample_md5": "5110e1aa8a964ee9622a712ab7d3c0ae",
-      "sample_name": "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:32:54",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 20
-          }
-        ],
-        "names": [
-          "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "multi-arch",
-          "64bits",
-          "macho",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec",
-      "sample_md5": "5110e1aa8a964ee9622a712ab7d3c0ae",
-      "sample_name": "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:32:54",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 20,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "multi-arch",
-          "64bits",
-          "macho",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31c0",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3",
-      "sample_md5": "f1591c714006a55060e93dd710e9e750",
-      "sample_name": "bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:32:47",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 29,
-        "total_engines": 62,
-        "detection_ratio": "29/62",
-        "suggested_threat_label": "trojan.stealer/amos",
+        "positives": 28,
+        "total_engines": 48,
+        "detection_ratio": "28/48",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
         "popular_threat_category": [
           {
             "value": "trojan",
             "count": 16
-          },
-          {
-            "value": "pua",
-            "count": 1
           }
         ],
         "names": [
-          "bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3.macho",
+          "kiinbfmu.exe",
+          "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c.macho",
+          "ChatGPT"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "os-credentials",
+          "self-delete",
+          "checks-cpu-name",
+          "password-dialog",
+          "self-signed",
+          "checks-vm",
+          "macho",
+          "64bits",
+          "crypto-wallets",
+          "arm",
+          "browser-creds",
+          "multi-arch"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x54ffa",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55017",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5508f",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadec9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadee6",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadef9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5500c",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xadedb",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x55632",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xae44a",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x99418",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        },
+        {
+          "offset": "0x5b7ac",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9948c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99e80",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99f14",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99fa8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a034",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a0c8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a15c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a1e8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a27c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a310",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a39c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a430",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a4c4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a558",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a5ec",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a678",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a70c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a798",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a82c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a8b8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a94c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a9d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aa6c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab00",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab8c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ac20",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9acb4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ad40",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9add4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ae68",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aef4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9af88",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b01c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b0a8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b13c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b1d0",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b264",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b2f8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b38c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b420",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b4b4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b54c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b608",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x9b6d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x5b7b4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99494",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99e88",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99f1c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99fb0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a03c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a0d0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a164",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a1f0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a284",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a318",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a3a4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a438",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a4cc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a560",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a5f4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a680",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a714",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a7a0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a834",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a8c0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a954",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a9e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9aa74",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ab08",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ab94",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ac28",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9acbc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ad48",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9addc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ae70",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9aefc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9af90",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b024",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9b0b0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b144",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b1d8",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b26c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b300",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b394",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b428",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b4bc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b554",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b610",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        },
+        {
+          "offset": "0x9b6e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        }
+      ],
+      "sample_sha256": "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c",
+      "sample_md5": "b56b326d3c1b0c847d341baee999c49e",
+      "sample_name": "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c.macho",
+      "sample_size_bytes": 723072,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:33:39",
+        "file_type": "macho",
+        "signature": "OdysseyStealer",
+        "tags": [
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 28,
+        "total_engines": 48,
+        "detection_ratio": "28/48",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 16
+          }
+        ],
+        "names": [
+          "kiinbfmu.exe",
+          "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c.macho",
+          "ChatGPT"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "os-credentials",
+          "self-delete",
+          "checks-cpu-name",
+          "password-dialog",
+          "self-signed",
+          "checks-vm",
+          "macho",
+          "64bits",
+          "crypto-wallets",
+          "arm",
+          "browser-creds",
+          "multi-arch"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f",
+      "sample_md5": "8ba0e9b21aedb9d78102429ae4ab941d",
+      "sample_name": "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:33:32",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 35,
+        "total_engines": 63,
+        "detection_ratio": "35/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "ulb86g.exe",
+          "localfile.arm64",
+          "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
           "arm",
+          "64bits",
+          "self-signed",
+          "macho"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f",
+      "sample_md5": "8ba0e9b21aedb9d78102429ae4ab941d",
+      "sample_name": "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:33:32",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 35,
+        "total_engines": 63,
+        "detection_ratio": "35/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "ulb86g.exe",
+          "localfile.arm64",
+          "86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "64bits",
+          "self-signed",
+          "macho"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/86234b8413d292a79170d8c5f9e227d90cc89e5760093ebb5f282f64b1f3f34f"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03",
+      "sample_md5": "5f24a9287156964f9178874a57f79aa0",
+      "sample_name": "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:33:17",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "bb1tpv.exe",
+          "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
           "macho",
           "64bits",
+          "arm",
+          "self-signed",
+          "multi-arch"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03",
+      "sample_md5": "5f24a9287156964f9178874a57f79aa0",
+      "sample_name": "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:33:17",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "bb1tpv.exe",
+          "9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "arm",
+          "self-signed",
+          "multi-arch"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/9b29a3433ad6487ddbd6262e54317a50ad96cbe2e2dafc58c6e97e9a44ea7c03"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847",
+      "sample_md5": "c9f6cee6aaace7379c703800f8be9d50",
+      "sample_name": "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:33:09",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "mca11.exe",
+          "localfile.arm64",
+          "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "self-signed",
+          "arm",
+          "macho",
+          "64bits"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847",
+      "sample_md5": "c9f6cee6aaace7379c703800f8be9d50",
+      "sample_name": "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:33:09",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "mca11.exe",
+          "localfile.arm64",
+          "3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "self-signed",
+          "arm",
+          "macho",
+          "64bits"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/3435d77e44f7ab16c1cf953de28ccaf3cb92f397a3a6a15e216df5f0a219c847"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec",
+      "sample_md5": "5110e1aa8a964ee9622a712ab7d3c0ae",
+      "sample_name": "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:32:54",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "ujzfp4lq2.exe",
+          "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "macho",
+          "arm",
+          "multi-arch",
           "self-signed"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec",
+      "sample_md5": "5110e1aa8a964ee9622a712ab7d3c0ae",
+      "sample_name": "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:32:54",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "ujzfp4lq2.exe",
+          "987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "macho",
+          "arm",
+          "multi-arch",
+          "self-signed"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/987f0bfc5a90dccc1bd0b323c3f2edc5016daf635879cbda5f05e287fe4a25ec"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31c0",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3",
+      "sample_md5": "f1591c714006a55060e93dd710e9e750",
+      "sample_name": "bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:32:47",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 32,
+        "total_engines": 62,
+        "detection_ratio": "32/62",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 19,
+            "value": "trojan"
+          },
+          {
+            "count": 1,
+            "value": "pua"
+          }
+        ],
+        "names": [
+          "b431cyla.exe",
+          "localfile.arm64",
+          "bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "arm",
+          "self-signed",
+          "64bits"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -160707,7 +160770,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -160759,13 +160822,13 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 29,
+        "positives": 32,
         "total_engines": 62,
-        "detection_ratio": "29/62",
+        "detection_ratio": "32/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 16,
+            "count": 19,
             "value": "trojan"
           },
           {
@@ -160774,15 +160837,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "b431cyla.exe",
+          "localfile.arm64",
           "bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
           "macho",
-          "64bits",
-          "self-signed"
+          "arm",
+          "self-signed",
+          "64bits"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -160795,7 +160860,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/bcc919a1de673ed5453555237138d983b4353b1179bc7a27398abda9ff9785f3"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -160855,13 +160920,13 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 29,
-        "total_engines": 60,
-        "detection_ratio": "29/60",
-        "suggested_threat_label": "trojan.amos/blvy",
+        "positives": 33,
+        "total_engines": 63,
+        "detection_ratio": "33/63",
+        "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 17,
+            "count": 18,
             "value": "trojan"
           },
           {
@@ -160870,16 +160935,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "kjsc2.exe",
           "c0aaf0e1c1aab4b539fa658ccbd508605c008024211cc41ae4e7702f53e07d42.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "64bits",
-          "multi-arch",
           "arm",
-          "self-signed"
+          "64bits",
+          "macho",
+          "self-signed",
+          "multi-arch"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -160892,7 +160958,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/c0aaf0e1c1aab4b539fa658ccbd508605c008024211cc41ae4e7702f53e07d42"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -160952,14 +161018,14 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 29,
-        "total_engines": 60,
-        "detection_ratio": "29/60",
-        "suggested_threat_label": "trojan.amos/blvy",
+        "positives": 33,
+        "total_engines": 63,
+        "detection_ratio": "33/63",
+        "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 17
+            "count": 18
           },
           {
             "value": "pua",
@@ -160967,16 +161033,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "kjsc2.exe",
           "c0aaf0e1c1aab4b539fa658ccbd508605c008024211cc41ae4e7702f53e07d42.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
-          "64bits",
-          "multi-arch",
           "arm",
-          "self-signed"
+          "64bits",
+          "macho",
+          "self-signed",
+          "multi-arch"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -160989,7 +161056,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/c0aaf0e1c1aab4b539fa658ccbd508605c008024211cc41ae4e7702f53e07d42"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -161041,40 +161108,38 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 32,
-        "total_engines": 58,
-        "detection_ratio": "32/58",
+        "positives": 20,
+        "total_engines": 39,
+        "detection_ratio": "20/39",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 19
+            "count": 12,
+            "value": "trojan"
           }
         ],
         "names": [
+          "ho1g1.exe",
           "localfile.arm64",
           "3caf419d911a51fd96ae04befde69a419319c43398119e994e593fb0e0852c8c.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "arm",
           "64bits",
-          "macho"
+          "arm",
+          "macho",
+          "self-signed"
         ],
         "reputation": -11,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+          "SentinelOne": "Static AI - Suspicious Mach-O"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/3caf419d911a51fd96ae04befde69a419319c43398119e994e593fb0e0852c8c"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -161126,9 +161191,292 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
+        "positives": 20,
+        "total_engines": 39,
+        "detection_ratio": "20/39",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 12
+          }
+        ],
+        "names": [
+          "ho1g1.exe",
+          "localfile.arm64",
+          "3caf419d911a51fd96ae04befde69a419319c43398119e994e593fb0e0852c8c.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "arm",
+          "macho",
+          "self-signed"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Suspicious Mach-O"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/3caf419d911a51fd96ae04befde69a419319c43398119e994e593fb0e0852c8c"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08",
+      "sample_md5": "c55e66fcbb5f914c3153fbaa0be4fd6f",
+      "sample_name": "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:32:11",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "rtjef0wa3.exe",
+          "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08.macho",
+          "WormGPT"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "os-credentials",
+          "checks-cpu-name",
+          "64bits",
+          "checks-vm",
+          "multi-arch",
+          "arm",
+          "self-signed",
+          "crypto-wallets",
+          "macho",
+          "password-dialog"
+        ],
+        "reputation": -12,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08",
+      "sample_md5": "c55e66fcbb5f914c3153fbaa0be4fd6f",
+      "sample_name": "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:32:11",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "rtjef0wa3.exe",
+          "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08.macho",
+          "WormGPT"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "os-credentials",
+          "checks-cpu-name",
+          "64bits",
+          "checks-vm",
+          "multi-arch",
+          "arm",
+          "self-signed",
+          "crypto-wallets",
+          "macho",
+          "password-dialog"
+        ],
+        "reputation": -12,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f",
+      "sample_md5": "f4a2588b888eb65fe03ab93ccb8128d2",
+      "sample_name": "1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:31:43",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
         "positives": 32,
-        "total_engines": 58,
-        "detection_ratio": "32/58",
+        "total_engines": 61,
+        "detection_ratio": "32/61",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -161137,298 +161485,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "s1iw23wa.exe",
           "localfile.arm64",
-          "3caf419d911a51fd96ae04befde69a419319c43398119e994e593fb0e0852c8c.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "self-signed",
-          "arm",
-          "64bits",
-          "macho"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/3caf419d911a51fd96ae04befde69a419319c43398119e994e593fb0e0852c8c"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08",
-      "sample_md5": "c55e66fcbb5f914c3153fbaa0be4fd6f",
-      "sample_name": "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:32:11",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 20,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08.macho",
-          "WormGPT"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "checks-cpu-name",
-          "64bits",
-          "macho",
-          "os-credentials",
-          "checks-vm",
-          "password-dialog",
-          "multi-arch",
-          "arm",
-          "self-signed",
-          "crypto-wallets"
-        ],
-        "reputation": -12,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08",
-      "sample_md5": "c55e66fcbb5f914c3153fbaa0be4fd6f",
-      "sample_name": "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:32:11",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 20,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08.macho",
-          "WormGPT"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "checks-cpu-name",
-          "64bits",
-          "macho",
-          "os-credentials",
-          "checks-vm",
-          "password-dialog",
-          "multi-arch",
-          "arm",
-          "self-signed",
-          "crypto-wallets"
-        ],
-        "reputation": -12,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/19ce143172fc1bf65179ee5f92f0751d5101416da2bf8943f7d15a680907ff08"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f",
-      "sample_md5": "f4a2588b888eb65fe03ab93ccb8128d2",
-      "sample_name": "1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:31:43",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 33,
-        "total_engines": 63,
-        "detection_ratio": "33/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 18
-          }
-        ],
-        "names": [
           "1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
-          "arm",
           "macho",
-          "self-signed"
+          "64bits",
+          "self-signed",
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -161441,7 +161508,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -161493,10 +161560,662 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 33,
-        "total_engines": 63,
-        "detection_ratio": "33/63",
+        "positives": 32,
+        "total_engines": 61,
+        "detection_ratio": "32/61",
         "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 19,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "s1iw23wa.exe",
+          "localfile.arm64",
+          "1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "self-signed",
+          "arm"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Suspicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2",
+      "sample_md5": "c458840f920770438cda517160bfd1b1",
+      "sample_name": "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:31:28",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 21,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "wputp.exe",
+          "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "self-signed",
+          "macho",
+          "multi-arch",
+          "64bits"
+        ],
+        "reputation": -63,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2",
+      "sample_md5": "c458840f920770438cda517160bfd1b1",
+      "sample_name": "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:31:28",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 21,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "wputp.exe",
+          "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "self-signed",
+          "macho",
+          "multi-arch",
+          "64bits"
+        ],
+        "reputation": -63,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c",
+      "sample_md5": "d36a34ad4d25ff8f93351db4c45debaf",
+      "sample_name": "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:31:21",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "80hx3vq.exe",
+          "localfile.arm64",
+          "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "self-signed",
+          "64bits",
+          "arm"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c",
+      "sample_md5": "d36a34ad4d25ff8f93351db4c45debaf",
+      "sample_name": "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:31:21",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "80hx3vq.exe",
+          "localfile.arm64",
+          "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "self-signed",
+          "64bits",
+          "arm"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc",
+      "sample_md5": "cf2efc0e0b5eb9dd1797c9e582ae6b28",
+      "sample_name": "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:31:06",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "wud0ej.exe",
+          "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "self-signed",
+          "arm",
+          "macho",
+          "multi-arch"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc",
+      "sample_md5": "cf2efc0e0b5eb9dd1797c9e582ae6b28",
+      "sample_name": "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:31:06",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 37,
+        "total_engines": 63,
+        "detection_ratio": "37/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "wud0ej.exe",
+          "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "self-signed",
+          "arm",
+          "macho",
+          "multi-arch"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x55ec9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55ee6",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55ef9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55edb",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x5644a",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x41410",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28",
+      "sample_md5": "adfc8d361d1aae1221f8472375582ed8",
+      "sample_name": "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28.macho",
+      "sample_size_bytes": 362624,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:30:59",
+        "file_type": "macho",
+        "signature": "OdysseyStealer",
+        "tags": [
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 28,
+        "total_engines": 50,
+        "detection_ratio": "28/50",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
         "popular_threat_category": [
           {
             "count": 18,
@@ -161504,655 +162223,16 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
-          "1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f.macho",
-          "localfile~.arm64"
+          "localfile.arm64",
+          "e45k8r0.exe",
+          "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
-          "arm",
-          "macho",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/1b5786106ecc7da3a3b20f8c740435e30b816a4d3910aa201768ab6dd3bccb5f"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2",
-      "sample_md5": "c458840f920770438cda517160bfd1b1",
-      "sample_name": "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:31:28",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 28,
-        "total_engines": 54,
-        "detection_ratio": "28/54",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 13,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "self-signed",
-          "arm",
-          "multi-arch",
-          "macho"
-        ],
-        "reputation": -63,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2",
-      "sample_md5": "c458840f920770438cda517160bfd1b1",
-      "sample_name": "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:31:28",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 28,
-        "total_engines": 54,
-        "detection_ratio": "28/54",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 13
-          }
-        ],
-        "names": [
-          "0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "self-signed",
-          "arm",
-          "multi-arch",
-          "macho"
-        ],
-        "reputation": -63,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/0ae5ce9b8d4e6cbdaeaccb4e844c0a88a74dbb778383e282e75b9067ec3146e2"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c",
-      "sample_md5": "d36a34ad4d25ff8f93351db4c45debaf",
-      "sample_name": "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:31:21",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 28,
-        "total_engines": 57,
-        "detection_ratio": "28/57",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 17
-          }
-        ],
-        "names": [
-          "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "macho",
-          "self-signed",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c",
-      "sample_md5": "d36a34ad4d25ff8f93351db4c45debaf",
-      "sample_name": "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:31:21",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 28,
-        "total_engines": 57,
-        "detection_ratio": "28/57",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 17
-          }
-        ],
-        "names": [
-          "3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "macho",
-          "self-signed",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/3a6026c30a7ec4320ad3f5d84178c5687d51ac9feba02861e2d70ae2a8ebf83c"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc",
-      "sample_md5": "cf2efc0e0b5eb9dd1797c9e582ae6b28",
-      "sample_name": "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:31:06",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 37,
-        "total_engines": 63,
-        "detection_ratio": "37/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 20,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "multi-arch",
           "self-signed",
           "arm",
           "macho",
           "64bits"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc",
-      "sample_md5": "cf2efc0e0b5eb9dd1797c9e582ae6b28",
-      "sample_name": "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:31:06",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 37,
-        "total_engines": 63,
-        "detection_ratio": "37/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 20,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "multi-arch",
-          "self-signed",
-          "arm",
-          "macho",
-          "64bits"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/e19004185db56d1ecdb54574614dc340c7ba94b7e396a2578cb30275e545d5bc"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x55ec9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55ee6",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55ef9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55edb",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x5644a",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x41410",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28",
-      "sample_md5": "adfc8d361d1aae1221f8472375582ed8",
-      "sample_name": "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28.macho",
-      "sample_size_bytes": 362624,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:30:59",
-        "file_type": "macho",
-        "signature": "OdysseyStealer",
-        "tags": [
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 31,
-        "total_engines": 63,
-        "detection_ratio": "31/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 17,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28.macho",
-          "localfile.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "arm",
-          "macho",
-          "self-signed"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -162165,7 +162245,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -162231,26 +162311,27 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 31,
-        "total_engines": 63,
-        "detection_ratio": "31/63",
-        "suggested_threat_label": "trojan.stealer/amos",
+        "positives": 28,
+        "total_engines": 50,
+        "detection_ratio": "28/50",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
         "popular_threat_category": [
           {
-            "count": 17,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 18
           }
         ],
         "names": [
-          "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28.macho",
-          "localfile.arm64"
+          "localfile.arm64",
+          "e45k8r0.exe",
+          "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
+          "self-signed",
           "arm",
           "macho",
-          "self-signed"
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -162263,7 +162344,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -162353,27 +162434,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 33,
-        "total_engines": 63,
-        "detection_ratio": "33/63",
-        "suggested_threat_label": "trojan.stealer/amos",
+        "positives": 35,
+        "total_engines": 58,
+        "detection_ratio": "35/58",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 17
+            "count": 20
           }
         ],
         "names": [
+          "dzdaamo9.exe",
           "Application",
           "607a3b35723a2a1f89325d4950b375e1823ecd2f5871b2dea42dbabdfff27d08.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
           "multi-arch",
-          "macho",
+          "self-signed",
+          "64bits",
           "arm",
-          "self-signed"
+          "macho"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -162386,7 +162468,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/607a3b35723a2a1f89325d4950b375e1823ecd2f5871b2dea42dbabdfff27d08"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -162476,27 +162558,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 33,
-        "total_engines": 63,
-        "detection_ratio": "33/63",
-        "suggested_threat_label": "trojan.stealer/amos",
+        "positives": 35,
+        "total_engines": 58,
+        "detection_ratio": "35/58",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
         "popular_threat_category": [
           {
-            "count": 17,
+            "count": 20,
             "value": "trojan"
           }
         ],
         "names": [
+          "dzdaamo9.exe",
           "Application",
           "607a3b35723a2a1f89325d4950b375e1823ecd2f5871b2dea42dbabdfff27d08.macho"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
           "multi-arch",
-          "macho",
+          "self-signed",
+          "64bits",
           "arm",
-          "self-signed"
+          "macho"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -162509,7 +162592,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/607a3b35723a2a1f89325d4950b375e1823ecd2f5871b2dea42dbabdfff27d08"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -162561,26 +162644,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 33,
-        "total_engines": 61,
-        "detection_ratio": "33/61",
+        "positives": 34,
+        "total_engines": 62,
+        "detection_ratio": "34/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 19
+            "count": 19,
+            "value": "trojan"
           }
         ],
         "names": [
+          "hzxx9q.exe",
+          "localfile.arm64",
           "21ccacccb90476af3e69007f7f045518e42526829a3d083379d9693f71df3669.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
           "arm",
-          "macho",
           "64bits",
-          "self-signed"
+          "self-signed",
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -162593,7 +162678,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/21ccacccb90476af3e69007f7f045518e42526829a3d083379d9693f71df3669"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -162645,9 +162730,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 33,
-        "total_engines": 61,
-        "detection_ratio": "33/61",
+        "positives": 34,
+        "total_engines": 62,
+        "detection_ratio": "34/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -162656,15 +162741,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "hzxx9q.exe",
+          "localfile.arm64",
           "21ccacccb90476af3e69007f7f045518e42526829a3d083379d9693f71df3669.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
           "arm",
-          "macho",
           "64bits",
-          "self-signed"
+          "self-signed",
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -162677,7 +162764,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/21ccacccb90476af3e69007f7f045518e42526829a3d083379d9693f71df3669"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -162739,8 +162826,8 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 37,
-        "total_engines": 62,
-        "detection_ratio": "37/62",
+        "total_engines": 63,
+        "detection_ratio": "37/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -162749,16 +162836,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "jgqrzzxg.exe",
           "8c3c53e79f7a8215958e16db303254bf094373aeea0d9af51cc2567db2698249.macho",
           "Parallels"
         ],
         "type_description": "Mach-O",
         "tags": [
           "macho",
-          "multi-arch",
           "64bits",
-          "arm",
-          "self-signed"
+          "multi-arch",
+          "self-signed",
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -162771,7 +162859,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/8c3c53e79f7a8215958e16db303254bf094373aeea0d9af51cc2567db2698249"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -162833,8 +162921,8 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 37,
-        "total_engines": 62,
-        "detection_ratio": "37/62",
+        "total_engines": 63,
+        "detection_ratio": "37/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -162843,16 +162931,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "jgqrzzxg.exe",
           "8c3c53e79f7a8215958e16db303254bf094373aeea0d9af51cc2567db2698249.macho",
           "Parallels"
         ],
         "type_description": "Mach-O",
         "tags": [
           "macho",
-          "multi-arch",
           "64bits",
-          "arm",
-          "self-signed"
+          "multi-arch",
+          "self-signed",
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -162865,7 +162954,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/8c3c53e79f7a8215958e16db303254bf094373aeea0d9af51cc2567db2698249"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -162922,36 +163011,37 @@ window.YARAFY_DATA = {
         "file_type": "macho",
         "signature": "OdysseyStealer",
         "tags": [
-          "ARM64",
+          "arm64",
           "Mach-O",
-          "macho",
+          "machO",
           "macOS",
           "Odyssey"
         ]
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
+        "positives": 33,
         "total_engines": 63,
-        "detection_ratio": "34/63",
+        "detection_ratio": "33/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 19,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 19
           }
         ],
         "names": [
+          "87k3ha8w.exe",
           "localfile.arm64",
           "193a0f4ae53b1d5f717a5dbf5ce30c01c7bca0ba2ba84a4e7751d0e0cec5b8e0.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
           "64bits",
           "arm",
-          "macho"
+          "macho",
+          "self-signed"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -162963,7 +163053,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/193a0f4ae53b1d5f717a5dbf5ce30c01c7bca0ba2ba84a4e7751d0e0cec5b8e0"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -163020,18 +163111,18 @@ window.YARAFY_DATA = {
         "file_type": "macho",
         "signature": "OdysseyStealer",
         "tags": [
-          "ARM64",
+          "arm64",
           "Mach-O",
-          "macho",
+          "machO",
           "macOS",
           "Odyssey"
         ]
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
+        "positives": 33,
         "total_engines": 63,
-        "detection_ratio": "34/63",
+        "detection_ratio": "33/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -163040,16 +163131,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "87k3ha8w.exe",
           "localfile.arm64",
           "193a0f4ae53b1d5f717a5dbf5ce30c01c7bca0ba2ba84a4e7751d0e0cec5b8e0.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
           "64bits",
           "arm",
-          "macho"
+          "macho",
+          "self-signed"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -163061,7 +163153,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/193a0f4ae53b1d5f717a5dbf5ce30c01c7bca0ba2ba84a4e7751d0e0cec5b8e0"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -163144,33 +163237,34 @@ window.YARAFY_DATA = {
         "signature": "OdysseyStealer",
         "tags": [
           "Mach-O",
-          "macho",
+          "machO",
           "macOS",
           "Odyssey"
         ]
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 60,
-        "detection_ratio": "34/60",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 19
+            "count": 19,
+            "value": "trojan"
           }
         ],
         "names": [
+          "7ldqc3.exe",
           "e346b2dff0e8fb57a42a328dbbd2417680018d165d7b744b746a2da47c177f5a.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "macho",
-          "arm",
           "64bits",
+          "macho",
+          "self-signed",
+          "arm",
           "multi-arch"
         ],
         "reputation": -11,
@@ -163183,7 +163277,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/e346b2dff0e8fb57a42a328dbbd2417680018d165d7b744b746a2da47c177f5a"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -163266,33 +163361,34 @@ window.YARAFY_DATA = {
         "signature": "OdysseyStealer",
         "tags": [
           "Mach-O",
-          "macho",
+          "machO",
           "macOS",
           "Odyssey"
         ]
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 60,
-        "detection_ratio": "34/60",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 19
+            "count": 19,
+            "value": "trojan"
           }
         ],
         "names": [
+          "7ldqc3.exe",
           "e346b2dff0e8fb57a42a328dbbd2417680018d165d7b744b746a2da47c177f5a.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "macho",
-          "arm",
           "64bits",
+          "macho",
+          "self-signed",
+          "arm",
           "multi-arch"
         ],
         "reputation": -11,
@@ -163305,7 +163401,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/e346b2dff0e8fb57a42a328dbbd2417680018d165d7b744b746a2da47c177f5a"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -163357,26 +163454,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 33,
+        "positives": 34,
         "total_engines": 63,
-        "detection_ratio": "33/63",
+        "detection_ratio": "34/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 18
+            "count": 19
           }
         ],
         "names": [
+          "bmsennoyi.exe",
+          "localfile.arm64",
           "e2da5394509a5d9f4c7cb207fcdea2495bc6a06eac7eeee0518fcb9d61164d74.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
+          "self-signed",
           "64bits",
           "macho",
-          "self-signed"
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -163389,7 +163488,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/e2da5394509a5d9f4c7cb207fcdea2495bc6a06eac7eeee0518fcb9d61164d74"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -163441,26 +163540,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 33,
+        "positives": 34,
         "total_engines": 63,
-        "detection_ratio": "33/63",
+        "detection_ratio": "34/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 18
+            "count": 19
           }
         ],
         "names": [
+          "bmsennoyi.exe",
+          "localfile.arm64",
           "e2da5394509a5d9f4c7cb207fcdea2495bc6a06eac7eeee0518fcb9d61164d74.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
+          "self-signed",
           "64bits",
           "macho",
-          "self-signed"
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -163473,7 +163574,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/e2da5394509a5d9f4c7cb207fcdea2495bc6a06eac7eeee0518fcb9d61164d74"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -163527,35 +163628,36 @@ window.YARAFY_DATA = {
         "tags": [
           "AmosStealer",
           "Mach-O",
-          "macho",
+          "machO",
           "macOS",
           "Odyssey"
         ]
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 30,
-        "total_engines": 54,
-        "detection_ratio": "30/54",
-        "suggested_threat_label": "trojan.amos/stealer",
+        "positives": 35,
+        "total_engines": 62,
+        "detection_ratio": "35/62",
+        "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 18
+            "count": 19
           }
         ],
         "names": [
+          "xklgdcs.exe",
           "3f3c6a171d32c6c340ffb19e0e9a5b94d38b74b05c4e1dd847044d052091aa0b.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
+          "arm",
           "self-signed",
+          "service-scan",
           "64bits",
           "macho",
-          "multi-arch",
-          "service-scan",
-          "arm"
+          "multi-arch"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -163567,7 +163669,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/3f3c6a171d32c6c340ffb19e0e9a5b94d38b74b05c4e1dd847044d052091aa0b"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -163621,35 +163724,36 @@ window.YARAFY_DATA = {
         "tags": [
           "AmosStealer",
           "Mach-O",
-          "macho",
+          "machO",
           "macOS",
           "Odyssey"
         ]
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 30,
-        "total_engines": 54,
-        "detection_ratio": "30/54",
-        "suggested_threat_label": "trojan.amos/stealer",
+        "positives": 35,
+        "total_engines": 62,
+        "detection_ratio": "35/62",
+        "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 18,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 19
           }
         ],
         "names": [
+          "xklgdcs.exe",
           "3f3c6a171d32c6c340ffb19e0e9a5b94d38b74b05c4e1dd847044d052091aa0b.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
+          "arm",
           "self-signed",
+          "service-scan",
           "64bits",
           "macho",
-          "multi-arch",
-          "service-scan",
-          "arm"
+          "multi-arch"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -163661,7 +163765,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/3f3c6a171d32c6c340ffb19e0e9a5b94d38b74b05c4e1dd847044d052091aa0b"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "Macho_Trojan_CloudSync_Generic",
@@ -166494,37 +166599,40 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 26,
-        "total_engines": 57,
-        "detection_ratio": "26/57",
+        "positives": 30,
+        "total_engines": 63,
+        "detection_ratio": "30/63",
         "suggested_threat_label": "trojan.cldsync/cloudsyncd",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 19
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "gxtlq7.exe",
           "18f071ee32fa5210aaca10ff5310e8747152e3f842d70631b5233eeb7c62da8d.macho",
           "cshelper"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "self-signed",
           "macho",
+          "self-signed",
+          "multi-arch",
           "arm",
           "64bits"
         ],
         "reputation": -1,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/CloudSyncD.DA!MTB",
+          "Kaspersky": "HEUR:Backdoor.OSX.Agent.bs",
           "Sophos": "OSX/CldSync-A",
           "ESET-NOD32": "OSX/Agent.IN trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/18f071ee32fa5210aaca10ff5310e8747152e3f842d70631b5233eeb7c62da8d"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "Macho_Trojan_CloudSync_1006YR",
@@ -169359,37 +169467,40 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 26,
-        "total_engines": 57,
-        "detection_ratio": "26/57",
+        "positives": 30,
+        "total_engines": 63,
+        "detection_ratio": "30/63",
         "suggested_threat_label": "trojan.cldsync/cloudsyncd",
         "popular_threat_category": [
           {
-            "count": 19,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 20
           }
         ],
         "names": [
+          "gxtlq7.exe",
           "18f071ee32fa5210aaca10ff5310e8747152e3f842d70631b5233eeb7c62da8d.macho",
           "cshelper"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "self-signed",
           "macho",
+          "self-signed",
+          "multi-arch",
           "arm",
           "64bits"
         ],
         "reputation": -1,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/CloudSyncD.DA!MTB",
+          "Kaspersky": "HEUR:Backdoor.OSX.Agent.bs",
           "Sophos": "OSX/CldSync-A",
           "ESET-NOD32": "OSX/Agent.IN trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/18f071ee32fa5210aaca10ff5310e8747152e3f842d70631b5233eeb7c62da8d"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Backdoor_CloudSyncD_Stage2",
@@ -169573,37 +169684,40 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 26,
-        "total_engines": 57,
-        "detection_ratio": "26/57",
+        "positives": 30,
+        "total_engines": 63,
+        "detection_ratio": "30/63",
         "suggested_threat_label": "trojan.cldsync/cloudsyncd",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 19
+            "count": 20
           }
         ],
         "names": [
+          "gxtlq7.exe",
           "18f071ee32fa5210aaca10ff5310e8747152e3f842d70631b5233eeb7c62da8d.macho",
           "cshelper"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "self-signed",
           "macho",
+          "self-signed",
+          "multi-arch",
           "arm",
           "64bits"
         ],
         "reputation": -1,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/CloudSyncD.DA!MTB",
+          "Kaspersky": "HEUR:Backdoor.OSX.Agent.bs",
           "Sophos": "OSX/CldSync-A",
           "ESET-NOD32": "OSX/Agent.IN trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/18f071ee32fa5210aaca10ff5310e8747152e3f842d70631b5233eeb7c62da8d"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "Macho_Trojan_CloudSync_Generic",
@@ -178646,33 +178760,34 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 30,
-        "total_engines": 63,
-        "detection_ratio": "30/63",
+        "positives": 29,
+        "total_engines": 62,
+        "detection_ratio": "29/62",
         "suggested_threat_label": "trojan.cldsync/cloudsyncd",
         "popular_threat_category": [
           {
-            "count": 20,
+            "count": 19,
             "value": "trojan"
           }
         ],
         "names": [
+          "5zxg4.exe",
           "8d13fb2cd4942e7757a3c409ff0efc9e299a1440d3953f8e2f3791c25879c9fd.macho",
           "app_installer"
         ],
         "type_description": "Mach-O",
         "tags": [
           "checks-vm",
-          "dropper",
-          "arm",
-          "self-delete",
-          "self-signed",
-          "macho",
-          "executes-dropped-file",
-          "password-dialog",
+          "64bits",
           "multi-arch",
+          "password-dialog",
+          "executes-dropped-file",
+          "self-delete",
+          "arm",
           "unsigned-exec",
-          "64bits"
+          "macho",
+          "self-signed",
+          "dropper"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -178683,7 +178798,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/8d13fb2cd4942e7757a3c409ff0efc9e299a1440d3953f8e2f3791c25879c9fd"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "Macho_Trojan_CloudSync_1006YR",
@@ -187728,33 +187844,34 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 30,
-        "total_engines": 63,
-        "detection_ratio": "30/63",
+        "positives": 29,
+        "total_engines": 62,
+        "detection_ratio": "29/62",
         "suggested_threat_label": "trojan.cldsync/cloudsyncd",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 20
+            "count": 19
           }
         ],
         "names": [
+          "5zxg4.exe",
           "8d13fb2cd4942e7757a3c409ff0efc9e299a1440d3953f8e2f3791c25879c9fd.macho",
           "app_installer"
         ],
         "type_description": "Mach-O",
         "tags": [
           "checks-vm",
-          "dropper",
-          "arm",
-          "self-delete",
-          "self-signed",
-          "macho",
-          "executes-dropped-file",
-          "password-dialog",
+          "64bits",
           "multi-arch",
+          "password-dialog",
+          "executes-dropped-file",
+          "self-delete",
+          "arm",
           "unsigned-exec",
-          "64bits"
+          "macho",
+          "self-signed",
+          "dropper"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -187765,7 +187882,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/8d13fb2cd4942e7757a3c409ff0efc9e299a1440d3953f8e2f3791c25879c9fd"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Dropper_CloudSyncD_2026",
@@ -188624,33 +188742,34 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 30,
-        "total_engines": 63,
-        "detection_ratio": "30/63",
+        "positives": 29,
+        "total_engines": 62,
+        "detection_ratio": "29/62",
         "suggested_threat_label": "trojan.cldsync/cloudsyncd",
         "popular_threat_category": [
           {
-            "count": 20,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 19
           }
         ],
         "names": [
+          "5zxg4.exe",
           "8d13fb2cd4942e7757a3c409ff0efc9e299a1440d3953f8e2f3791c25879c9fd.macho",
           "app_installer"
         ],
         "type_description": "Mach-O",
         "tags": [
           "checks-vm",
-          "dropper",
-          "arm",
-          "self-delete",
-          "self-signed",
-          "macho",
-          "executes-dropped-file",
-          "password-dialog",
+          "64bits",
           "multi-arch",
+          "password-dialog",
+          "executes-dropped-file",
+          "self-delete",
+          "arm",
           "unsigned-exec",
-          "64bits"
+          "macho",
+          "self-signed",
+          "dropper"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -188661,7 +188780,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/8d13fb2cd4942e7757a3c409ff0efc9e299a1440d3953f8e2f3791c25879c9fd"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Avenger_Stealer",
@@ -188770,33 +188890,34 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 30,
-        "total_engines": 63,
-        "detection_ratio": "30/63",
+        "positives": 29,
+        "total_engines": 62,
+        "detection_ratio": "29/62",
         "suggested_threat_label": "trojan.cldsync/cloudsyncd",
         "popular_threat_category": [
           {
-            "count": 20,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 19
           }
         ],
         "names": [
+          "5zxg4.exe",
           "8d13fb2cd4942e7757a3c409ff0efc9e299a1440d3953f8e2f3791c25879c9fd.macho",
           "app_installer"
         ],
         "type_description": "Mach-O",
         "tags": [
           "checks-vm",
-          "dropper",
-          "arm",
-          "self-delete",
-          "self-signed",
-          "macho",
-          "executes-dropped-file",
-          "password-dialog",
+          "64bits",
           "multi-arch",
+          "password-dialog",
+          "executes-dropped-file",
+          "self-delete",
+          "arm",
           "unsigned-exec",
-          "64bits"
+          "macho",
+          "self-signed",
+          "dropper"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -188807,7 +188928,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/8d13fb2cd4942e7757a3c409ff0efc9e299a1440d3953f8e2f3791c25879c9fd"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "Macho_Trojan_CloudSync_Generic",
@@ -191941,11 +192063,12 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.cloudsyncd/cldsync",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 20
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "u05he.exe",
           "fae2c9a36c491f72d483163c1c65c795516c403619c064e2dd1fc20880040db1.macho",
           "cshelper"
         ],
@@ -191966,7 +192089,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/fae2c9a36c491f72d483163c1c65c795516c403619c064e2dd1fc20880040db1"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "Macho_Trojan_CloudSync_1006YR",
@@ -195107,6 +195231,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "u05he.exe",
           "fae2c9a36c491f72d483163c1c65c795516c403619c064e2dd1fc20880040db1.macho",
           "cshelper"
         ],
@@ -195127,7 +195252,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/fae2c9a36c491f72d483163c1c65c795516c403619c064e2dd1fc20880040db1"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Backdoor_CloudSyncD_Stage2",
@@ -195317,11 +195443,12 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.cloudsyncd/cldsync",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 20
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "u05he.exe",
           "fae2c9a36c491f72d483163c1c65c795516c403619c064e2dd1fc20880040db1.macho",
           "cshelper"
         ],
@@ -195342,7 +195469,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/fae2c9a36c491f72d483163c1c65c795516c403619c064e2dd1fc20880040db1"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "Macho_Trojan_CloudSync_Generic",
@@ -205476,6 +205604,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "5c733pfz.exe",
           "d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647.macho",
           "app_installer"
         ],
@@ -205502,7 +205631,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "Macho_Trojan_CloudSync_1006YR",
@@ -215633,11 +215763,12 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.cloudsyncd/cldsync",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 20
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "5c733pfz.exe",
           "d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647.macho",
           "app_installer"
         ],
@@ -215664,7 +215795,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Dropper_CloudSyncD_2026",
@@ -216534,6 +216666,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "5c733pfz.exe",
           "d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647.macho",
           "app_installer"
         ],
@@ -216560,7 +216693,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Avenger_Stealer",
@@ -216680,6 +216814,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "5c733pfz.exe",
           "d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647.macho",
           "app_installer"
         ],
@@ -216706,7 +216841,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/d6dc0ffc4f4a62128c8d894d6883e76e9206febd9f0c7cbb48272350ba784647"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -216769,17 +216905,18 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "2s8h6gv0.exe",
           "localfile.arm64",
           "a29f3acaba38b98444cbbb0ef678764e8cabacff497267e1f7ed13dcfd923295.macho",
           "Application_arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
+          "64bits",
+          "self-signed",
           "macho",
           "signed",
-          "64bits",
-          "arm",
-          "self-signed"
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -216791,7 +216928,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/a29f3acaba38b98444cbbb0ef678764e8cabacff497267e1f7ed13dcfd923295"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -216849,22 +216987,23 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 20
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "2s8h6gv0.exe",
           "localfile.arm64",
           "a29f3acaba38b98444cbbb0ef678764e8cabacff497267e1f7ed13dcfd923295.macho",
           "Application_arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
+          "64bits",
+          "self-signed",
           "macho",
           "signed",
-          "64bits",
-          "arm",
-          "self-signed"
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -216876,7 +217015,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/a29f3acaba38b98444cbbb0ef678764e8cabacff497267e1f7ed13dcfd923295"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -216943,11 +217083,12 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 20
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "5v6p6d.exe",
           "6d4048ca384080913195b32bddecdf36e2b5f8160510ae3abc84246dfc135618.macho",
           "Application"
         ],
@@ -216975,7 +217116,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/6d4048ca384080913195b32bddecdf36e2b5f8160510ae3abc84246dfc135618"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -217042,11 +217184,12 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 20
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "5v6p6d.exe",
           "6d4048ca384080913195b32bddecdf36e2b5f8160510ae3abc84246dfc135618.macho",
           "Application"
         ],
@@ -217074,7 +217217,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/6d4048ca384080913195b32bddecdf36e2b5f8160510ae3abc84246dfc135618"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -217127,25 +217271,27 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 32,
-        "total_engines": 63,
-        "detection_ratio": "32/63",
-        "suggested_threat_label": "trojan.stealer/amos",
+        "total_engines": 61,
+        "detection_ratio": "32/61",
+        "suggested_threat_label": "trojan.amos/stealer",
         "popular_threat_category": [
           {
-            "count": 18,
+            "count": 20,
             "value": "trojan"
           }
         ],
         "names": [
+          "v7x5njakz.exe",
+          "localfile.arm64",
           "ec8cb583aae3ee96f46411400cd096b072e1434c3d49d941a63c793ccced2f8d.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
-          "macho",
+          "self-signed",
           "64bits",
-          "self-signed"
+          "arm",
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -217157,7 +217303,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/ec8cb583aae3ee96f46411400cd096b072e1434c3d49d941a63c793ccced2f8d"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -217210,25 +217357,27 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 32,
-        "total_engines": 63,
-        "detection_ratio": "32/63",
-        "suggested_threat_label": "trojan.stealer/amos",
+        "total_engines": 61,
+        "detection_ratio": "32/61",
+        "suggested_threat_label": "trojan.amos/stealer",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 18
+            "count": 20
           }
         ],
         "names": [
+          "v7x5njakz.exe",
+          "localfile.arm64",
           "ec8cb583aae3ee96f46411400cd096b072e1434c3d49d941a63c793ccced2f8d.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
-          "macho",
+          "self-signed",
           "64bits",
-          "self-signed"
+          "arm",
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -217240,7 +217389,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/ec8cb583aae3ee96f46411400cd096b072e1434c3d49d941a63c793ccced2f8d"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -217301,40 +217451,40 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 36,
-        "total_engines": 62,
-        "detection_ratio": "36/62",
+        "positives": 33,
+        "total_engines": 59,
+        "detection_ratio": "33/59",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 20,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 17
           }
         ],
         "names": [
+          "unxnpqms.exe",
           "72c724f7d237350d3c9665398c46c6598e698e00db62bd7f1359d2cb3dfba0b2.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "macho",
-          "64bits",
+          "multi-arch",
           "arm",
+          "self-signed",
+          "64bits",
           "service-scan",
-          "multi-arch"
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+          "Sophos": "OSX/InfoStl-FX"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/72c724f7d237350d3c9665398c46c6598e698e00db62bd7f1359d2cb3dfba0b2"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -217395,40 +217545,40 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 36,
-        "total_engines": 62,
-        "detection_ratio": "36/62",
+        "positives": 33,
+        "total_engines": 59,
+        "detection_ratio": "33/59",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 20,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 17
           }
         ],
         "names": [
+          "unxnpqms.exe",
           "72c724f7d237350d3c9665398c46c6598e698e00db62bd7f1359d2cb3dfba0b2.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "macho",
-          "64bits",
+          "multi-arch",
           "arm",
+          "self-signed",
+          "64bits",
           "service-scan",
-          "multi-arch"
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+          "Sophos": "OSX/InfoStl-FX"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/72c724f7d237350d3c9665398c46c6598e698e00db62bd7f1359d2cb3dfba0b2"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -217480,37 +217630,41 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 31,
-        "total_engines": 60,
-        "detection_ratio": "31/60",
+        "positives": 33,
+        "total_engines": 62,
+        "detection_ratio": "33/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 17,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 19
           }
         ],
         "names": [
+          "hz6dmhihd.exe",
+          "localfile.arm64",
           "49c0e7a3270ec6d5a46e4395b5b2689bd19e1739b919ca47cb1e8961f100d806.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
           "self-signed",
-          "macho",
+          "arm",
           "64bits",
-          "arm"
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
           "Sophos": "OSX/InfoStl-FX",
           "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/49c0e7a3270ec6d5a46e4395b5b2689bd19e1739b919ca47cb1e8961f100d806"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -217562,37 +217716,41 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 31,
-        "total_engines": 60,
-        "detection_ratio": "31/60",
+        "positives": 33,
+        "total_engines": 62,
+        "detection_ratio": "33/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 17,
+            "count": 19,
             "value": "trojan"
           }
         ],
         "names": [
+          "hz6dmhihd.exe",
+          "localfile.arm64",
           "49c0e7a3270ec6d5a46e4395b5b2689bd19e1739b919ca47cb1e8961f100d806.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
           "self-signed",
-          "macho",
+          "arm",
           "64bits",
-          "arm"
+          "macho"
         ],
         "reputation": -11,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
           "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
           "Sophos": "OSX/InfoStl-FX",
           "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/49c0e7a3270ec6d5a46e4395b5b2689bd19e1739b919ca47cb1e8961f100d806"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -217653,27 +217811,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 37,
-        "total_engines": 62,
-        "detection_ratio": "37/62",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 20
+            "count": 19
           }
         ],
         "names": [
+          "kdi3a5.exe",
           "22e9942876e2edf957420c321ac1cae4f1d204106bece9a8c422d06be281af76.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "arm",
-          "self-signed",
           "macho",
-          "64bits"
+          "multi-arch",
+          "self-signed",
+          "64bits",
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -217685,7 +217844,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/22e9942876e2edf957420c321ac1cae4f1d204106bece9a8c422d06be281af76"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -217746,27 +217906,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 37,
-        "total_engines": 62,
-        "detection_ratio": "37/62",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
             "value": "trojan",
-            "count": 20
+            "count": 19
           }
         ],
         "names": [
+          "kdi3a5.exe",
           "22e9942876e2edf957420c321ac1cae4f1d204106bece9a8c422d06be281af76.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "arm",
-          "self-signed",
           "macho",
-          "64bits"
+          "multi-arch",
+          "self-signed",
+          "64bits",
+          "arm"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -217778,7 +217939,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/22e9942876e2edf957420c321ac1cae4f1d204106bece9a8c422d06be281af76"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -217851,11 +218013,13 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 17,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 17
           }
         ],
         "names": [
+          "yhkvjtrm.exe",
+          "localfile.arm64",
           "d2ed28dfb5a1c2881aebbcfb7699b8627ac3d0b13a64c02b80ba77b46a2039fe.macho",
           "localfile~.arm64"
         ],
@@ -217875,7 +218039,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/d2ed28dfb5a1c2881aebbcfb7699b8627ac3d0b13a64c02b80ba77b46a2039fe"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -217948,11 +218113,13 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 17,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 17
           }
         ],
         "names": [
+          "yhkvjtrm.exe",
+          "localfile.arm64",
           "d2ed28dfb5a1c2881aebbcfb7699b8627ac3d0b13a64c02b80ba77b46a2039fe.macho",
           "localfile~.arm64"
         ],
@@ -217972,7 +218139,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/d2ed28dfb5a1c2881aebbcfb7699b8627ac3d0b13a64c02b80ba77b46a2039fe"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -218024,9 +218192,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
+        "positives": 36,
         "total_engines": 62,
-        "detection_ratio": "35/62",
+        "detection_ratio": "36/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -218035,6 +218203,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "6sz3p38.exe",
           "localfile.arm64",
           "ad4e4eebc4f98ebcaee63febb78380de87fa70a0644ce573442e1454a033dc38.macho",
           "localfile~.arm64",
@@ -218042,10 +218211,10 @@ window.YARAFY_DATA = {
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
           "macho",
-          "self-signed",
-          "64bits"
+          "arm",
+          "64bits",
+          "self-signed"
         ],
         "reputation": -11,
         "key_engine_detections": {
@@ -218057,7 +218226,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/ad4e4eebc4f98ebcaee63febb78380de87fa70a0644ce573442e1454a033dc38"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -218109,9 +218279,755 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
+        "positives": 36,
         "total_engines": 62,
-        "detection_ratio": "35/62",
+        "detection_ratio": "36/62",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 21
+          }
+        ],
+        "names": [
+          "6sz3p38.exe",
+          "localfile.arm64",
+          "ad4e4eebc4f98ebcaee63febb78380de87fa70a0644ce573442e1454a033dc38.macho",
+          "localfile~.arm64",
+          "bnlxm8dn.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "arm",
+          "64bits",
+          "self-signed"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Suspicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/ad4e4eebc4f98ebcaee63febb78380de87fa70a0644ce573442e1454a033dc38"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985",
+      "sample_md5": "1aba32f1d68c2bac2af3176f2b3e4cce",
+      "sample_name": "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:26:48",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "5mjmia.exe",
+          "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "self-signed",
+          "64bits",
+          "arm",
+          "multi-arch",
+          "service-scan"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985",
+      "sample_md5": "1aba32f1d68c2bac2af3176f2b3e4cce",
+      "sample_name": "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:26:48",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "5mjmia.exe",
+          "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "self-signed",
+          "64bits",
+          "arm",
+          "multi-arch",
+          "service-scan"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9",
+      "sample_md5": "ad73c7ffe8e02cf580e39476dee1c1b3",
+      "sample_name": "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:25:37",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 35,
+        "total_engines": 63,
+        "detection_ratio": "35/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "1tcpt6q7.exe",
+          "localfile.arm64",
+          "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "self-signed",
+          "macho",
+          "arm"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Suspicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x31c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9",
+      "sample_md5": "ad73c7ffe8e02cf580e39476dee1c1b3",
+      "sample_name": "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9.macho",
+      "sample_size_bytes": 259296,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:25:37",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "arm64",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 35,
+        "total_engines": 63,
+        "detection_ratio": "35/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "1tcpt6q7.exe",
+          "localfile.arm64",
+          "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9.macho",
+          "localfile~.arm64"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "64bits",
+          "self-signed",
+          "macho",
+          "arm"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Suspicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d",
+      "sample_md5": "f77e6e94cc07b1e2537908f51667eae2",
+      "sample_name": "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:25:22",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "nptdy0.exe",
+          "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "self-signed",
+          "multi-arch",
+          "arm",
+          "64bits"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431c4",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d",
+      "sample_md5": "f77e6e94cc07b1e2537908f51667eae2",
+      "sample_name": "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:25:22",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "AmosStealer",
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "count": 20,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "nptdy0.exe",
+          "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "self-signed",
+          "multi-arch",
+          "arm",
+          "64bits"
+        ],
+        "reputation": -11,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91",
+      "sample_md5": "d8ba368e60477651ffb04e8e4f93509b",
+      "sample_name": "a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:05:24",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 21
+          }
+        ],
+        "names": [
+          "D8BA368E60477651FFB04E8E4F93509B",
+          "fqtndmtzrn.exe",
+          "onrxnkkvzd.exe",
+          "bmctmkseax.exe",
+          "nezuktngkw.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "service-scan",
+          "arm",
+          "self-signed",
+          "multi-arch"
+        ],
+        "reputation": -70,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-FX",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x3c145",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x7d0d1",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x3c579",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d4b3",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x431e8",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91",
+      "sample_md5": "d8ba368e60477651ffb04e8e4f93509b",
+      "sample_name": "a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91.macho",
+      "sample_size_bytes": 521440,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-02-11 22:05:24",
+        "file_type": "macho",
+        "signature": "AmosStealer",
+        "tags": [
+          "91-92-242-30",
+          "AmosStealer",
+          "machO",
+          "OpenClaw-Atomic-Stealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 38,
+        "total_engines": 63,
+        "detection_ratio": "38/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -218120,639 +219036,6 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
-          "localfile.arm64",
-          "ad4e4eebc4f98ebcaee63febb78380de87fa70a0644ce573442e1454a033dc38.macho",
-          "localfile~.arm64",
-          "bnlxm8dn.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "macho",
-          "self-signed",
-          "64bits"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/ad4e4eebc4f98ebcaee63febb78380de87fa70a0644ce573442e1454a033dc38"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985",
-      "sample_md5": "1aba32f1d68c2bac2af3176f2b3e4cce",
-      "sample_name": "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:26:48",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 37,
-        "total_engines": 63,
-        "detection_ratio": "37/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 20,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "macho",
-          "service-scan",
-          "64bits",
-          "self-signed",
-          "multi-arch",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985",
-      "sample_md5": "1aba32f1d68c2bac2af3176f2b3e4cce",
-      "sample_name": "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:26:48",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 37,
-        "total_engines": 63,
-        "detection_ratio": "37/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 20
-          }
-        ],
-        "names": [
-          "4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "macho",
-          "service-scan",
-          "64bits",
-          "self-signed",
-          "multi-arch",
-          "arm"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/4a89c956136e2139db310ebdb59eb46794ca5b83a49a1e7792fc8da3b7fe3985"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9",
-      "sample_md5": "ad73c7ffe8e02cf580e39476dee1c1b3",
-      "sample_name": "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:25:37",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 33,
-        "total_engines": 62,
-        "detection_ratio": "33/62",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 18,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "macho",
-          "64bits",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x31c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9",
-      "sample_md5": "ad73c7ffe8e02cf580e39476dee1c1b3",
-      "sample_name": "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9.macho",
-      "sample_size_bytes": 259296,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:25:37",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "arm64",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 33,
-        "total_engines": 62,
-        "detection_ratio": "33/62",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 18
-          }
-        ],
-        "names": [
-          "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9.macho",
-          "localfile~.arm64"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "macho",
-          "64bits",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d",
-      "sample_md5": "f77e6e94cc07b1e2537908f51667eae2",
-      "sample_name": "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:25:22",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 30,
-        "total_engines": 59,
-        "detection_ratio": "30/59",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 17,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "arm",
-          "multi-arch",
-          "macho",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431c4",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d",
-      "sample_md5": "f77e6e94cc07b1e2537908f51667eae2",
-      "sample_name": "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:25:22",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "AmosStealer",
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 30,
-        "total_engines": 59,
-        "detection_ratio": "30/59",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 17,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "64bits",
-          "arm",
-          "multi-arch",
-          "macho",
-          "self-signed"
-        ],
-        "reputation": -11,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91",
-      "sample_md5": "d8ba368e60477651ffb04e8e4f93509b",
-      "sample_name": "a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:05:24",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 21
-          }
-        ],
-        "names": [
           "D8BA368E60477651FFB04E8E4F93509B",
           "fqtndmtzrn.exe",
           "onrxnkkvzd.exe",
@@ -218762,11 +219045,11 @@ window.YARAFY_DATA = {
         "type_description": "Mach-O",
         "tags": [
           "macho",
-          "service-scan",
-          "self-signed",
-          "multi-arch",
           "64bits",
-          "arm"
+          "service-scan",
+          "arm",
+          "self-signed",
+          "multi-arch"
         ],
         "reputation": -70,
         "key_engine_detections": {
@@ -218778,103 +219061,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x3c145",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x7d0d1",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x3c579",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d4b3",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x431e8",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 ac 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91",
-      "sample_md5": "d8ba368e60477651ffb04e8e4f93509b",
-      "sample_name": "a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91.macho",
-      "sample_size_bytes": 521440,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-02-11 22:05:24",
-        "file_type": "macho",
-        "signature": "AmosStealer",
-        "tags": [
-          "91-92-242-30",
-          "AmosStealer",
-          "machO",
-          "OpenClaw-Atomic-Stealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 38,
-        "total_engines": 63,
-        "detection_ratio": "38/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 21
-          }
-        ],
-        "names": [
-          "D8BA368E60477651FFB04E8E4F93509B",
-          "fqtndmtzrn.exe",
-          "onrxnkkvzd.exe",
-          "bmctmkseax.exe",
-          "nezuktngkw.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "macho",
-          "service-scan",
-          "self-signed",
-          "multi-arch",
-          "64bits",
-          "arm"
-        ],
-        "reputation": -70,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AMOS.HAD!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-FX",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/a0e66f3067e4aaf5b83e45b7845cc43b2fc96032a4398cab7cc9d11f4f962e91"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "MALW_macOS_MacSync_Stealer_Universal",
@@ -219249,9 +219437,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 29,
+        "positives": 31,
         "total_engines": 63,
-        "detection_ratio": "29/63",
+        "detection_ratio": "31/63",
         "suggested_threat_label": "trojan.coins/infostl",
         "popular_threat_category": [
           {
@@ -219259,32 +219447,35 @@ window.YARAFY_DATA = {
             "value": "trojan"
           },
           {
-            "count": 2,
+            "count": 3,
             "value": "downloader"
           }
         ],
         "names": [
+          "k6xjd6.exe",
           "localfile.arm64",
           "c9a1617e4c75002c1709991c2df9e005054352f325099c9be4e027f59be62075.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "macho",
           "64bits",
-          "arm"
+          "arm",
+          "macho",
+          "self-signed",
+          "malware"
         ],
         "reputation": 0,
         "key_engine_detections": {
           "Microsoft": "Trojan:MacOS/Multiverze!rfn",
+          "Kaspersky": "HEUR:Trojan-Downloader.OSX.Coins.n",
           "Sophos": "OSX/InfoStl-HO",
           "ESET-NOD32": "OSX/PSW.Agent.IC trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/c9a1617e4c75002c1709991c2df9e005054352f325099c9be4e027f59be62075"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "MALW_macOS_MacSync_Stealer_Universal",
@@ -219729,6 +219920,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "rjjf4o15b.exe",
           "localfile.x64",
           "26bbb2e05971221ddd26ebdd48c577c54364512ec474131e7fd999ef06aeb4fd.macho",
           "localfile~.x64"
@@ -219751,7 +219943,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/26bbb2e05971221ddd26ebdd48c577c54364512ec474131e7fd999ef06aeb4fd"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "MALW_macOS_MacSync_Stealer_Universal",
@@ -220526,15 +220718,16 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.coins/infostl",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 22
+            "count": 22,
+            "value": "trojan"
           },
           {
-            "value": "downloader",
-            "count": 3
+            "count": 3,
+            "value": "downloader"
           }
         ],
         "names": [
+          "rrpr7xen.exe",
           "bb93605d48eb53cdd05c9c374939bb9733662bf2198c6c85b4e9659aa34e2523.macho",
           "Launcher"
         ],
@@ -220557,7 +220750,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/bb93605d48eb53cdd05c9c374939bb9733662bf2198c6c85b4e9659aa34e2523"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Foxveil_AMOS_Stage4_Generic",
@@ -220968,26 +221161,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 31,
-        "total_engines": 63,
-        "detection_ratio": "31/63",
+        "positives": 33,
+        "total_engines": 62,
+        "detection_ratio": "33/62",
         "suggested_threat_label": "trojan.stealer/infostl",
         "popular_threat_category": [
           {
-            "count": 18,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 20
           }
         ],
         "names": [
+          "440zyrd7.exe",
+          "localfile.arm64",
           "3f3fde29afb52716eca81b05f99f10fc8a4abc054d543038ccc3ec35b44c79d5.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
           "arm",
-          "macho",
-          "self-signed"
+          "64bits",
+          "self-signed",
+          "macho"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -220999,7 +221194,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/3f3fde29afb52716eca81b05f99f10fc8a4abc054d543038ccc3ec35b44c79d5"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -221065,26 +221261,28 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 31,
-        "total_engines": 63,
-        "detection_ratio": "31/63",
+        "positives": 33,
+        "total_engines": 62,
+        "detection_ratio": "33/62",
         "suggested_threat_label": "trojan.stealer/infostl",
         "popular_threat_category": [
           {
-            "count": 18,
+            "count": 20,
             "value": "trojan"
           }
         ],
         "names": [
+          "440zyrd7.exe",
+          "localfile.arm64",
           "3f3fde29afb52716eca81b05f99f10fc8a4abc054d543038ccc3ec35b44c79d5.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "64bits",
           "arm",
-          "macho",
-          "self-signed"
+          "64bits",
+          "self-signed",
+          "macho"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -221096,7 +221294,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/3f3fde29afb52716eca81b05f99f10fc8a4abc054d543038ccc3ec35b44c79d5"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -221186,10 +221385,10 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
+        "positives": 36,
         "total_engines": 63,
-        "detection_ratio": "35/63",
-        "suggested_threat_label": "trojan.stealer/infostl",
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/atomic",
         "popular_threat_category": [
           {
             "count": 20,
@@ -221197,16 +221396,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "x2q746v8.exe",
           "c923ecf98992b79ca7129199b050242be73184f5f8b0159eaf6fab9ef854a53f.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
           "64bits",
-          "service-scan",
-          "arm",
           "multi-arch",
           "macho",
+          "service-scan",
+          "arm",
           "self-signed"
         ],
         "reputation": 0,
@@ -221219,7 +221419,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/c923ecf98992b79ca7129199b050242be73184f5f8b0159eaf6fab9ef854a53f"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -221309,10 +221510,10 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 35,
+        "positives": 36,
         "total_engines": 63,
-        "detection_ratio": "35/63",
-        "suggested_threat_label": "trojan.stealer/infostl",
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/atomic",
         "popular_threat_category": [
           {
             "value": "trojan",
@@ -221320,16 +221521,17 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "x2q746v8.exe",
           "c923ecf98992b79ca7129199b050242be73184f5f8b0159eaf6fab9ef854a53f.macho",
           "Application"
         ],
         "type_description": "Mach-O",
         "tags": [
           "64bits",
-          "service-scan",
-          "arm",
           "multi-arch",
           "macho",
+          "service-scan",
+          "arm",
           "self-signed"
         ],
         "reputation": 0,
@@ -221342,7 +221544,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/c923ecf98992b79ca7129199b050242be73184f5f8b0159eaf6fab9ef854a53f"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -221408,9 +221611,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 32,
-        "total_engines": 62,
-        "detection_ratio": "32/62",
+        "positives": 30,
+        "total_engines": 60,
+        "detection_ratio": "30/60",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -221419,21 +221622,22 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "2h7ln.exe",
           "0b3123d9b97268709f34c4857d0aef6dd645651a2b38836bf910c3f13e0c8b79.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "64bits",
-          "arm",
-          "macho",
           "checks-cpu-name",
-          "password-dialog",
+          "checks-vm",
+          "arm",
           "browser-creds",
+          "self-signed",
+          "password-dialog",
+          "64bits",
+          "macho",
           "crypto-wallets",
-          "os-credentials",
-          "checks-vm"
+          "os-credentials"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -221445,7 +221649,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/0b3123d9b97268709f34c4857d0aef6dd645651a2b38836bf910c3f13e0c8b79"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -221511,9 +221716,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 32,
-        "total_engines": 62,
-        "detection_ratio": "32/62",
+        "positives": 30,
+        "total_engines": 60,
+        "detection_ratio": "30/60",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -221522,21 +221727,22 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "2h7ln.exe",
           "0b3123d9b97268709f34c4857d0aef6dd645651a2b38836bf910c3f13e0c8b79.macho",
           "localfile~.arm64"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "64bits",
-          "arm",
-          "macho",
           "checks-cpu-name",
-          "password-dialog",
+          "checks-vm",
+          "arm",
           "browser-creds",
+          "self-signed",
+          "password-dialog",
+          "64bits",
+          "macho",
           "crypto-wallets",
-          "os-credentials",
-          "checks-vm"
+          "os-credentials"
         ],
         "reputation": -1,
         "key_engine_detections": {
@@ -221548,7 +221754,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/0b3123d9b97268709f34c4857d0aef6dd645651a2b38836bf910c3f13e0c8b79"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -221649,6 +221856,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "dreds8ms4.exe",
           "b8fe2867ec4c8a95dc84d94c18d718249e1bc01bd6a029b1fdd251b381f19e02.macho",
           "Application"
         ],
@@ -221670,7 +221878,8 @@ window.YARAFY_DATA = {
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/b8fe2867ec4c8a95dc84d94c18d718249e1bc01bd6a029b1fdd251b381f19e02"
       },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -221763,6 +221972,1671 @@ window.YARAFY_DATA = {
         "positives": 33,
         "total_engines": 63,
         "detection_ratio": "33/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 18
+          }
+        ],
+        "names": [
+          "dreds8ms4.exe",
+          "b8fe2867ec4c8a95dc84d94c18d718249e1bc01bd6a029b1fdd251b381f19e02.macho",
+          "Application"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "multi-arch",
+          "arm",
+          "64bits",
+          "self-signed"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GN",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/b8fe2867ec4c8a95dc84d94c18d718249e1bc01bd6a029b1fdd251b381f19e02"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x458af",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x458cc",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x459a9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x9180b",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x91828",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x9183b",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x458c1",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x9181d",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x45f27",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x91d67",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d650",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b",
+      "sample_md5": "fb79f80da24f42b5a7d1a6a216741310",
+      "sample_name": "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b.macho",
+      "sample_size_bytes": 606608,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:27:11",
+        "file_type": "macho",
+        "signature": "OdysseyStealer",
+        "tags": [
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "9yucg.exe",
+          "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b.macho",
+          "Application",
+          "dhp7b.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "multi-arch",
+          "arm",
+          "self-signed"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/Amos.FF!MSR",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GN",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x458af",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x458cc",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x459a9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x9180b",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x91828",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x9183b",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x458c1",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x9181d",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x45f27",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x91d67",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x7d650",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b",
+      "sample_md5": "fb79f80da24f42b5a7d1a6a216741310",
+      "sample_name": "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b.macho",
+      "sample_size_bytes": 606608,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-07 17:27:11",
+        "file_type": "macho",
+        "signature": "OdysseyStealer",
+        "tags": [
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 36,
+        "total_engines": 63,
+        "detection_ratio": "36/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 20
+          }
+        ],
+        "names": [
+          "9yucg.exe",
+          "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b.macho",
+          "Application",
+          "dhp7b.exe"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "64bits",
+          "multi-arch",
+          "arm",
+          "self-signed"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/Amos.FF!MSR",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GN",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x5b5cf",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b5ec",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b664",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe49e",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe4bb",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe4ce",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b5e1",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xbe4b0",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x5bc2d",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xbea45",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xa746c",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0",
+      "sample_md5": "0eff2d411a6cf0c9d2b576cca4707419",
+      "sample_name": "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0.macho",
+      "sample_size_bytes": 790128,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-06 19:46:13",
+        "file_type": "macho",
+        "signature": "OdysseyStealer",
+        "tags": [
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey",
+          "OdysseyStealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
+        "popular_threat_category": [
+          {
+            "count": 19,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "hwrna.exe",
+          "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0.macho",
+          "iCollections"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "checks-cpu-name",
+          "password-dialog",
+          "os-credentials",
+          "macho",
+          "64bits",
+          "multi-arch",
+          "checks-vm",
+          "browser-creds",
+          "crypto-wallets",
+          "self-signed"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Suspicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x5b5cf",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b5ec",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b664",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe49e",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe4bb",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xbe4ce",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5b5e1",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xbe4b0",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x5bc2d",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xbea45",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xa746c",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        }
+      ],
+      "sample_sha256": "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0",
+      "sample_md5": "0eff2d411a6cf0c9d2b576cca4707419",
+      "sample_name": "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0.macho",
+      "sample_size_bytes": 790128,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-06 19:46:13",
+        "file_type": "macho",
+        "signature": "OdysseyStealer",
+        "tags": [
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey",
+          "OdysseyStealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 34,
+        "total_engines": 63,
+        "detection_ratio": "34/63",
+        "suggested_threat_label": "trojan.stealer/amosstealer",
+        "popular_threat_category": [
+          {
+            "count": 19,
+            "value": "trojan"
+          }
+        ],
+        "names": [
+          "hwrna.exe",
+          "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0.macho",
+          "iCollections"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "arm",
+          "checks-cpu-name",
+          "password-dialog",
+          "os-credentials",
+          "macho",
+          "64bits",
+          "multi-arch",
+          "checks-vm",
+          "browser-creds",
+          "crypto-wallets",
+          "self-signed"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Suspicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
+      "platform": "macos",
+      "namespace": "macos_stealers_Generic_stealers_yar",
+      "tags": [],
+      "meta": {
+        "Author": "Chandra Kant Bauri",
+        "description": "Atomic macOS Stealer (AMOS)",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos"
+      },
+      "matched_strings": [
+        {
+          "offset": "0x54ffa",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55017",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5508f",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadec9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadee6",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadef9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5500c",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xadedb",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x55632",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xae44a",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x99418",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        },
+        {
+          "offset": "0x5b7ac",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9948c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99e80",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99f14",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99fa8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a034",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a0c8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a15c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a1e8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a27c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a310",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a39c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a430",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a4c4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a558",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a5ec",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a678",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a70c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a798",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a82c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a8b8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a94c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a9d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aa6c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab00",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab8c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ac20",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9acb4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ad40",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9add4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ae68",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aef4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9af88",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b01c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b0a8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b13c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b1d0",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b264",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b2f8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b38c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b420",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b4b4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b54c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b608",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x9b6d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x5b7b4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99494",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99e88",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99f1c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99fb0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a03c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a0d0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a164",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a1f0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a284",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a318",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a3a4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a438",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a4cc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a560",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a5f4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a680",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a714",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a7a0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a834",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a8c0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a954",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a9e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9aa74",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ab08",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ab94",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ac28",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9acbc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ad48",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9addc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ae70",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9aefc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9af90",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b024",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9b0b0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b144",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b1d8",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b26c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b300",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b394",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b428",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b4bc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b554",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b610",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        },
+        {
+          "offset": "0x9b6e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        }
+      ],
+      "sample_sha256": "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a",
+      "sample_md5": "d1209dabafcd496ba005a6d34d02a26e",
+      "sample_name": "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a.macho",
+      "sample_size_bytes": 723072,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-06 19:46:06",
+        "file_type": "macho",
+        "signature": "OdysseyStealer",
+        "tags": [
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey",
+          "OdysseyStealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 35,
+        "total_engines": 63,
+        "detection_ratio": "35/63",
+        "suggested_threat_label": "trojan.stealer/amos",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 18
+          }
+        ],
+        "names": [
+          "xkf0joz.exe",
+          "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a.macho",
+          "WidgetFlow"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "password-dialog",
+          "self-signed",
+          "arm",
+          "self-delete",
+          "checks-cpu-name",
+          "multi-arch",
+          "64bits"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
+          "SentinelOne": "Static AI - Malicious Mach-O",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
+          "Sophos": "OSX/InfoStl-GW",
+          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a"
+      },
+      "detected_at": "2026-12-11T08:12:58.832622+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Stealer_AMOS_Generic",
+      "platform": "macos",
+      "namespace": "macos_stealers_amos_yar",
+      "tags": [],
+      "meta": {
+        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
+        "date": "2026-08-20",
+        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
+        "malware_family": "Atomic Stealer / AMOS",
+        "os": "macos",
+        "silent": 1
+      },
+      "matched_strings": [
+        {
+          "offset": "0x54ffa",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x55017",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5508f",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadec9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadee6",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0xadef9",
+          "identifier": "$sym_1",
+          "data_preview": "build_info_t"
+        },
+        {
+          "offset": "0x5500c",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0xadedb",
+          "identifier": "$sym_2",
+          "data_preview": "serialized_build_info_t"
+        },
+        {
+          "offset": "0x55632",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0xae44a",
+          "identifier": "$sym_3",
+          "data_preview": "_g_serialized_build_info"
+        },
+        {
+          "offset": "0x99418",
+          "identifier": "$op_arm64_dec",
+          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
+        },
+        {
+          "offset": "0x5b7ac",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9948c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99e80",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99f14",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x99fa8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a034",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a0c8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a15c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a1e8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a27c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a310",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a39c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a430",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a4c4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a558",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a5ec",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a678",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a70c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a798",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a82c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a8b8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a94c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9a9d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aa6c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab00",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ab8c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ac20",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9acb4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ad40",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9add4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9ae68",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9aef4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9af88",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b01c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b0a8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b13c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b1d0",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b264",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b2f8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b38c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b420",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b4b4",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b54c",
+          "identifier": "$op_key_load_1",
+          "data_preview": "48 64 8b 52 e8 73 be 72"
+        },
+        {
+          "offset": "0x9b608",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x9b6d8",
+          "identifier": "$op_key_load_1",
+          "data_preview": "4b 64 8b 52 eb 73 be 72"
+        },
+        {
+          "offset": "0x5b7b4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99494",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x99e88",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99f1c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x99fb0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a03c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a0d0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a164",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a1f0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a284",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a318",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a3a4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a438",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a4cc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a560",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a5f4",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a680",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a714",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a7a0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a834",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a8c0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9a954",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9a9e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9aa74",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ab08",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ab94",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ac28",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9acbc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9ad48",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9addc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9ae70",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9aefc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9af90",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b024",
+          "identifier": "$op_key_load_2",
+          "data_preview": "aa 19 8c 52 2a 25 ab 72"
+        },
+        {
+          "offset": "0x9b0b0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b144",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b1d8",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b26c",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b300",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b394",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b428",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b4bc",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b554",
+          "identifier": "$op_key_load_2",
+          "data_preview": "a9 19 8c 52 29 25 ab 72"
+        },
+        {
+          "offset": "0x9b610",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        },
+        {
+          "offset": "0x9b6e0",
+          "identifier": "$op_key_load_2",
+          "data_preview": "ac 19 8c 52 2c 25 ab 72"
+        }
+      ],
+      "sample_sha256": "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a",
+      "sample_md5": "d1209dabafcd496ba005a6d34d02a26e",
+      "sample_name": "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a.macho",
+      "sample_size_bytes": 723072,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-06 19:46:06",
+        "file_type": "macho",
+        "signature": "OdysseyStealer",
+        "tags": [
+          "Mach-O",
+          "machO",
+          "macOS",
+          "Odyssey",
+          "OdysseyStealer"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 35,
+        "total_engines": 63,
+        "detection_ratio": "35/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -221771,1098 +223645,20 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
-          "b8fe2867ec4c8a95dc84d94c18d718249e1bc01bd6a029b1fdd251b381f19e02.macho",
-          "Application"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "macho",
-          "multi-arch",
-          "arm",
-          "64bits",
-          "self-signed"
-        ],
-        "reputation": 0,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GN",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/b8fe2867ec4c8a95dc84d94c18d718249e1bc01bd6a029b1fdd251b381f19e02"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x458af",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x458cc",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x459a9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x9180b",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x91828",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x9183b",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x458c1",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x9181d",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x45f27",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x91d67",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d650",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b",
-      "sample_md5": "fb79f80da24f42b5a7d1a6a216741310",
-      "sample_name": "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b.macho",
-      "sample_size_bytes": 606608,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:27:11",
-        "file_type": "macho",
-        "signature": "OdysseyStealer",
-        "tags": [
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 19
-          }
-        ],
-        "names": [
-          "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b.macho",
-          "Application",
-          "dhp7b.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "multi-arch",
-          "64bits",
-          "self-signed",
-          "arm",
-          "macho"
-        ],
-        "reputation": 0,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/Amos.FF!MSR",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GN",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x458af",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x458cc",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x459a9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x9180b",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x91828",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x9183b",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x458c1",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x9181d",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x45f27",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x91d67",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x7d650",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b",
-      "sample_md5": "fb79f80da24f42b5a7d1a6a216741310",
-      "sample_name": "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b.macho",
-      "sample_size_bytes": 606608,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-07 17:27:11",
-        "file_type": "macho",
-        "signature": "OdysseyStealer",
-        "tags": [
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "count": 19,
-            "value": "trojan"
-          }
-        ],
-        "names": [
-          "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b.macho",
-          "Application",
-          "dhp7b.exe"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "multi-arch",
-          "64bits",
-          "self-signed",
-          "arm",
-          "macho"
-        ],
-        "reputation": 0,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/Amos.FF!MSR",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GN",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x5b5cf",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b5ec",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b664",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe49e",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe4bb",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe4ce",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b5e1",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xbe4b0",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x5bc2d",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xbea45",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xa746c",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0",
-      "sample_md5": "0eff2d411a6cf0c9d2b576cca4707419",
-      "sample_name": "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0.macho",
-      "sample_size_bytes": 790128,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-06 19:46:13",
-        "file_type": "macho",
-        "signature": "OdysseyStealer",
-        "tags": [
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey",
-          "OdysseyStealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 31,
-        "total_engines": 60,
-        "detection_ratio": "31/60",
-        "suggested_threat_label": "trojan.stealer/amosstealer",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 19
-          }
-        ],
-        "names": [
-          "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0.macho",
-          "iCollections"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "checks-cpu-name",
-          "password-dialog",
-          "os-credentials",
-          "macho",
-          "64bits",
-          "multi-arch",
-          "checks-vm",
-          "browser-creds",
-          "crypto-wallets",
-          "self-signed"
-        ],
-        "reputation": 0,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x5b5cf",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b5ec",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b664",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe49e",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe4bb",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xbe4ce",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5b5e1",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xbe4b0",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x5bc2d",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xbea45",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xa746c",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        }
-      ],
-      "sample_sha256": "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0",
-      "sample_md5": "0eff2d411a6cf0c9d2b576cca4707419",
-      "sample_name": "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0.macho",
-      "sample_size_bytes": 790128,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-06 19:46:13",
-        "file_type": "macho",
-        "signature": "OdysseyStealer",
-        "tags": [
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey",
-          "OdysseyStealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 31,
-        "total_engines": 60,
-        "detection_ratio": "31/60",
-        "suggested_threat_label": "trojan.stealer/amosstealer",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 19
-          }
-        ],
-        "names": [
-          "a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0.macho",
-          "iCollections"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "arm",
-          "checks-cpu-name",
-          "password-dialog",
-          "os-credentials",
-          "macho",
-          "64bits",
-          "multi-arch",
-          "checks-vm",
-          "browser-creds",
-          "crypto-wallets",
-          "self-signed"
-        ],
-        "reputation": 0,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Suspicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/a59a1157c36c5c2d60e3a0bfd2daf1f9de908ae473d2aa53f662969e4e428cb0"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic_2026",
-      "platform": "macos",
-      "namespace": "macos_stealers_Generic_stealers_yar",
-      "tags": [],
-      "meta": {
-        "Author": "Chandra Kant Bauri",
-        "description": "Atomic macOS Stealer (AMOS)",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos"
-      },
-      "matched_strings": [
-        {
-          "offset": "0x54ffa",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55017",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5508f",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadec9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadee6",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadef9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5500c",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xadedb",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x55632",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xae44a",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x99418",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        },
-        {
-          "offset": "0x5b7ac",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9948c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99e80",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99f14",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99fa8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a034",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a0c8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a15c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a1e8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a27c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a310",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a39c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a430",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a4c4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a558",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a5ec",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a678",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a70c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a798",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a82c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a8b8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a94c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a9d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aa6c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab00",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab8c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ac20",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9acb4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ad40",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9add4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ae68",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aef4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9af88",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b01c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b0a8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b13c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b1d0",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b264",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b2f8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b38c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b420",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b4b4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b54c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b608",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x9b6d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x5b7b4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99494",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99e88",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99f1c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99fb0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a03c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a0d0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a164",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a1f0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a284",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a318",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a3a4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a438",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a4cc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a560",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a5f4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a680",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a714",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a7a0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a834",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a8c0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a954",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a9e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9aa74",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ab08",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ab94",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ac28",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9acbc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ad48",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9addc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ae70",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9aefc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9af90",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b024",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9b0b0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b144",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b1d8",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b26c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b300",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b394",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b428",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b4bc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b554",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b610",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        },
-        {
-          "offset": "0x9b6e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        }
-      ],
-      "sample_sha256": "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a",
-      "sample_md5": "d1209dabafcd496ba005a6d34d02a26e",
-      "sample_name": "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a.macho",
-      "sample_size_bytes": 723072,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-06 19:46:06",
-        "file_type": "macho",
-        "signature": "OdysseyStealer",
-        "tags": [
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey",
-          "OdysseyStealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 18
-          }
-        ],
-        "names": [
+          "xkf0joz.exe",
           "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a.macho",
           "WidgetFlow"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "multi-arch",
-          "64bits",
-          "checks-cpu-name",
-          "self-signed",
-          "self-delete",
+          "macho",
           "password-dialog",
+          "self-signed",
           "arm",
-          "macho"
+          "self-delete",
+          "checks-cpu-name",
+          "multi-arch",
+          "64bits"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -222875,584 +223671,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
-    },
-    {
-      "rule_name": "OSX_Stealer_AMOS_Generic",
-      "platform": "macos",
-      "namespace": "macos_stealers_amos_yar",
-      "tags": [],
-      "meta": {
-        "description": "Detects Atomic macOS Stealer (AMOS) payloads, memory dumps, and unpacked variants",
-        "date": "2026-08-20",
-        "sample": "5277bb0dd553d54d81dbd8a12d4634f9",
-        "malware_family": "Atomic Stealer / AMOS",
-        "os": "macos",
-        "silent": 1
-      },
-      "matched_strings": [
-        {
-          "offset": "0x54ffa",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x55017",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5508f",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadec9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadee6",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0xadef9",
-          "identifier": "$sym_1",
-          "data_preview": "build_info_t"
-        },
-        {
-          "offset": "0x5500c",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0xadedb",
-          "identifier": "$sym_2",
-          "data_preview": "serialized_build_info_t"
-        },
-        {
-          "offset": "0x55632",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0xae44a",
-          "identifier": "$sym_3",
-          "data_preview": "_g_serialized_build_info"
-        },
-        {
-          "offset": "0x99418",
-          "identifier": "$op_arm64_dec",
-          "data_preview": "4b 09 40 b3 6b 01 40 39 cc 02 0a 8b 8d 41 40 39 ab 01 0b 4a 8b 41 00 39 29 05 c9 93"
-        },
-        {
-          "offset": "0x5b7ac",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9948c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99e80",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99f14",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x99fa8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a034",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a0c8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a15c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a1e8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a27c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a310",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a39c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a430",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a4c4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a558",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a5ec",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a678",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a70c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a798",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a82c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a8b8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a94c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9a9d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aa6c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab00",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ab8c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ac20",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9acb4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ad40",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9add4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9ae68",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9aef4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9af88",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b01c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b0a8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b13c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b1d0",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b264",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b2f8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b38c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b420",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b4b4",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b54c",
-          "identifier": "$op_key_load_1",
-          "data_preview": "48 64 8b 52 e8 73 be 72"
-        },
-        {
-          "offset": "0x9b608",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x9b6d8",
-          "identifier": "$op_key_load_1",
-          "data_preview": "4b 64 8b 52 eb 73 be 72"
-        },
-        {
-          "offset": "0x5b7b4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99494",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x99e88",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99f1c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x99fb0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a03c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a0d0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a164",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a1f0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a284",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a318",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a3a4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a438",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a4cc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a560",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a5f4",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a680",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a714",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a7a0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a834",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a8c0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9a954",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9a9e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9aa74",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ab08",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ab94",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ac28",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9acbc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9ad48",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9addc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9ae70",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9aefc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9af90",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b024",
-          "identifier": "$op_key_load_2",
-          "data_preview": "aa 19 8c 52 2a 25 ab 72"
-        },
-        {
-          "offset": "0x9b0b0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b144",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b1d8",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b26c",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b300",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b394",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b428",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b4bc",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b554",
-          "identifier": "$op_key_load_2",
-          "data_preview": "a9 19 8c 52 29 25 ab 72"
-        },
-        {
-          "offset": "0x9b610",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        },
-        {
-          "offset": "0x9b6e0",
-          "identifier": "$op_key_load_2",
-          "data_preview": "ac 19 8c 52 2c 25 ab 72"
-        }
-      ],
-      "sample_sha256": "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a",
-      "sample_md5": "d1209dabafcd496ba005a6d34d02a26e",
-      "sample_name": "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a.macho",
-      "sample_size_bytes": 723072,
-      "source_feed": "MalwareBazaar",
-      "mb_metadata": {
-        "first_seen": "2026-12-06 19:46:06",
-        "file_type": "macho",
-        "signature": "OdysseyStealer",
-        "tags": [
-          "Mach-O",
-          "machO",
-          "macOS",
-          "Odyssey",
-          "OdysseyStealer"
-        ]
-      },
-      "vt_enrichment": {
-        "vt_status": "success",
-        "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
-        "suggested_threat_label": "trojan.stealer/amos",
-        "popular_threat_category": [
-          {
-            "value": "trojan",
-            "count": 18
-          }
-        ],
-        "names": [
-          "cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a.macho",
-          "WidgetFlow"
-        ],
-        "type_description": "Mach-O",
-        "tags": [
-          "multi-arch",
-          "64bits",
-          "checks-cpu-name",
-          "self-signed",
-          "self-delete",
-          "password-dialog",
-          "arm",
-          "macho"
-        ],
-        "reputation": 0,
-        "key_engine_detections": {
-          "Microsoft": "Trojan:MacOS/AmosStealer.DB!MTB",
-          "SentinelOne": "Static AI - Malicious Mach-O",
-          "Kaspersky": "HEUR:Trojan-PSW.OSX.Amos.bg",
-          "Sophos": "OSX/InfoStl-GW",
-          "ESET-NOD32": "OSX/PSW.Agent.GF trojan"
-        },
-        "vt_permalink": "https://www.virustotal.com/gui/file/cf0358c53e99d2e77b49d6b23c7ca1c103a6af8a413604afb73ae29884e5296a"
-      },
-      "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -223994,29 +224213,30 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
+        "total_engines": 62,
+        "detection_ratio": "34/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 18
+            "count": 18,
+            "value": "trojan"
           }
         ],
         "names": [
+          "y8xz2l2.exe",
           "ca2e5fbeef44ac5c40553d50d85ce65371fc082df75ea61e5adc29c720ca1fc9.macho",
           "Pure-Paste"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "self-delete",
-          "64bits",
-          "arm",
-          "multi-arch",
+          "macho",
           "password-dialog",
+          "self-signed",
+          "64bits",
+          "self-delete",
           "checks-cpu-name",
-          "macho"
+          "multi-arch",
+          "arm"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -224029,7 +224249,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/ca2e5fbeef44ac5c40553d50d85ce65371fc082df75ea61e5adc29c720ca1fc9"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -224571,29 +224791,30 @@ window.YARAFY_DATA = {
       "vt_enrichment": {
         "vt_status": "success",
         "positives": 34,
-        "total_engines": 63,
-        "detection_ratio": "34/63",
+        "total_engines": 62,
+        "detection_ratio": "34/62",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 18,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 18
           }
         ],
         "names": [
+          "y8xz2l2.exe",
           "ca2e5fbeef44ac5c40553d50d85ce65371fc082df75ea61e5adc29c720ca1fc9.macho",
           "Pure-Paste"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "self-signed",
-          "self-delete",
-          "64bits",
-          "arm",
-          "multi-arch",
+          "macho",
           "password-dialog",
+          "self-signed",
+          "64bits",
+          "self-delete",
           "checks-cpu-name",
-          "macho"
+          "multi-arch",
+          "arm"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -224606,7 +224827,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/ca2e5fbeef44ac5c40553d50d85ce65371fc082df75ea61e5adc29c720ca1fc9"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -225147,30 +225368,31 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 61,
-        "detection_ratio": "34/61",
+        "positives": 35,
+        "total_engines": 63,
+        "detection_ratio": "35/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "count": 19,
-            "value": "trojan"
+            "value": "trojan",
+            "count": 19
           }
         ],
         "names": [
+          "oxeybzvj5.exe",
           "77afbc54df498ec2529e652f601a11ea711857990ed91f234a7e30b6b4c46c95.macho",
           "CursorSense"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
-          "self-delete",
-          "macho",
           "self-signed",
-          "multi-arch",
+          "self-delete",
+          "64bits",
+          "arm",
+          "macho",
           "password-dialog",
-          "checks-cpu-name",
-          "64bits"
+          "multi-arch",
+          "checks-cpu-name"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -225183,7 +225405,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/77afbc54df498ec2529e652f601a11ea711857990ed91f234a7e30b6b4c46c95"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -225724,9 +225946,9 @@ window.YARAFY_DATA = {
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 34,
-        "total_engines": 61,
-        "detection_ratio": "34/61",
+        "positives": 35,
+        "total_engines": 63,
+        "detection_ratio": "35/63",
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
@@ -225735,19 +225957,20 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "oxeybzvj5.exe",
           "77afbc54df498ec2529e652f601a11ea711857990ed91f234a7e30b6b4c46c95.macho",
           "CursorSense"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "arm",
-          "self-delete",
-          "macho",
           "self-signed",
-          "multi-arch",
+          "self-delete",
+          "64bits",
+          "arm",
+          "macho",
           "password-dialog",
-          "checks-cpu-name",
-          "64bits"
+          "multi-arch",
+          "checks-cpu-name"
         ],
         "reputation": 0,
         "key_engine_detections": {
@@ -225760,7 +225983,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/77afbc54df498ec2529e652f601a11ea711857990ed91f234a7e30b6b4c46c95"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic_2026",
@@ -226312,6 +226535,7 @@ window.YARAFY_DATA = {
           }
         ],
         "names": [
+          "16xdonepp.exe",
           "0c0d5120b29bb7a35a96c1d6064b09d7d260b91249d8649a240ee96f768e77c2.macho",
           "Application"
         ],
@@ -226334,7 +226558,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/0c0d5120b29bb7a35a96c1d6064b09d7d260b91249d8649a240ee96f768e77c2"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "OSX_Stealer_AMOS_Generic",
@@ -226881,11 +227105,12 @@ window.YARAFY_DATA = {
         "suggested_threat_label": "trojan.stealer/amos",
         "popular_threat_category": [
           {
-            "value": "trojan",
-            "count": 20
+            "count": 20,
+            "value": "trojan"
           }
         ],
         "names": [
+          "16xdonepp.exe",
           "0c0d5120b29bb7a35a96c1d6064b09d7d260b91249d8649a240ee96f768e77c2.macho",
           "Application"
         ],
@@ -226908,7 +227133,7 @@ window.YARAFY_DATA = {
         "vt_permalink": "https://www.virustotal.com/gui/file/0c0d5120b29bb7a35a96c1d6064b09d7d260b91249d8649a240ee96f768e77c2"
       },
       "detected_at": "2026-12-11T08:12:58.832622+00:00",
-      "last_seen_at": "2026-12-12T20:15:53.095217+00:00"
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
     },
     {
       "rule_name": "MALW_macOS_MacSync_Stealer_Universal",
@@ -227224,44 +227449,256 @@ window.YARAFY_DATA = {
         "file_type": "macho",
         "signature": null,
         "tags": [
-          "macho"
+          "machO"
         ]
       },
       "vt_enrichment": {
         "vt_status": "success",
-        "positives": 8,
-        "total_engines": 54,
-        "detection_ratio": "8/54",
-        "suggested_threat_label": "trojan.ih9kx5",
+        "positives": 29,
+        "total_engines": 61,
+        "detection_ratio": "29/61",
+        "suggested_threat_label": "trojan.stealer/multiverze",
         "popular_threat_category": [
           {
-            "count": 4,
-            "value": "trojan"
-          },
-          {
-            "count": 1,
-            "value": "pua"
+            "value": "trojan",
+            "count": 22
           }
         ],
         "names": [
-          "MyApp"
+          "MyApp",
+          "jhaddbz.exe",
+          "vt_upload_83f58a6226ec4ec488298c4a1a26b91d.bin",
+          "2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7",
+          "vt_upload_a45137e207ef4c71ac941d612a971c50.bin"
         ],
         "type_description": "Mach-O",
         "tags": [
-          "macho",
           "arm",
+          "macho",
+          "spreader",
+          "64bits",
           "self-signed",
-          "multi-arch",
-          "64bits"
+          "multi-arch"
         ],
         "reputation": 0,
         "key_engine_detections": {
-          "Microsoft": "Trojan:Script/Wacatac.C!ml",
+          "Microsoft": "Trojan:MacOS/Multiverze!rfn",
+          "Kaspersky": "HEUR:Trojan-PSW.OSX.Agent.gen",
           "ESET-NOD32": "OSX/PSW.Agent.IC trojan"
         },
         "vt_permalink": "https://www.virustotal.com/gui/file/2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7"
       },
-      "detected_at": "2026-12-12T20:15:53.095217+00:00"
+      "detected_at": "2026-12-12T20:15:53.095217+00:00",
+      "last_seen_at": "2026-12-24T15:05:25.498115+00:00"
+    },
+    {
+      "rule_name": "OSX_Avenger_Stealer",
+      "platform": "macos",
+      "namespace": "macos_stealers_pam_stealer_yar",
+      "tags": [],
+      "meta": {
+        "description": "Avenger / PAM Stealer macOS information stealer binaries",
+        "author": "Chandra Kant Bauri",
+        "date": "2026-11-09",
+        "malware_family": "AvengerStealer",
+        "hash": "06fdd1d97df1105c542ddb881d751b659d555b5522c266f6364dae9f350fcfd0"
+      },
+      "matched_strings": [
+        {
+          "offset": "0xe34c0",
+          "identifier": "$chacha",
+          "data_preview": "expand 32-byte k"
+        },
+        {
+          "offset": "0xe34d0",
+          "identifier": "$chacha",
+          "data_preview": "expand 32-byte k"
+        },
+        {
+          "offset": "0xfc5b0",
+          "identifier": "$chacha",
+          "data_preview": "expand 32-byte k"
+        },
+        {
+          "offset": "0x1e71c0",
+          "identifier": "$chacha",
+          "data_preview": "expand 32-byte k"
+        },
+        {
+          "offset": "0xff7e1",
+          "identifier": "$ipc_pipe",
+          "data_preview": "_pipe"
+        },
+        {
+          "offset": "0x10239c",
+          "identifier": "$ipc_pipe",
+          "data_preview": "_pipe"
+        },
+        {
+          "offset": "0x1f0774",
+          "identifier": "$ipc_pipe",
+          "data_preview": "_pipe"
+        },
+        {
+          "offset": "0x1f3c58",
+          "identifier": "$ipc_pipe",
+          "data_preview": "_pipe"
+        },
+        {
+          "offset": "0xff930",
+          "identifier": "$ipc_spawn",
+          "data_preview": "_posix_spawnp"
+        },
+        {
+          "offset": "0x101fe1",
+          "identifier": "$ipc_spawn",
+          "data_preview": "_posix_spawnp"
+        },
+        {
+          "offset": "0x1f08c3",
+          "identifier": "$ipc_spawn",
+          "data_preview": "_posix_spawnp"
+        },
+        {
+          "offset": "0x1f389f",
+          "identifier": "$ipc_spawn",
+          "data_preview": "_posix_spawnp"
+        },
+        {
+          "offset": "0xff813",
+          "identifier": "$ipc_dup2",
+          "data_preview": "posix_spawn_file_actions_adddup2"
+        },
+        {
+          "offset": "0x102634",
+          "identifier": "$ipc_dup2",
+          "data_preview": "posix_spawn_file_actions_adddup2"
+        },
+        {
+          "offset": "0x1f07a6",
+          "identifier": "$ipc_dup2",
+          "data_preview": "posix_spawn_file_actions_adddup2"
+        },
+        {
+          "offset": "0x1f3e63",
+          "identifier": "$ipc_dup2",
+          "data_preview": "posix_spawn_file_actions_adddup2"
+        },
+        {
+          "offset": "0x108000",
+          "identifier": "$macho_embed",
+          "data_preview": "cf fa ed fe 0c 00 00 01"
+        },
+        {
+          "offset": "0xfcac2",
+          "identifier": "$cdp_nav",
+          "data_preview": "Page.navigate"
+        },
+        {
+          "offset": "0x1e7a7b",
+          "identifier": "$cdp_nav",
+          "data_preview": "Page.navigate"
+        },
+        {
+          "offset": "0xfcafb",
+          "identifier": "$cdp_dl1",
+          "data_preview": "Browser.setDownloadBehavior"
+        },
+        {
+          "offset": "0x1e7ab4",
+          "identifier": "$cdp_dl1",
+          "data_preview": "Browser.setDownloadBehavior"
+        },
+        {
+          "offset": "0xfcb5e",
+          "identifier": "$cdp_dl2",
+          "data_preview": "Page.setDownloadBehavior"
+        },
+        {
+          "offset": "0x1e7b17",
+          "identifier": "$cdp_dl2",
+          "data_preview": "Page.setDownloadBehavior"
+        },
+        {
+          "offset": "0xfcd2b",
+          "identifier": "$cocoa_ws",
+          "data_preview": "NSWorkspaceOpenConfiguration"
+        },
+        {
+          "offset": "0x1e7cf8",
+          "identifier": "$cocoa_ws",
+          "data_preview": "NSWorkspaceOpenConfiguration"
+        },
+        {
+          "offset": "0xfcd09",
+          "identifier": "$cocoa_inst",
+          "data_preview": "setCreatesNewApplicationInstance:"
+        },
+        {
+          "offset": "0x1e7cd6",
+          "identifier": "$cocoa_inst",
+          "data_preview": "setCreatesNewApplicationInstance:"
+        },
+        {
+          "offset": "0xfccb7",
+          "identifier": "$cocoa_open",
+          "data_preview": "openApplicationAtURL:configuration:completionHandler:"
+        },
+        {
+          "offset": "0x1e7c84",
+          "identifier": "$cocoa_open",
+          "data_preview": "openApplicationAtURL:configuration:completionHandler:"
+        }
+      ],
+      "sample_sha256": "829cad69bcfc5792cb27cee7f34f6e55c5131d21c984b954217a0a42d533b6b5",
+      "sample_md5": "cba4e000d250dff6c6452c0ebefa3a6b",
+      "sample_name": "829cad69bcfc5792cb27cee7f34f6e55c5131d21c984b954217a0a42d533b6b5.macho",
+      "sample_size_bytes": 2060944,
+      "source_feed": "MalwareBazaar",
+      "mb_metadata": {
+        "first_seen": "2026-12-13 02:14:29",
+        "file_type": "macho",
+        "signature": null,
+        "tags": [
+          "machO"
+        ]
+      },
+      "vt_enrichment": {
+        "vt_status": "success",
+        "positives": 27,
+        "total_engines": 60,
+        "detection_ratio": "27/60",
+        "suggested_threat_label": "trojan.infostl/dk8phu",
+        "popular_threat_category": [
+          {
+            "value": "trojan",
+            "count": 19
+          }
+        ],
+        "names": [
+          "tb2j2o.exe",
+          "829cad69bcfc5792cb27cee7f34f6e55c5131d21c984b954217a0a42d533b6b5.macho",
+          "install-script"
+        ],
+        "type_description": "Mach-O",
+        "tags": [
+          "macho",
+          "self-signed",
+          "os-credentials",
+          "multi-arch",
+          "arm",
+          "64bits"
+        ],
+        "reputation": 0,
+        "key_engine_detections": {
+          "Microsoft": "Trojan:MacOS/Multiverze!rfn",
+          "Kaspersky": "HEUR:Backdoor.OSX.Agent.bt",
+          "Sophos": "OSX/InfoStl-IX",
+          "ESET-NOD32": "OSX/PSW.Agent.IY trojan"
+        },
+        "vt_permalink": "https://www.virustotal.com/gui/file/829cad69bcfc5792cb27cee7f34f6e55c5131d21c984b954217a0a42d533b6b5"
+      },
+      "detected_at": "2026-12-24T15:05:25.498115+00:00"
     }
   ],
   "rules": [
@@ -227668,7 +228105,7 @@ window.YARAFY_DATA = {
       "severity": "Medium",
       "tags": [],
       "strings_count": 16,
-      "total_hits": 19,
+      "total_hits": 20,
       "source_code": "rule OSX_Avenger_Stealer {\n    meta:\n        description = \"Avenger / PAM Stealer macOS information stealer binaries\"\n        author = \"Chandra Kant Bauri\"\n        date = \"2026-11-09\"\n        malware_family = \"AvengerStealer\"\n\t\t\t\thash = \"06fdd1d97df1105c542ddb881d751b659d555b5522c266f6364dae9f350fcfd0\"\n    strings:\n        // Cryptographic cha20 RFC 7539 state initialization\n        $chacha = \"expand 32-byte k\" ascii\n\n        // Subprocess IPC execution primitives\n        $ipc_pipe   = \"_pipe\" ascii\n        $ipc_spawn  = \"_posix_spawnp\" ascii\n        $ipc_dup2   = \"posix_spawn_file_actions_adddup2\" ascii\n\n        // Variant 1 (v1.3.x): PAM verification, clipboard harvesting, and embedded helpers\n        $crate       = \"avenger_agent\" ascii\n        $kh_id       = \"kh-57aebaab0e5de898\" ascii\n        $api_pam     = \"_pam_authenticate\" ascii\n        $api_pb      = \"_NSPasteboardTypeString\" ascii\n        $api_csr     = \"_csr_get_active_config\" ascii\n        $macho_embed = { CF FA ED FE 0C 00 00 01 }\n\n        // Variant 2 Chrome DevTools Protocol (CDP) & Cocoa workspace automation\n        $cdp_nav    = \"Page.navigate\" ascii\n        $cdp_dl1    = \"Browser.setDownloadBehavior\" ascii\n        $cdp_dl2    = \"Page.setDownloadBehavior\" ascii\n        $cocoa_ws   = \"NSWorkspaceOpenConfiguration\" ascii\n        $cocoa_inst = \"setCreatesNewApplicationInstance:\" ascii\n        $cocoa_open = \"openApplicationAtURL:configuration:completionHandler:\" ascii\n\n    condition:\n        (\n            (uint32(0) == 0xfeedfacf and (uint32(4) == 0x0100000c or uint32(4) == 0x01000007)) or\n            uint32(0) == 0xcafebabe or\n            uint32be(0) == 0xcafebabe\n        ) and\n\n        filesize < 10MB and\n\n        (\n            $crate or\n\n            (\n                $chacha and\n                2 of ($ipc_*) and\n                (\n                    ($api_pam and ($api_pb or $api_csr)) or\n                    $kh_id or\n                    #macho_embed > 1 or\n\n                    (1 of ($cdp_*) and 1 of ($cocoa_*))\n                )\n            )\n        )\n}"
     },
     {
